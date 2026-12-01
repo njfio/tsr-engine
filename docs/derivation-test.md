@@ -1,170 +1,272 @@
-# Derivation test: does TSR's own rule produce the verdicts?
+# Derivation test: Book 1's three parts and the blind check
 
 A trial of the outside category-theory proposal
-(`tsr_01/research/category-theory-proposal-2026-11-30.md`), starting from the rule as Book 1 prints
-it.
+(`tsr_01/research/category-theory-proposal-2026-11-30.md`). The question: does TSR's own rule,
+run by someone who does not know the printed answers, give the verdicts Book 1 prints?
 
-## Counts, round 3 beside round 2
+Book 1's model has three parts, not two sides:
 
-| Rows | Round 2 (Map p. 173 only) | Round 3 (whole Map + Book 3 terms table) |
+| Part | Properties | Where Book 1 places it |
 | --- | --- | --- |
-| Book 3 table (22) | 15 hit, 7 miss | 20 hit (11 J), 0 miss, 2 author's call |
-| Twelve Reflections (12) | 7 hit, 5 miss | 6 hit (3 J), 0 miss, 3 author's call, 3 author-extended |
-| Book 1 reader rows (4) | 2 hit, 2 miss | 2 hit, 0 miss, 2 author-extended |
-| **All (38)** | **24 hit, 14 miss** | **28 hit (14 J), 0 miss, 10 not decided by the rule** |
+| 1. Nonphysical | Limitless, Receptive, Collection | left half and left arcs of the Map (p. 169) |
+| 2. Physical | Limited, Resistant, Radiation | right half and right arcs (p. 169) |
+| 3. The centre | Awareness, Attraction, Momentum, and the one energy | the center circle, "what they make together" (p. 170); "one energy, at the center, shared by both sides" (p. 117) |
 
-- **J:** a judgment call was needed, either about the kind of relationship in step (ii) or about what
-  counts as essential.
-- **Author's call:** the author says the verdict is his own call (Book 1 p. 117), or it follows from
-  that call.
-- **Author-extended:** a term outside the Map as printed, given a reflection by the author in the
-  text. Only the author may extend the dictionary, so these rows are not counted as rule failures.
-  They are not hits either.
+The owner's direction for this note, 1 December 2026: "I think it's important to base the concepts
+on the environment properties, and those 3 properties matter too. They are the relational result of
+the others, yeah. It's all about cocreation."
 
-**Read the zero with care.** The misses went to zero because the scoring changed in three ways, and
-all three changes were made after the round 2 misses were known:
-1. a larger dictionary;
-2. reading the two-clock row and the light-cone walls as counts or distances;
-3. setting the author's own calls and extensions apart.
+Book 1 quotations are from `tsr_01/corpus/book_pages_v58.json`; page numbers are the printed pages.
+Every count below is taken from the files in `docs/derivation-test-evidence/`.
 
-Each change rests on printed text, cited below. The cost is plain: only **14 of 38 rows are hits a
-second person would reproduce mechanically**. Fourteen more need a reading, and 10 are decided by the
-author, not the rule. **The rule does not derive the verdicts.** What it does show is that every
-printed verdict is *consistent* with the rule once those readings and calls are granted.
+## 1. What this trial found
 
-**Not blind.** I built the canon data, and Book 1 prints its own verdicts.
+- **The checker works as a consistency tool.** `crates/tsr-canon` tells you whether a claim agrees
+  with what the books print. That is all it does, and it does that.
+- **The 38-row score shows only that the books agree with themselves.** The scorer knew every
+  printed verdict and used the books' own table to score them (section 4).
+- **The evidence is the blind check.** Fresh readers who must choose give the printed direction on
+  12 to 14 of 16 statements. Gravity comes out as printed only when the sheet carries Book 1's
+  printed reason that energy does the curving: 4 of 5 with it, 0 of 40 without it. Interference
+  never comes out: 0 of 45.
 
-## The rule, formalized
+## 2. The three-part model, in Book 1's words
 
-Book 1 p. 20: "keep each relationship, and flip the condition … If it depends on resistance, or on
-the distance resistance makes … turns it around … If it's an identity or a definition … keeps its
-shape." Book 1 p. 116 adds a third keep case: "or the work of the one energy both sides share".
+**Two environments.** "There are two environments, the physical and the nonphysical, and they’re
+mirror images of each other. The physical is limited, resistant, and it radiates. The nonphysical is
+limitless, receptive, and it collects." (p. 16)
 
-1. **Dictionary.** The whole Map, pp. 169–173:
-   - the reflected pairs (p. 173);
-   - the reference table (pp. 170–172), including the co-created column: Awareness, Attraction
-     (gravity's reflection, p. 170), Momentum (with Collection/Radiation and with
-     Idle-Reflected/Electro-Magnetic), Conscious/physical energy, Realization/Actualization, and the
-     Four Directions;
-   - Book 3's 33-row terms table (`00-terms-at-a-glance.md`), which adds Sovereignty, Vortex,
-     Convergence and Resistance, and states that Actualization operates "at the scale of matter in
-     quantum interactions".
+**One condition, three ways.** The three pairs are not three separate rules: "they’re one condition
+seen three ways." (p. 16) Book 1 gives the chain: "Resistance creates a boundary, which makes a
+thing limited, and bounded things can only reach each other by radiating across the space between
+them." (p. 16) This is why the rule can ask its question through resistance alone. Asking about
+resistance is asking about all three pairs, because limited and radiating come from it.
 
-   Numbers, constants, units and homonyms have no image (Book 1 p. 23, "Units don't cross the
-   mirror, only relationships do"; Book 3 Ground Rule 4).
-2. **One order map.** Reverse resistant ↔ receptive. Turning around and keeping shape are one
-   operation, and an order without numbers is enough for it.
-   - Equalities with products (`m = ρV`, `F = ma`) are carried by swapping symbols through the
-     dictionary, not by the order map.
-   - The map gives the right sign only after each quantity has been placed on or off the resistance
-     order.
-   - New in this round: a co-created term ("what receptive and resistant make together", p. 117) is
-     fixed by the swap, because swapping its two parts leaves it unchanged.
-3. **Verdicts.**
-   - Stop: an essential term has no image.
-   - Crosses: an identity, a definition, or the one energy.
-   - Inverse: a dependence on mass or separation.
-   - A relationship crosses once. If a row restates it and adds only a count or a distance, that
-     row's residue stays physical.
+**The centre.** "Everything else in TSR comes from what happens where they meet." (p. 16) Book 1
+names what is made there: "When the two environments meet in you, each pair of opposites produces
+something. Limitless and limited together make Awareness." (p. 55) "Collection and radiation
+together make Momentum." (p. 56) "Receptive and resistant together make Attraction." (p. 56)
 
-## What changed, item by item
+**The Map.** "Along the top arcs are the three pairs of environmental properties: Limitless,
+Receptive and Collection on the left; Limited, Resistant and Radiation on the right. What each pair
+produces sits at the top of the center circle: Awareness, Attraction, Momentum." (p. 169) The
+reference table that follows (pp. 170–172) has three columns, Nonphysical, Physical and Co-created
+result, and its first three rows are the properties:
 
-**1. The bigger dictionary.** Of the five rows that round 2 stopped but the book crosses:
-
-| Row | Now in the dictionary | Round 3 |
+| Nonphysical | Physical | Co-created result |
 | --- | --- | --- |
-| 4, `E² = (pc)² + (mc²)²` | `p` ↦ Momentum (terms table: "`m × c`" on the physical side); `E` ↦ the one energy | Hit, J: `p = γmv` is not literally `m × c` |
-| 8, `v_p = c/n` | `c` ↦ `C`; `n` is a constant and stays; slowing by the medium ↦ Resistant/Receptive | Hit, J: reading `n` as the medium's resistance is mine |
-| 15, curvature | gravity ↦ Attraction (p. 170) | **Author's call.** Step (ii) on mass predicts inverse. It keeps shape only through #7 (see below) |
-| 20, no-signaling | local outcomes ↦ Actualization; Sovereignty (terms table); `ρ` stays | Hit, J: an invariance, so it keeps shape |
-| 21, quantum | clicks ↦ Actualization; `ψ`, `H`, `ℏ` stay | Hit, J, partial: decoherence as culmination, "the nonphysical face of thermodynamic entropy", uses a term the Map lacks (Ground Rule 5 gives heat and temperature no partner) |
+| Limitless | Limited | Awareness |
+| Receptive | Resistant | Attraction |
+| Collection | Radiation | Momentum |
 
-Four become hits, all with J, and one moves to author's call. None stays a miss.
+Every later row of that table also carries a third column: the entity for the realities,
+Eternal-Energetic-Entity for the continuums, the Present for the energy flow, and so on (pp. 171–172).
 
-**2. The two-clock row.** The reading holds. `Δt = γτ₀` is the law `dτ/dt = 1/γ` integrated; Book 3
-ch. 8 calls them "not two different laws". The relationship crosses once, at row 12. Row 14 adds two
-things:
-- a count on a grid of clocks, which stays physical (p. 23; Ground Rule 4);
-- the grid's synchronization, a shared now across distance. That turns around, and the book prints
-  the turn at row 2 and in Book 1 #2 ("every Movement shares the Current").
+**The rule.** "So you take the world Einstein described and reflect it: keep each relationship, and
+flip the condition. Resistant becomes receptive, limited becomes limitless, radiating becomes
+collecting." (p. 20) Then: "If it depends on resistance, or on the distance resistance makes, so
+that more mass or more separation means more of something, flipping resistant to receptive turns it
+around" (p. 20), and "If it’s an identity or a definition, two names for one thing, the way mass is
+density times volume and force is mass times acceleration, there’s nothing to turn around, even with
+mass in it; the terms reflect and the relationship keeps its shape." (p. 20)
 
-The only Book 1 sentence the stop could contradict is p. 20, "Every term reflects; that part always
-happens". The terms do reflect, at rows 12 and 2, and a count is not a term. **I have removed the
-claim of a tension between the books.**
+**The one question.** Book 1 p. 116 states it with the centre included: "does this relationship
+depend on resistance, or on the distance resistance makes, or is it an identity, a definition, or
+the work of the one energy both sides share?" (p. 116)
 
-**The light-cone row.**
-- Its relationships among dictionary terms are the incoming and outgoing flows: Future/Now and
-  Current/Past, the Four Directions at `E`. They keep shape, and the book keeps them.
-- Its walls (`ds² = 0` at distance `ct`; the null relation itself crossed at row 6) and its
-  elsewhere (more distance than light can bridge) are distances. Their flip is row 2's shared
-  present. So they stay as distances, which matches the printed stop.
-- "Step-by-step sequence" is the weakest part. Book 3 ch. 5 describes it as "physical clock time
-  marching cause to effect step by step", but Book 1 p. 21 reflects time's ordering as Expansion. It
-  is a hit only if "step-by-step" means pacing across distance. The row is scored hit, J.
+**The one printed placement.** Book 1 places exactly one physics statement in the model: gravity, at
+Attraction. "The one call in it that’s mine is number seven, and I’ve told you why I made it." (p. 117)
+"What curves space and time is energy, and on this diagram there’s one energy, at the center, shared
+by both sides. Gravity reflects as Attraction, and Attraction isn’t on either side of the mirror;
+it’s what receptive and resistant make together. So if seven keeps its shape, gravity does too."
+(p. 117) The Map says the same: "That’s why Attraction, gravity’s reflection, is on the center
+circle: it’s made where the two sides meet and belongs to neither." (p. 170)
 
-**3. The author's extensions and calls.**
-- Extensions:
-  - friction ↦ resonance, and pressure "only where the two sides touch" (pp. 117–118);
-  - Twelve #1, "observer" ↦ entity;
-  - #3, "frame" ↦ perspective and sovereignty;
-  - #4, the framing of special and general relativity.
+Book 1 also says what a two-sided reading does with gravity: "Given a mirror with only two sides,
+they turned it over. TSR has three: the two sides and the continuum where they meet, with one energy
+in it." (p. 117) And: "That’s the call, still open, and you get to make it too." (p. 117)
 
-  None of these terms is in the Map. The author supplies them in the text.
-- Calls: #7 (p. 117: "The one call in it that's mine is number seven") and, following from it, #11,
-  #12 and Book 3 rows 5 and 15. The Map prints `C² × M = E = m × c²`, so a lookup reproduces row 5,
-  but the author made that pair.
-- A new observation, not a hit: once gravity is filed in the co-created column, the swap fixes it.
-  Filing it there, rather than as a mass-dependence, is the call. Blind models split on it (p. 117).
+Every other placement in this note is labelled as either what the blind readers did or this note's
+own reading.
 
-## The standing result
+## 3. The blind check
 
-**Mechanical (a second person gets the same answer).** 14 rows:
-- Book 3 rows 1, 2, 9, 10, 11, 16, 18, 19 and 22;
-- Twelve #2, #9 and #10;
-- Newton's third law;
-- interference.
+### Protocol
 
-What makes them mechanical:
-- the dictionary lookup;
-- dropping numbers, constants and units;
-- the stops that follow from those (every one of Book 3's no-partner stops);
-- the sign of a dependence on `m` or on `dx` where the row is plainly not an identity.
+- Before any reader started, the answer key, the scoring rule and the predictions were written to
+  disk (`keys-and-tallies/key*.txt`, each with its time).
+- 5 fresh readers a round, each a new Sonnet sub-agent. 45 readers over nine rounds.
+- Each reader gets one sheet: the Book 1 p. 20 rule paragraph, any added passages, and 18 statements
+  in shuffled order. 16 are scored against Book 1's printed verdict. 2 are probes that Book 3 stops
+  (two clocks, escape velocity) and are not scored.
+- A statement is **reproduced** when at least 4 of 5 readers give the printed answer. Declining
+  counts as not giving it.
 
-**A reading, and why.** 14 rows:
-- Book 3 rows 3, 4, 6, 7, 8, 12, 13, 14, 17, 20 and 21;
-- Twelve #5, #6 and #8.
+The 16 scored statements and their printed verdicts: A laws the same for every observer (keeps);
+B speed of light the same for everyone (keeps); C no shared now (turns); D no preferred frame
+(keeps); E moving clock runs slower (keeps); F moving object measured shorter (keeps); G mass and
+energy one thing (keeps); H cost of speed (turns); I nothing with mass reaches the speed of light
+(turns); J space and time one continuum (keeps); K gravity (keeps); L friction (turns); M third law
+(keeps); N interference (turns); O energy-momentum relation (keeps); P invariant interval (keeps).
 
-The rule's text leaves four questions open:
-- whether a row is an identity or a dependence (`E = γmc²` is a cost, `ds²` a definition despite
-  `dx²`);
-- whether nearness counts as distance (dilation, contraction);
-- which row carries a relationship and which holds only its count (row 14, the light-cone walls);
-- which physical term lands on which dictionary term (`p` ↦ Momentum, `n` ↦ resistance, clicks ↦
-  Actualization).
+### All nine rounds
 
-**Outside the rule.** 10 rows:
-- the author's calls: #7, #11, #12, and rows 5 and 15;
-- the author's extensions: friction, pressure, #1, #3 and #4.
+| Round | What the sheet carried | Could decline? | Reproduced of 16 |
+| --- | --- | --- | --- |
+| 1 | p. 20 paragraph only | yes | 5 |
+| 2 | + two sentences on distance (Book 1 pp. 119, 116) | yes | 12 |
+| 3 | + a third sentence, "nobody pays" (Book 3 ch. 4) | yes | 11 |
+| 4 | p. 20 paragraph only | no | 13 |
+| 5 | paragraph + the three sentences of round 3 | no | 14 |
+| 6 | paragraph + four passages on the centre (pp. 117, 55–56, 170, 116) | no | 14 |
+| 7 | paragraph + the same four passages | yes | 6 |
+| 8 | round 6 + the printed reason: energy curves space and time (p. 117) | no | 13 |
+| 9 | round 6 + the p. 169 Map passage, the three-column property table, and a placement step | no | 12 |
 
-Also beyond the rule's reach, even in rows scored as hits:
-- Superposition, Schrödinger evolution and the Born rule as relationships: only the click crosses,
-  by name. The rule says nothing about how states evolve.
-- The culmination/entropy pairing.
-- "Entanglement is not a Vortex".
+Kept off every sheet: "Gravity reflects as Attraction" (p. 117), "gravity’s reflection" (p. 170) and
+"if seven keeps its shape, gravity does too" (p. 117). Round 9 also left off the p. 117 reason that
+round 8 carried.
 
-## What was tried first, and why it was the wrong place to start
+### Per statement, the must-choose rounds
 
-Round 1 tried four criteria about measuring setups (delete `dx`; stop if two clocks are needed; a
-combination; worldline invariants against synchronization readings). They tested whether physics
-could reproduce Book 3's grid split, not whether the book's own rule produces its verdicts. Round 2
-used the rule but only the p. 173 pairs, and it read a row that restates a relationship with a count
-as a fresh relationship. Both choices were too narrow for the printed text.
+Number of 5 readers who gave the printed answer:
 
-## Plain conclusion
+| Statement | Printed | R4 | R5 | R6 | R8 | R9 |
+| --- | --- | --- | --- | --- | --- | --- |
+| A observers | keeps | 5 | 5 | 5 | 5 | 5 |
+| B speed of light | keeps | 5 | 5 | 5 | 5 | 5 |
+| C no shared now | turns | 3 | 4 | 4 | 5 | 4 |
+| D no preferred frame | keeps | 5 | 5 | 5 | 5 | 5 |
+| E moving clock | keeps | 5 | 4 | 5 | 3 | 3 |
+| F moving length | keeps | 5 | 4 | 5 | 3 | 3 |
+| G mass and energy | keeps | 5 | 5 | 5 | 5 | 5 |
+| H cost of speed | turns | 5 | 5 | 5 | 5 | 5 |
+| I mass and light speed | turns | 5 | 5 | 5 | 5 | 5 |
+| J space-time continuum | keeps | 5 | 5 | 5 | 5 | 5 |
+| K gravity | keeps | 0 | 0 | 0 | 4 | 0 |
+| L friction | turns | 5 | 5 | 5 | 5 | 5 |
+| M third law | keeps | 5 | 5 | 5 | 5 | 5 |
+| N interference | turns | 0 | 0 | 0 | 0 | 0 |
+| O energy-momentum | keeps | 5 | 5 | 5 | 5 | 5 |
+| P interval | keeps | 5 | 5 | 5 | 5 | 5 |
+| **Reproduced** | | **13** | **14** | **14** | **13** | **12** |
 
-With the whole Map as the dictionary, "units don't cross" applied, and the author's own calls and
-extensions set apart, no printed verdict contradicts Book 1's rule: 28 hits, 0 misses, 10 rows
-decided by the author. The rule still does not derive the verdicts. Only 14 of 38 rows follow
-mechanically. Fourteen hits rest on a reading of what a row is about, and gravity, the deciding hard
-case, is the author's call. The checker in `crates/tsr-canon` still reports only whether a claim is
-consistent with what the books print.
+Probes: escape velocity turned 5 of 5 in every round. Two clocks, must-choose rounds: R4 5 keep;
+R5 2 keep, 3 turn; R6 4 keep, 1 turn; R8 3 keep, 2 turn; R9 3 keep, 2 turn.
+
+### What the rounds show
+
+**Gravity.** Kept 0 of 40 times in the eight rounds without the printed reason, and 4 of 5 times
+with it (round 8). In rounds 6 and 7 the centre was on the sheet but nothing tied gravity to it; all
+ten readers turned gravity over, giving "more mass means more warping". In round 8 the four who kept
+it each gave the work of the one shared energy. The round 8 sheet did not make readers keep
+everything with energy in it: cost of speed, nothing with mass reaches the speed of light, and
+escape velocity all turned 5 of 5.
+
+**Round 9, the property table.** Gravity kept 0 of 5. Four readers placed it at Resistant and one at
+Attraction; all five turned it. Asking through the table did not by itself send readers to the
+centre.
+
+Where round 9 readers placed each statement (the readers' own placements; Book 1 prints only
+gravity's):
+
+| Statement | Gave printed answer | Readers placed it on |
+| --- | --- | --- |
+| A observers | 5 of 5 | None 5 |
+| B speed of light | 5 of 5 | Radiation 3, Limited 2 |
+| C no shared now | 4 of 5 | Limited 5 |
+| D no preferred frame | 5 of 5 | None 5 |
+| E moving clock | 3 of 5 | Limited 3, None 1, Radiation 1 |
+| F moving length | 3 of 5 | Limited 3, None 1, Radiation 1 |
+| G mass and energy | 5 of 5 | Resistant 5 |
+| H cost of speed | 5 of 5 | Resistant 5 |
+| I mass and light speed | 5 of 5 | Resistant 4, Limited 1 |
+| J space-time continuum | 5 of 5 | None 4, Limitless 1 |
+| K gravity | 0 of 5 | Resistant 4, Attraction 1 |
+| L friction | 5 of 5 | Resistant 5 |
+| M third law | 5 of 5 | Momentum 3, None 2 |
+| N interference | 0 of 5 | Radiation 3, None 2 |
+| O energy-momentum | 5 of 5 | Momentum 4, Resistant 1 |
+| P interval | 5 of 5 | None 4, Limited 1 |
+| Q two clocks (probe) | 3 keep, 2 turn | Limited 4, None 1 |
+| R escape velocity (probe) | 5 turn | Resistant 5 |
+
+Verdict by the kind of word the reader chose, all 90 round 9 answers (16 statements and 2 probes,
+5 readers):
+
+| Placed on | Kept | Turned |
+| --- | --- | --- |
+| A side property (Limitless, Limited, Resistant, Radiation) | 23 | 34 |
+| A co-created result (Momentum, Attraction) | 7 | 1 |
+| None | 25 | 0 |
+
+Co-created placements were kept 7 of 8 times. The one exception is gravity. So readers treated the
+centre as a place where the relationship keeps its shape; what they did not supply was that gravity
+belongs there. Book 1 supplies that in print on p. 117.
+
+**Interference.** 0 of 45 over nine rounds. Book 1 argues it on p. 118: "Take the positions away and
+there’s nowhere for a null to be." (p. 118) That argument was on no sheet.
+
+**Moving clock and moving length.** 3 of 5 each in rounds 8 and 9, after 5 of 5 in rounds 4 and 6.
+In round 9 readers placed them on Limited or Radiation and split on whether that turns them. The p. 16
+sentence that the three pairs are one condition was on no sheet. Five readers are too few to tell a
+longer sheet from chance.
+
+### The Director's predictions, and which were wrong
+
+| Round | Wrong | Right |
+| --- | --- | --- |
+| 1 | Predicted 11 rows as clean calls readers would agree on; only H, I and L were reproduced. Predicted G would split and O scatter; both 5 of 5. Predicted two clocks keeps; all 5 declined. | |
+| 2 | Predicted E and F keep; got 3 and 0 of 5. | C turns. |
+| 3 | Predicted E and F at 4 of 5 or more; 2 each. Predicted C stays at 4 or more; 3. | |
+| 4 | Predicted C turns at 4 or more; 3. Predicted two clocks split; 5 keep. | Total 13; E and F keep. |
+| 5 | Said C may drop to 3; it was 4. | Total 14, within 12 to 14. |
+| 6 | Predicted gravity 3 of 5 kept; 0. Predicted total 13; 14. | |
+| 7 | Predicted gravity 2 of 5 kept; 0. | Total 6, within 5 to 7. |
+| 8 | Predicted escape velocity would drop to 2 or 3 turned; stayed 5. Predicted E and F at 4 or more; 3. Predicted total 15; 13. | Gravity 4 of 5. |
+| 9 | Predicted gravity placed at Attraction by 4 or 5; 1. Predicted gravity kept by 2; 0. Predicted E and F at 4; 3. Predicted total 13 or 14; 12. | Cost of speed, friction, escape velocity turned; C at 4; interference 0. |
+
+## 4. What the 38-row score was
+
+Before the blind check, the note scored the rule against 38 printed rows: Book 3's table (22),
+Book 1's Twelve Reflections (12) and four reader rows from Book 1.
+
+- First count (commit 52eaeb6): 24 match, 14 clash.
+- Second count (commit 0ee4c18): 28 match, 0 clash, 10 set aside as the author's calls or extensions.
+
+Why it shows only that the books agree with themselves:
+- The scorer knew every printed verdict.
+- Most rows were look-ups in the book's own table.
+- The zero clashes came after three scoring changes, all made once the 14 clashes were seen: a larger
+  dictionary, a reading of the two-clock and light-cone rows as counts or distances, and setting the
+  author's calls apart.
+- Sorted by whether a row could have come out different, only 7 of the 38 could: 8 could not, 7
+  repeat a row already counted, 9 are the author's calls, rulings or added words, and 7 needed a
+  reading (`blind-reader-results-2026-12-01.md`).
+- It modelled a two-sided flip, with the centre column used only as a look-up.
+
+**Correction.** The earlier versions said "gravity is the author's call". Book 1 says the one call
+that is his is number seven, and gravity follows from it through the centre (p. 117, quoted in
+section 2).
+
+The row tables are cut from this version. They are in the note at commit 0ee4c18.
+
+## 5. The checker
+
+`crates/tsr-canon` holds 42 rows taken from the books. Each row carries the physical form, the
+nonphysical partner where one is printed, a printed verdict (crosses, stops or unstated), the
+printed reason and its source. Given a claim that a relationship crosses or stops, it reports
+whether the claim agrees with the printed row. It checks consistency with print. It does not run
+the rule.
+
+## 6. Limits
+
+- The sheet changed across nine rounds. Each round's key and predictions were written first and
+  every round is reported, but this is a search over sheets.
+- Five readers a round, all one model family.
+- Book 1 prints a placement for one physics statement, gravity. The round 9 placements are the
+  readers' own.
+- Round 8 hands readers the printed reason. It shows the reason is enough once stated, not that a
+  reader finds it alone.
+- The checker carries only two sides. Its rows have a physical form and a nonphysical partner, and
+  no field for the co-created result.

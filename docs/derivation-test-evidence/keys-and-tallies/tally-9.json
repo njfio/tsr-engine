@@ -1,0 +1,200 @@
+{
+ "rows": {
+  "A": {
+   "K": 5,
+   "T": 0,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "NONE": 5
+   }
+  },
+  "B": {
+   "K": 5,
+   "T": 0,
+   "sure": 1,
+   "hit": 5,
+   "place": {
+    "RADIATION": 3,
+    "LIMITED": 2
+   }
+  },
+  "C": {
+   "K": 1,
+   "T": 4,
+   "sure": 0,
+   "hit": 4,
+   "place": {
+    "LIMITED": 5
+   }
+  },
+  "D": {
+   "K": 5,
+   "T": 0,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "NONE": 5
+   }
+  },
+  "E": {
+   "K": 3,
+   "T": 2,
+   "sure": 0,
+   "hit": 3,
+   "place": {
+    "NONE": 1,
+    "LIMITED": 3,
+    "RADIATION": 1
+   }
+  },
+  "F": {
+   "K": 3,
+   "T": 2,
+   "sure": 0,
+   "hit": 3,
+   "place": {
+    "NONE": 1,
+    "LIMITED": 3,
+    "RADIATION": 1
+   }
+  },
+  "G": {
+   "K": 5,
+   "T": 0,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "RESISTANT": 5
+   }
+  },
+  "H": {
+   "K": 0,
+   "T": 5,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "RESISTANT": 5
+   }
+  },
+  "I": {
+   "K": 0,
+   "T": 5,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "RESISTANT": 4,
+    "LIMITED": 1
+   }
+  },
+  "J": {
+   "K": 5,
+   "T": 0,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "NONE": 4,
+    "LIMITLESS": 1
+   }
+  },
+  "K": {
+   "K": 0,
+   "T": 5,
+   "sure": 2,
+   "hit": 0,
+   "place": {
+    "RESISTANT": 4,
+    "ATTRACTION": 1
+   }
+  },
+  "L": {
+   "K": 0,
+   "T": 5,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "RESISTANT": 5
+   }
+  },
+  "M": {
+   "K": 5,
+   "T": 0,
+   "sure": 1,
+   "hit": 5,
+   "place": {
+    "NONE": 2,
+    "MOMENTUM": 3
+   }
+  },
+  "N": {
+   "K": 5,
+   "T": 0,
+   "sure": 0,
+   "hit": 0,
+   "place": {
+    "NONE": 2,
+    "RADIATION": 3
+   }
+  },
+  "O": {
+   "K": 5,
+   "T": 0,
+   "sure": 5,
+   "hit": 5,
+   "place": {
+    "MOMENTUM": 4,
+    "RESISTANT": 1
+   }
+  },
+  "P": {
+   "K": 5,
+   "T": 0,
+   "sure": 3,
+   "hit": 5,
+   "place": {
+    "NONE": 4,
+    "LIMITED": 1
+   }
+  },
+  "Q": {
+   "K": 3,
+   "T": 2,
+   "sure": 0,
+   "hit": null,
+   "place": {
+    "NONE": 1,
+    "LIMITED": 4
+   }
+  },
+  "R": {
+   "K": 0,
+   "T": 5,
+   "sure": 5,
+   "hit": null,
+   "place": {
+    "RESISTANT": 5
+   }
+  }
+ },
+ "reproduced": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "G",
+  "H",
+  "I",
+  "J",
+  "L",
+  "M",
+  "O",
+  "P"
+ ],
+ "xtab": {
+  "none/KEEPS": 25,
+  "side/KEEPS": 23,
+  "side/TURNS": 34,
+  "centre/KEEPS": 7,
+  "centre/TURNS": 1
+ }
+}
