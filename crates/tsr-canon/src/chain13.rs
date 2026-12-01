@@ -612,7 +612,7 @@ pub fn odd_loops(edges: &[&Edge]) -> usize {
 
 // ---- The report ----
 
-fn place(real: usize, shuffled: &[usize]) -> (usize, usize, usize) {
+pub fn place(real: usize, shuffled: &[usize]) -> (usize, usize, usize) {
     let above = shuffled.iter().filter(|s| real > **s).count();
     let below = shuffled.iter().filter(|s| real < **s).count();
     (above, below, shuffled.len() - above - below)
@@ -628,7 +628,7 @@ fn verdict_line(above: usize, below: usize, more: &str, less: &str, same: &str) 
     }
 }
 
-fn share(log2_fit: Option<u32>, n: usize) -> String {
+pub fn share(log2_fit: Option<u32>, n: usize) -> String {
     match log2_fit {
         None => format!("0 of {} markings (0 of 2^{n})", 1u128 << n),
         Some(k) => format!("{} of {} markings (2^{k} of 2^{n})", 1u128 << k, 1u128 << n),
@@ -643,7 +643,7 @@ fn shape(edges: &[&Edge]) -> (usize, usize, usize, usize) {
     (edges.len(), terms.len(), pieces(edges).len(), loops(edges))
 }
 
-fn shape_line(edges: &[&Edge]) -> String {
+pub fn shape_line(edges: &[&Edge]) -> String {
     let (e, t, p, l) = shape(edges);
     format!(
         "{e} statements over {t} quantities, in {p} piece(s), {l} independent loops \

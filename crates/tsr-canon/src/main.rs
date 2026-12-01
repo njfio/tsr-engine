@@ -10,6 +10,7 @@ use clap::{Parser, Subcommand, ValueEnum};
 use tsr_canon::chain::{report, ChainData};
 use tsr_canon::chain12;
 use tsr_canon::chain13;
+use tsr_canon::chain14;
 use tsr_canon::functor;
 use tsr_canon::{canon, Claim, CoCreatedOutcome, Outcome};
 
@@ -38,7 +39,8 @@ enum Command {
     },
     /// The mirror as a functor: composition, identities, signs and the centre (docs/mirror-functor.md).
     Chain {
-        /// A round 13 answer file (id to keeps, turns or none); repeatable, labelled by file name.
+        /// A round 13 or round 14 answer file (id to keeps, turns or none); repeatable, labelled by
+        /// file name. A file whose ids all start `c14-` is a round 14 file.
         #[arg(long = "answers", value_name = "PATH")]
         answers: Vec<std::path::PathBuf>,
     },
@@ -106,16 +108,33 @@ fn main() -> ExitCode {
                     return ExitCode::from(4);
                 }
             };
+            let round14 = match chain14::Data14::embedded() {
+                Ok(d) => d,
+                Err(e) => {
+                    eprintln!("tsr-canon: {e}");
+                    return ExitCode::from(4);
+                }
+            };
             let mut files = Vec::new();
+            let mut files14 = Vec::new();
             for path in &answers {
-                match chain13::load_answers(path, &round13) {
-                    Ok(f) => {
-                        let label = path.file_name().map_or_else(
-                            || path.display().to_string(),
-                            |n| n.to_string_lossy().into_owned(),
-                        );
-                        files.push((label, f));
+                let label = path.file_name().map_or_else(
+                    || path.display().to_string(),
+                    |n| n.to_string_lossy().into_owned(),
+                );
+                match chain14::round14_answers(path, &round14) {
+                    Ok(Some(f)) => {
+                        files14.push((label, f));
+                        continue;
                     }
+                    Ok(None) => {}
+                    Err(e) => {
+                        eprintln!("tsr-canon: {}: {e}", path.display());
+                        return ExitCode::from(4);
+                    }
+                }
+                match chain13::load_answers(path, &round13) {
+                    Ok(f) => files.push((label, f)),
                     Err(e) => {
                         eprintln!("tsr-canon: {}: {e}", path.display());
                         return ExitCode::from(4);
@@ -123,6 +142,7 @@ fn main() -> ExitCode {
                 }
             }
             print!("{}", chain13::report(&round13, &data, &kinds, &files));
+            print!("{}", chain14::report(&round14, &centre, &files14));
             ExitCode::SUCCESS
         }
         Command::Check {
