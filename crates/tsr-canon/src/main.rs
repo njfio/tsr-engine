@@ -1,11 +1,14 @@
 //! `tsr-canon` — check a claim against the crossings and stops the TSR books print.
 //!
 //! Exit codes: 0 agree, 1 contradict, 3 not covered, 2 usage error, 4 bad data. With
-//! `--co-created`, a clash counts as contradict and not printed as not covered.
+//! `--co-created`, a clash counts as contradict and not printed as not covered. `chain` prints the
+//! chain check report and exits 0 (4 on bad data); a fork is reported, never an error.
 
 use std::process::ExitCode;
 
 use clap::{Parser, Subcommand, ValueEnum};
+use tsr_canon::chain::{report, ChainData};
+use tsr_canon::functor;
 use tsr_canon::{canon, Claim, CoCreatedOutcome, Outcome};
 
 #[derive(Parser)]
@@ -31,6 +34,8 @@ enum Command {
         #[arg(long)]
         co_created: Option<String>,
     },
+    /// The mirror as a functor: composition, identities, signs and the centre (docs/mirror-functor.md).
+    Chain,
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -51,6 +56,25 @@ fn main() -> ExitCode {
     match cli.command {
         Command::Validate => {
             println!("{} rows load and validate", canon.rows.len());
+            ExitCode::SUCCESS
+        }
+        Command::Chain => {
+            let data = match ChainData::embedded(&canon) {
+                Ok(data) => data,
+                Err(e) => {
+                    eprintln!("tsr-canon: {e}");
+                    return ExitCode::from(4);
+                }
+            };
+            let (kinds, centre) = match functor::embedded() {
+                Ok(both) => both,
+                Err(e) => {
+                    eprintln!("tsr-canon: functor data does not parse: {e}");
+                    return ExitCode::from(4);
+                }
+            };
+            print!("{}", report(&data, &canon));
+            print!("{}", functor::report(&data, &canon, &kinds, &centre));
             ExitCode::SUCCESS
         }
         Command::Check {

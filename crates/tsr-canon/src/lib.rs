@@ -19,6 +19,9 @@
 
 #![forbid(unsafe_code)]
 
+pub mod chain;
+pub mod functor;
+
 use std::collections::BTreeSet;
 
 use serde::Deserialize;
@@ -69,6 +72,24 @@ pub enum CoCreated {
     Printed { result: String, page: u16 },
 }
 
+/// Whether a book prints that the row's relationship keeps its shape or turns around across the
+/// mirror (Book 1 v58 p. 20). Never inferred from `verdict`. Absent reads as not printed.
+#[derive(Clone, Debug, Default, PartialEq, Eq, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Mirror {
+    /// No book prints keeps or turns for this row.
+    #[default]
+    NotPrinted,
+    /// The answer, the book, the page or chapter file and line, and the quote.
+    Printed {
+        answer: chain::Answer,
+        book: u8,
+        #[serde(rename = "where")]
+        location: String,
+        quote: String,
+    },
+}
+
 /// Where a row is printed.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 pub struct Source {
@@ -91,6 +112,8 @@ pub struct Row {
     /// The nonphysical partner, only where the printed text names one.
     pub partner: Option<String>,
     pub co_created: CoCreated,
+    #[serde(default)]
+    pub mirror: Mirror,
     pub verdict: Verdict,
     /// The printed reason, verbatim.
     pub reason: Option<String>,
@@ -199,6 +222,26 @@ impl Canon {
             if let CoCreated::Printed { result, .. } = &row.co_created {
                 if result.trim().is_empty() {
                     return Err(empty("co_created.result"));
+                }
+            }
+            if let Mirror::Printed {
+                book,
+                location,
+                quote,
+                ..
+            } = &row.mirror
+            {
+                if location.trim().is_empty() {
+                    return Err(empty("mirror.where"));
+                }
+                if quote.trim().is_empty() {
+                    return Err(empty("mirror.quote"));
+                }
+                if !(1..=3).contains(book) {
+                    return Err(CanonError::Book {
+                        id: row.id.clone(),
+                        book: *book,
+                    });
                 }
             }
             if row.verdict == Verdict::Stops && row.partner.is_some() {
