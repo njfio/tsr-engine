@@ -1,0 +1,22 @@
+ROUND 11 PRE-REGISTRATION (no-rule baseline), written before any round-11 reader was started: 2026-12-01T09:54:34
+Sheets fingerprint (sha256 of blind11n reader1..reader5 joined in order, first 16): 91df1b353795393d
+
+Why: the owner asked whether the test is actually valid. In ten rounds no reader was ever given the same statements WITHOUT the rule. So nothing yet shows how many of the printed answers a reader reaches with no rule at all. This is a control, not an eleventh version of the sheet: no change is made to any rule sheet.
+
+The sheet: round 4's five sheets (p. 20 rule paragraph only, must choose), with the rule paragraph and every mention of "the rule" in the task removed. Statements, their shuffled order and the answer format are byte-identical to round 4. Five fresh Sonnet readers, same briefing as every round.
+
+Key unchanged: A B D E F G J K M O P KEEPS; C H I L N TURNS. Q, R probes not scored.
+
+Comparison (from the saved round 4 answers, same sheets WITH the rule): readers scored 13, 13, 14, 14, 14 of 16, mean 13.6; 13 statements reproduced.
+Reference lines: a reader answering KEEPS to everything scores 11 of 16; TURNS to everything scores 5; a coin averages 8.
+
+Measures: (1) mean printed answers per reader out of 16; (2) statements reproduced (at least 4 of 5 give the printed answer); (3) how many readers turn each of C, H, I, L.
+
+What each outcome will be taken to mean, fixed now:
+  - Baseline mean 10.5 or lower: the rule paragraph accounts for the gap up to 13.6. The test is measuring the rule.
+  - Baseline mean 12.6 or higher: the rule paragraph adds little to a reader's own guess. The 13 to 14 figures cannot be credited to the rule, and the owner is told so plainly.
+  - Between 10.5 and 12.6: the rule adds something and part of the score is the reader's own guess.
+
+Forecast: my forecasts were wrong on rounds 6, 7, 9 and 10, so none is offered as likely. For the record only, my guess is a mean between 8 and 11.
+
+Limits known now: five readers, one model family; "no rule" readers still see the word mirror and the note on Movement; the baseline shows what the rule adds for these readers on these sixteen statements, not whether the rule is right.

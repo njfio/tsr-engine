@@ -26,9 +26,10 @@ Every count below is taken from the files in `docs/derivation-test-evidence/`.
 - **The 38-row score shows only that the books agree with themselves.** The scorer knew every
   printed verdict and used the books' own table to score them (section 4).
 - **The evidence is the blind check.** Fresh readers who must choose give the printed direction on
-  12 to 14 of 16 statements. Gravity comes out as printed only when the sheet carries Book 1's
-  printed reason that energy does the curving: 4 of 5 with it, 0 of 55 without it. Interference
-  never comes out: 0 of 60.
+  12 to 14 of 16 statements on the rule sheets, and on 12 of 16 with no rule at all (round 11). Most
+  of that score is the reader's own guess, so it cannot be credited to the rule. Gravity comes out as
+  printed only when the sheet carries Book 1's printed reason that energy does the curving: 4 of 5
+  with it, 0 of 55 on rule sheets without it. Interference never comes out: 0 of 60 with the rule.
 
 ## 2. The three-part model, in Book 1's words
 
@@ -95,10 +96,10 @@ own reading.
 
 - Before any reader started, the answer key, the scoring rule and the predictions were written to
   disk (`keys-and-tallies/key*.txt`, each with its time).
-- 5 fresh readers a round, each a new Sonnet sub-agent. 60 readers over ten rounds.
-- Each reader gets one sheet: the Book 1 p. 20 rule paragraph, any added passages, and 18 statements
-  in shuffled order. 16 are scored against Book 1's printed verdict. 2 are probes that Book 3 stops
-  (two clocks, escape velocity) and are not scored.
+- 5 fresh readers a round, each a new Sonnet sub-agent. 65 readers over eleven rounds.
+- Each reader gets one sheet: the Book 1 p. 20 rule paragraph (left out in round 11, the control),
+  any added passages, and 18 statements in shuffled order. 16 are scored against Book 1's printed
+  verdict. 2 are probes that Book 3 stops (two clocks, escape velocity) and are not scored.
 - A statement is **reproduced** when at least 4 of 5 readers give the printed answer. Declining
   counts as not giving it.
 
@@ -109,7 +110,7 @@ energy one thing (keeps); H cost of speed (turns); I nothing with mass reaches t
 (turns); J space and time one continuum (keeps); K gravity (keeps); L friction (turns); M third law
 (keeps); N interference (turns); O energy-momentum relation (keeps); P invariant interval (keeps).
 
-### All ten rounds
+### All eleven rounds
 
 | Round | What the sheet carried | Could decline? | Reproduced of 16 |
 | --- | --- | --- | --- |
@@ -125,6 +126,7 @@ energy one thing (keeps); H cost of speed (turns); I nothing with mass reaches t
 | 10A | round 9 with the whole reference table (pp. 170–172) + the p. 116 question step | no | 14 |
 | 10B | 10A with the gravity line worded as energy | no | 14 |
 | 10C | round 9 with only the gravity line worded as energy (control) | no | 14 |
+| 11 | round 4's sheets with the rule paragraph taken out (no-rule control) | no | 12 |
 
 Kept off every sheet: "Gravity reflects as Attraction" (p. 117), "gravity’s reflection" (p. 170) and
 "if seven keeps its shape, gravity does too" (p. 117). Rounds 9 and 10 also left off the p. 117 reason
@@ -134,38 +136,39 @@ that round 8 carried.
 
 Number of 5 readers who gave the printed answer:
 
-| Statement | Printed | R4 | R5 | R6 | R8 | R9 | R10A | R10B | R10C |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A observers | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| B speed of light | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| C no shared now | turns | 3 | 4 | 4 | 5 | 4 | 5 | 5 | 5 |
-| D no preferred frame | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| E moving clock | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 |
-| F moving length | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 |
-| G mass and energy | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| H cost of speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| I mass and light speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| J space-time continuum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| K gravity | keeps | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
-| L friction | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| M third law | keeps | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 |
-| N interference | turns | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| O energy-momentum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| P interval | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
-| **Reproduced** | | **13** | **14** | **14** | **13** | **12** | **14** | **14** | **14** |
+| Statement | Printed | R4 | R5 | R6 | R8 | R9 | R10A | R10B | R10C | R11 no rule |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A observers | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| B speed of light | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| C no shared now | turns | 3 | 4 | 4 | 5 | 4 | 5 | 5 | 5 | 4 |
+| D no preferred frame | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| E moving clock | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 | 0 |
+| F moving length | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 | 0 |
+| G mass and energy | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 |
+| H cost of speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| I mass and light speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 |
+| J space-time continuum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| K gravity | keeps | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 1 |
+| L friction | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| M third law | keeps | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 |
+| N interference | turns | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| O energy-momentum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| P interval | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| **Reproduced** | | **13** | **14** | **14** | **13** | **12** | **14** | **14** | **14** | **12** |
 
 Probes: escape velocity turned 5 of 5 in every round. Two clocks, must-choose rounds: R4 5 keep;
 R5 2 keep, 3 turn; R6 4 keep, 1 turn; R8 3 keep, 2 turn; R9 3 keep, 2 turn; R10A 4 keep, 1 turn;
-R10B 3 keep, 2 turn; R10C 4 keep, 1 turn.
+R10B 3 keep, 2 turn; R10C 4 keep, 1 turn; R11 5 turn.
 
 ### What the rounds show
 
-**Gravity.** Kept 0 of 55 times in the nine rounds without the printed reason, and 4 of 5 times
-with it (round 8). In rounds 6 and 7 the centre was on the sheet but nothing tied gravity to it; all
-ten readers turned gravity over, giving "more mass means more warping". In round 8 the four who kept
-it each gave the work of the one shared energy. The round 8 sheet did not make readers keep
-everything with energy in it: cost of speed, nothing with mass reaches the speed of light, and
-escape velocity all turned 5 of 5.
+**Gravity.** Kept 0 of 55 times in the nine rule rounds without the printed reason, and 4 of 5 times
+with it (round 8). With no rule (round 11), 1 of 5 kept it. In rounds 6 and 7 the centre was on the
+sheet but nothing tied gravity to it; all ten readers turned gravity over, giving "more mass means
+more warping". In round 8 the four who kept it each gave the work of the one shared energy. The
+round 8 sheet did not make readers keep everything with energy in it: cost of speed, nothing with
+mass reaches the speed of light, and escape velocity all turned 5 of 5. Readers with no rule turned
+them too (round 11), so this shows only that the energy sentence was not taken as a blanket keep.
 
 **Round 9, the property table.** Gravity kept 0 of 5. Four readers placed it at Resistant and one at
 Attraction; all five turned it. Asking through the table did not by itself send readers to the
@@ -241,7 +244,7 @@ probes, 5 readers, 2 sheets):
 Resistance turned 68 of 68; identity, the one energy and none kept 112 of 112. Readers gave the
 one-energy answer to things that are the same for everyone (observers, speed of light, no preferred
 frame, third law), never to gravity. The step did not make readers keep everything: cost of speed,
-the mass limit and friction each turned 15 of 15.
+the mass limit and friction each turned 15 of 15. Readers with no rule turned them too (round 11).
 
 This matches what Book 1 already prints of its own blind runs: "They split on gravity, and the split
 taught me something. Given a mirror with only two sides, they turned it over. TSR has three: the two
@@ -249,8 +252,44 @@ sides and the continuum where they meet, with one energy in it. Told about the m
 gravity’s shape, and two gave my reason without being told it: what bends space and time is energy.
 Others still turned it over." (p. 117)
 
-**Interference.** 0 of 60 over ten rounds. Book 1 argues it on p. 118: "Take the positions away and
-there’s nowhere for a null to be." (p. 118) That argument was on no sheet.
+**Round 11, the control with no rule.** The owner asked whether the test is actually valid. In ten
+rounds no reader had been given the sixteen statements without the rule, so nothing showed how many
+printed answers a reader reaches with no rule at all
+(`blind-round-11-no-rule-control-2026-12-01.md`). The sheets are round 4's five, with the rule
+paragraph and every mention of the rule taken out; the statements, their order and the answer format
+are unchanged. Readers were told only that a book describes a mirror, that each relationship keeps
+its shape or turns around, and that they had not been given the book's rule.
+
+| | No rule (round 11) | Rule paragraph (round 4, same sheets) | Three parts (round 10) |
+| --- | --- | --- | --- |
+| Printed answers per reader, of 16 | 12, 14, 12, 12, 10 | 13, 13, 14, 14, 14 | |
+| Mean per reader | 12.0 | 13.6 | |
+| Statements reproduced, of 16 | 12 | 13 | 14 |
+
+The decision rule fixed beforehand: a mean of 10.5 or lower would mean the rule accounts for the gap
+to 13.6; 12.6 or higher would mean it adds little; between the two, the rule adds something and part
+of the score is the reader's own guess. The mean of 12.0 falls in the middle band, nearer the upper
+line. So most of the score is not the rule, and the figures of 13 and 14 cannot be credited to it.
+
+The differences are four statements. The moving clock and the moving length were kept by 0 of 5 with
+no rule and 5 of 5 with it: the whole of the rule's visible gain on these sheets. Gravity was kept by
+1 of 5 with no rule and 0 of 55 with the rule and without the printed reason. Interference was turned
+by 2 of 5 with no rule and 0 of 60 with it. On those two the rule moves readers away from print, and
+Book 1 settles them by further printed reasons (pp. 117, 118).
+
+A reader with no rule keeps symmetries and identities and flips anything with a direction: "Time
+dilation is a slowing, so its mirror plausibly speeds up." "Dissipation is a one-way loss of motion;
+its mirror would plausibly run the other way." That guess agrees with print on 12 statements. It also
+sorts: cost of speed and friction turned 5 of 5, the mass limit and no shared now 4 of 5. So readers
+turning the ones that turn is not a sign the rule is working.
+
+What still stands: readers given the rule apply it the same way. On the two sheets that asked the
+author's question, the answer fixed the verdict in 180 answers of 180. That is agreement between
+independent readers on how the rule is applied, and it is the one thing this test has shown.
+
+**Interference.** 0 of 60 over the ten rule rounds; 2 of 5 turned it with no rule (round 11). Book 1
+argues it on p. 118: "Take the positions away and there’s nowhere for a null to be." (p. 118) That
+argument was on no sheet.
 
 **Moving clock and moving length.** 3 of 5 each in rounds 8 and 9, after 5 of 5 in rounds 4 and 6.
 In round 9 readers placed them on Limited or Radiation and split on whether that turns them. The p. 16
@@ -271,6 +310,7 @@ longer sheet from chance.
 | 8 | Predicted escape velocity would drop to 2 or 3 turned; stayed 5. Predicted E and F at 4 or more; 3. Predicted total 15; 13. | Gravity 4 of 5. |
 | 9 | Predicted gravity placed at Attraction by 4 or 5; 1. Predicted gravity kept by 2; 0. Predicted E and F at 4; 3. Predicted total 13 or 14; 12. | Cost of speed, friction, escape velocity turned; C at 4; interference 0. |
 | 10 | Predicted gravity kept by 1 on 10A, 4 on 10B and 3 on 10C; 0 on each. Predicted 10A's question answers for gravity as Resistance 3, Energy 2, and 10B's as Energy 4 or 5; Resistance 5 on both. Predicted gravity placed Resistant 3, Attraction 2 on 10A, Momentum 3, Attraction 2 on 10B, and Momentum 4 on 10C; Resistant 5, Resistant 5, and Resistant 3, Attraction 2. Predicted E and F at 3; 4 on every sheet. Predicted totals 12, 13, 12; 14 each. | Gravity not reproduced on 10A. Escape velocity, the mass limit and friction turned; mass and energy and the energy-momentum relation kept 5 of 5; third law at 4 or more; A, B, D, J, P kept; interference 0. |
+| 11 | Guessed a no-rule mean between 8 and 11; 12.0. | |
 
 ## 4. What the 38-row score was
 
@@ -319,8 +359,9 @@ nonphysical cell `C² × M = E`.
 
 ## 6. Limits
 
-- The sheet changed across ten rounds. Each round's key and predictions were written first and
-  every round is reported, but this is a search over sheets.
+- The rule sheet changed across ten rounds; round 11 is a control, not a new version. Each round's
+  key and predictions were written first and every round is reported, but this is a search over
+  sheets.
 - Five readers a round, all one model family.
 - Book 1 prints a placement for one physics statement, gravity. The round 9 and 10 placements are
   the readers' own.
@@ -334,6 +375,11 @@ nonphysical cell `C² × M = E`.
   applied consistently. It does not show the rule is right.
 - The test measures whether a stranger who has never seen the author's answers reaches them from the
   author's printed words. It cannot show TSR true or false.
+- The sixteen statements can mostly be reached by a guess: 12 of 16 with no rule (round 11). Only
+  statements where a guess and the rule differ can show the rule working; on these sheets that is
+  the moving clock and the moving length.
+- The no-rule readers still saw the words mirror, keeps and turns, and the note on Movement. The
+  statements were worded by the Director, not taken from a textbook.
 - The checker's co-created field is "not printed" on 35 of its 60 rows; 27 of them are Book 3
   physics statements. Book 1 prints a co-created result for the table's rows and for gravity, not
   for the rest.
@@ -342,3 +388,14 @@ nonphysical cell `C² × M = E`.
   space-time; that curvature is gravity.", and readers kept it 0 of 10. The only round in which
   readers kept gravity's shape was round 8 (4 of 5), and round 8's sheet is the one that carried
   Book 1's p. 117 sentence that energy is what curves space and time.
+
+### What a valid version needs
+
+1. Statements where a no-rule guess and the rule give different answers. Only those can show the
+   rule working. On the present sheet the two groups' majority answers differ on only two
+   statements, the moving clock and the moving length.
+2. New statements that are in none of the three books, with the author's own answers written down
+   before the author sees any reader's.
+3. The no-rule sheet run beside every rule sheet, every time, and the two reported together.
+4. One frozen sheet, with no changes after any result is seen.
+5. Readers from other model families, and a few people.
