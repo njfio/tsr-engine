@@ -157,3 +157,104 @@ changed with mass or distance or stayed without them. What the report will say:
 
 If fewer than five links are counted, the report says that before any of the above, and that a
 control on so few links cannot separate the table from chance.
+
+## Addendum: the mirror as a functor (2026-12-01)
+
+Added after the owner asked for the category-theory model this trial began from (the proposal of
+2026-11-30, sections 1 and 4), corrected from its two sides to the three parts. Everything above
+stands. The report is now `docs/mirror-functor.md` in place of `docs/chain-check.md`; the
+subcommand stays `tsr-canon chain`.
+
+**A run has already happened.** Before this addendum, `tsr-canon chain` ran once against the
+printed answers, with the composition check above (a). It counted one link, adds b3-table-12 to
+b3-table-13, which stayed with an extra sorted as distance; no same or chain link was written.
+Every check below (b, c, d and the centre count) is declared after that first run, and the report
+labels each one "declared after the first run". The blind links file is not edited; new blind
+material goes in a new file, committed before use.
+
+### The model
+
+- **Objects** are terms. Each sits in one of the three places by the fixed table above.
+- **Arrows** are relationships between terms: a source term, a target term, and a kind. The kind
+  is **direct** (more of one gives more of the other), **inverse** (more gives less), or
+  **identity or definition** (two names for one thing, or one term defined from others).
+- Arrows compose, and kinds compose by sign: direct with direct is direct, inverse with inverse is
+  direct, one of each is inverse. Each term has its identity arrow. This is a category graded by
+  the two-element group.
+- **The mirror is a functor** from the physical side to the nonphysical side that leaves the
+  centre where it is. On objects it is the printed table. On arrows it carries each relationship
+  to its reflection. **Keeps** means the arrow is carried with the same kind; **turns** means with
+  the opposite kind.
+
+No category-theory library is used. The checks need only the arithmetic of two values.
+
+### What the functor laws give to check
+
+All counts use printed answers only, and each count has the 1,000-shuffle control beside it (same
+seed, same shuffles as above).
+
+**a. Composition.** As above, no change. It is reported under both laws in d.
+
+**b. Identities and definitions.** A functor carries an isomorphism to an isomorphism, so an
+identity or definition reflects to one of the same form and has nothing to turn. In the code this
+is a consequence of how kinds reflect (turning an identity gives the same identity), not a flag.
+- New blind file `data/chain/blind-kinds.json`, committed before use. A fresh Sonnet sub-agent,
+  physics only, given only `data/chain/statements.json`, says for each row: whether it is a
+  relationship; whether a textbook treats it as a definition or an identity (with a reference);
+  whether it relates exactly two quantities or more; and for exactly two, the two quantities (in
+  plain physics names, the same name for the same quantity on every row) and whether more of one
+  gives more (direct) or less (inverse) of the other.
+- Report: of the rows marked identity or definition that have a printed answer, how many print
+  keeps. Each that prints turns is a fork, with its printed reason or "none found". Also: of the
+  rows not so marked that have a printed answer, how many print keeps. Neither count is judged.
+- Only rows in `statements.json` can be marked; a row with a printed answer but no physics
+  statement is listed as not in this check.
+
+**c. One sign for each term.** Give every term a plus or a minus; a relationship turns exactly
+when its two terms carry different signs. Whether such an assignment exists is the balance
+question for a signed graph (Harary 1953).
+- Used: rows the blind kinds file gives as joining exactly two quantities, direct or inverse, with
+  a printed answer. Terms are matched by the blind file's quantity name, exactly, ignoring case.
+  Every other row is listed as "not used in the sign test", with why.
+- Each used row is one equation mod 2: sign of one term plus sign of the other equals its answer
+  (keep 0, turn 1).
+- Report the number of independent loops: relationships minus terms plus connected pieces. If it
+  is zero, an assignment always exists and the test had nothing to test; the report says so.
+- If an assignment exists: for each connected piece, its two groups (signs are fixed only up to
+  swapping a whole piece), the smaller group, and whether the terms the fixed extra mapping sorts
+  as mass or distance are on the smaller group. If none exists: the smallest set of relationships
+  that must be left out (searched by size, smallest first), each listed as a fork with its printed
+  reason or "none found".
+- Shuffle statistic: the smallest number of relationships that must be left out.
+
+**d. Two composition laws.**
+- **Parity**: two turns make a keep. Chain: C = A plus B mod 2. Adds: C = A, turned once if the
+  extra is mass or distance.
+- **Sticky**: a route that passes through mass or separation turns, however many times. Turn
+  absorbs: chain C turns if A or B turns; adds C turns if A turns or the extra is mass or distance.
+- For counted blind links, and separately for the printed links: how many hold under each law,
+  with shuffles beside each, and a list of the links where the two laws predict differently, with
+  the printed answers. Neither law is picked.
+
+### The centre
+
+Only these printed sentences are used: p. 55 "Limitless and limited together make Awareness."; p.
+56 "Collection and radiation together make Momentum." and "Receptive and resistant together make
+Attraction."; p. 170 the same three rows in the reference table; p. 117 "there's one energy, at
+the center, shared by both sides"; p. 169 "The equation runs across the middle: C² × M = E = m ×
+c²."
+- `data/chain/centre.json` holds four centre objects, each with one foot on each side and its
+  quotes: Limitless and Limited into Awareness; Receptive and Resistant into Attraction;
+  Collection and Radiation into Momentum; C² × M and m × c² into E. The mirror exchanges the two
+  feet and leaves the centre object fixed; a test checks that.
+- Count: of the rows with a printed answer whose blind terms include a term placed at the centre,
+  how many print keeps, with shuffles beside it. No explanation beyond the p. 117 quote.
+- The p. 172 and p. 117 tension recorded above stays recorded and unresolved.
+
+### The report adds
+
+"What category theory is used here" (one plain sentence each, with what it checks) and "Not built
+yet" (stops as a quotient; the filter at the centre as a reflector; culmination and entropy as
+colimit and limit; the four directions as a diagram; entities as dynamical systems; any
+machine-checked proof). Where a part does not fit the data, it is reported as "could not be
+tested" with the reason, not forced.
