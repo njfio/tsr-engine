@@ -4,10 +4,9 @@ use std::collections::{BTreeMap, BTreeSet};
 
 use tsr_canon::canon;
 use tsr_canon::chain::{Answer, ChainData};
-use tsr_canon::chain12::{Key, Mark};
 use tsr_canon::chain13::{
-    affine_fits, closes, fewest_left_out, law_fits, link_equations, load_key, sign_fits, Data13,
-    Equation, Names, VOCABULARY,
+    affine_fits, closes, fewest_left_out, file_answers, law_fits, link_equations, load_answers,
+    odd_loops, report, sign_fits, AnswerFile, Data13, Equation, Names, Reply, VOCABULARY,
 };
 use tsr_canon::functor::{loops, signs, Edge, Law};
 
@@ -240,18 +239,84 @@ fn edges_need_a_keeps_or_turns_answer_once_a_key_exists() {
 }
 
 #[test]
-fn a_missing_key_is_none_and_an_unknown_id_fails() {
+fn an_answer_file_loads_and_an_unknown_id_fails() {
     let d = data("");
-    let missing = std::path::Path::new("/nonexistent/round13/author-key.json");
-    assert!(load_key(missing, &d).unwrap().is_none());
+    let missing = std::path::Path::new("/nonexistent/round13/answers.json");
+    assert!(load_answers(missing, &d).is_err());
     let dir = std::env::temp_dir().join(format!("tsr-canon-chain13-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
-    let path = dir.join("author-key.json");
+    let path = dir.join("reader.json");
     std::fs::write(&path, r#"{"c99": "keeps"}"#).unwrap();
-    assert!(load_key(&path, &d).is_err());
-    std::fs::write(&path, r#"{"y2": "turns", "y3": "no_partner"}"#).unwrap();
-    assert_eq!(load_key(&path, &d).unwrap().unwrap().len(), 2);
+    assert!(load_answers(&path, &d).is_err());
+    std::fs::write(&path, r#"{"y1": "maybe"}"#).unwrap();
+    assert!(load_answers(&path, &d).is_err());
+    std::fs::write(&path, r#"{"y2": "turns", "y3": "none"}"#).unwrap();
+    let f = load_answers(&path, &d).unwrap();
+    assert_eq!(f.get("y3"), Some(&Reply::None));
+    assert_eq!(
+        file_answers(&f),
+        BTreeMap::from([("y2".to_string(), Turns)])
+    );
     std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn odd_loops_count_fundamental_loops_with_odd_turns() {
+    // Triangle a-b-c with one turns, plus a pair a-b keeps: tree a-b (e1), a-c (e3); loops e2, e4.
+    let es = [
+        edge("e1", "a", "b", Keeps),
+        edge("e2", "b", "c", Keeps),
+        edge("e3", "c", "a", Turns),
+        edge("e4", "a", "b", Keeps),
+    ];
+    assert_eq!(odd_loops(&es.iter().collect::<Vec<_>>()), 1);
+    let even = [edge("e1", "a", "b", Turns), edge("e2", "b", "a", Turns)];
+    assert_eq!(odd_loops(&even.iter().collect::<Vec<_>>()), 0);
+    let lone = [edge("s", "a", "a", Turns)];
+    assert_eq!(odd_loops(&lone.iter().collect::<Vec<_>>()), 1);
+}
+
+fn file(pairs: &[(&str, Reply)]) -> AnswerFile {
+    pairs.iter().map(|(k, r)| ((*k).to_string(), *r)).collect()
+}
+
+fn made_up_report(files: &[(String, AnswerFile)]) -> String {
+    let c = canon().unwrap();
+    let chain = ChainData::embedded(&c).unwrap();
+    let (kinds, _) = tsr_canon::functor::embedded().unwrap();
+    report(&data(CHAIN), &chain, &kinds, files)
+}
+
+#[test]
+fn a_made_up_file_that_fits_is_reported_as_a_fit_keeps_for_everything_reaches() {
+    let f = file(&[
+        ("y1", Reply::Keeps),
+        ("y2", Reply::Keeps),
+        ("y3", Reply::Keeps),
+        ("y4", Reply::Keeps),
+    ]);
+    let out = made_up_report(&[("fits.json".to_string(), f)]);
+    assert!(out.contains("=== Answer file fits.json ==="));
+    assert!(out.contains("fits.json: the answers fit one sign per term as built."));
+    assert!(out.contains("Keeps for everything also fits; this fit says no more than that."));
+    assert!(out.contains("fits.json: 1 of 1 counted links hold as built."));
+    assert!(!out.contains("No answer file was given"));
+}
+
+#[test]
+fn a_made_up_file_that_does_not_fit_lists_what_to_change() {
+    // y1 and y4 join the same two quantities; one keeps and one turns cannot both fit.
+    let f = file(&[
+        ("y1", Reply::Keeps),
+        ("y2", Reply::Keeps),
+        ("y3", Reply::None),
+        ("y4", Reply::Turns),
+    ]);
+    let out = made_up_report(&[("misses.json".to_string(), f)]);
+    assert!(out.contains("misses.json: the answers do not fit one sign per term as built."));
+    assert!(out.contains("mismatch with one sign per term as built: y"));
+    assert!(out.contains("left out 1: y3 (none)"));
+    assert!(out.contains("y3 has no keeps or turns answer"));
 }
 
 #[test]
@@ -290,26 +355,28 @@ fn the_report_runs_with_and_without_a_made_up_key() {
     let chain = ChainData::embedded(&c).unwrap();
     let (kinds, _) = tsr_canon::functor::embedded().unwrap();
     let d = Data13::embedded(&chain).unwrap();
-    let none = tsr_canon::chain13::report(&d, &chain, &kinds, None);
-    assert!(none.contains("is not there"));
+    let none = tsr_canon::chain13::report(&d, &chain, &kinds, &[]);
+    assert!(none.contains("No answer file was given"));
     assert!(none.contains("-- Names as given --"));
     assert!(none.contains("-- Names split by sense --"));
-    // A made-up key, alternating marks; it exercises the code and stands for no one's answers.
-    let marks = [
-        Mark::Keeps,
-        Mark::Turns,
-        Mark::Turns,
-        Mark::Keeps,
-        Mark::Skip,
+    // A made-up answer file, alternating replies; it exercises the code and stands for no one's
+    // answers.
+    let replies = [
+        Reply::Keeps,
+        Reply::Turns,
+        Reply::Turns,
+        Reply::Keeps,
+        Reply::None,
     ];
-    let key: Key = d
+    let f: AnswerFile = d
         .statements
         .iter()
         .enumerate()
-        .map(|(i, s)| (s.id.clone(), marks[i % 5]))
+        .map(|(i, s)| (s.id.clone(), replies[i % 5]))
         .collect();
-    let with = tsr_canon::chain13::report(&d, &chain, &kinds, Some(&key));
-    assert!(with.contains("The owner's key is there"));
+    let with = tsr_canon::chain13::report(&d, &chain, &kinds, &[("made-up.json".to_string(), f)]);
+    assert!(with.contains("=== Answer file made-up.json ==="));
     assert!(with.contains("c. One sign for each term, the 24"));
     assert!(with.contains("a. Composition, links among the 24"));
+    assert!(with.contains("-- made-up.json: Names split by sense --"));
 }

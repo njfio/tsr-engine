@@ -37,7 +37,11 @@ enum Command {
         co_created: Option<String>,
     },
     /// The mirror as a functor: composition, identities, signs and the centre (docs/mirror-functor.md).
-    Chain,
+    Chain {
+        /// A round 13 answer file (id to keeps, turns or none); repeatable, labelled by file name.
+        #[arg(long = "answers", value_name = "PATH")]
+        answers: Vec<std::path::PathBuf>,
+    },
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -60,7 +64,7 @@ fn main() -> ExitCode {
             println!("{} rows load and validate", canon.rows.len());
             ExitCode::SUCCESS
         }
-        Command::Chain => {
+        Command::Chain { answers } => {
             let data = match ChainData::embedded(&canon) {
                 Ok(data) => data,
                 Err(e) => {
@@ -102,17 +106,23 @@ fn main() -> ExitCode {
                     return ExitCode::from(4);
                 }
             };
-            let key13 = match chain13::load_key(std::path::Path::new(chain13::KEY_PATH), &round13) {
-                Ok(k) => k,
-                Err(e) => {
-                    eprintln!("tsr-canon: {e}");
-                    return ExitCode::from(4);
+            let mut files = Vec::new();
+            for path in &answers {
+                match chain13::load_answers(path, &round13) {
+                    Ok(f) => {
+                        let label = path.file_name().map_or_else(
+                            || path.display().to_string(),
+                            |n| n.to_string_lossy().into_owned(),
+                        );
+                        files.push((label, f));
+                    }
+                    Err(e) => {
+                        eprintln!("tsr-canon: {}: {e}", path.display());
+                        return ExitCode::from(4);
+                    }
                 }
-            };
-            print!(
-                "{}",
-                chain13::report(&round13, &data, &kinds, key13.as_ref())
-            );
+            }
+            print!("{}", chain13::report(&round13, &data, &kinds, &files));
             ExitCode::SUCCESS
         }
         Command::Check {

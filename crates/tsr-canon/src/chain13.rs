@@ -2,33 +2,29 @@
 //!
 //! Twenty-four statements over ten quantities, built so that checks a to d have links and loops
 //! to test. The blind reading is in `data/chain13/blind.json`, written from textbook physics and
-//! committed before this code. The owner's answers go in `data/chain13/author-key.json`. With no
-//! key, only what needs no key is printed, in two quantity-name versions: the ten names as given,
-//! and names split wherever the blind file records a different sense. The rules and the report's
-//! wording were fixed in `docs/chain-check-plan.md` (Round 13) before the run.
+//! committed before this code. There is no author key: answers come as answer files from blind
+//! readers (`tsr-canon chain --answers <path>`), each checked on its own. With no file, only what
+//! needs no answers is printed, in two quantity-name versions: the ten names as given, and names
+//! split wherever the blind file records a different sense. The rules and the report's wording
+//! were fixed in `docs/chain-check-plan.md` (Round 13 and its amendment) before the run.
 //!
 //! Every count can sit beside the exact number of keeps-or-turns markings that would fit. That is
 //! a count of patterns, not a prediction of any answer. Nothing here changes an answer.
 
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::{BTreeMap, BTreeSet, VecDeque};
 use std::fmt::Write as _;
 use std::path::Path;
 
 use serde::Deserialize;
 
 use crate::chain::{beside, shuffled_answers, Answer, ChainData, Counts, Link, SEED, SHUFFLES};
-use crate::chain12::{
-    count12, holds12, key_answers, predict12, Key, Link12, Mark, Statement, StatementKind,
-    Withdrawn,
-};
+use crate::chain12::{count12, holds12, predict12, Link12, Statement, StatementKind, Withdrawn};
 use crate::functor::{loops, pieces, sign_edges, signs, BlindKinds, Edge, Law};
 
 /// The stripped statements: id and text only.
 pub const STATEMENTS_JSON: &str = include_str!("../data/chain13/statements.json");
 /// The blind file, committed before this code.
 pub const BLIND_JSON: &str = include_str!("../data/chain13/blind.json");
-/// Where the owner's answers go. Read at run time; it may not exist.
-pub const KEY_PATH: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/data/chain13/author-key.json");
 
 /// The controlled vocabulary the blind reader was given.
 pub const VOCABULARY: [&str; 10] = [
@@ -115,7 +111,7 @@ impl Names {
 pub enum Chain13Error {
     #[error("round 13 data does not parse: {0}")]
     Parse(#[from] serde_json::Error),
-    #[error("round 13 key cannot be read: {0}")]
+    #[error("round 13 answer file cannot be read: {0}")]
     Read(#[from] std::io::Error),
     #[error("round 13 data is not consistent: {0}")]
     Invalid(String),
@@ -363,17 +359,41 @@ pub fn closes(a: &(String, String), b: &(String, String), c: &(String, String)) 
     shared.len() == 1 && ends == sc
 }
 
-/// Read the key if it is there; `None` when the file does not exist.
-pub fn load_key(path: &Path, data: &Data13) -> Result<Option<Key>, Chain13Error> {
-    if !path.exists() {
-        return Ok(None);
-    }
-    let key: Key = serde_json::from_str(&std::fs::read_to_string(path)?)?;
+/// One reader's reply to one statement.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Reply {
+    Keeps,
+    Turns,
+    None,
+}
+
+/// One answer file: statement id to reply. `none` and missing ids are left out.
+pub type AnswerFile = BTreeMap<String, Reply>;
+
+/// Read one answer file. Every id must be one of the 24.
+pub fn load_answers(path: &Path, data: &Data13) -> Result<AnswerFile, Chain13Error> {
+    let file: AnswerFile = serde_json::from_str(&std::fs::read_to_string(path)?)?;
     let ids = data.new_ids();
-    if let Some(id) = key.keys().find(|k| !ids.contains(*k)) {
-        return Err(invalid(format!("key names unknown statement {id:?}")));
+    if let Some(id) = file.keys().find(|k| !ids.contains(*k)) {
+        return Err(invalid(format!(
+            "answer file {} names unknown statement {id:?}",
+            path.display()
+        )));
     }
-    Ok(Some(key))
+    Ok(file)
+}
+
+/// The keeps and turns in a file.
+#[must_use]
+pub fn file_answers(file: &AnswerFile) -> BTreeMap<String, Answer> {
+    file.iter()
+        .filter_map(|(k, r)| match r {
+            Reply::Keeps => Some((k.clone(), Answer::Keeps)),
+            Reply::Turns => Some((k.clone(), Answer::Turns)),
+            Reply::None => None,
+        })
+        .collect()
 }
 
 // ---- Patterns that fit ----
@@ -502,32 +522,92 @@ pub fn law_fits(
     Some(n)
 }
 
-/// The fewest relationships to leave out so one sign per term exists, and one such set (the
-/// first found over term signings in order).
+/// The fewest relationships to leave out (or, the same number, answers to change) so one sign
+/// per term exists, and one such set: the first found over term signings in order.
 #[must_use]
 pub fn fewest_left_out(edges: &[&Edge]) -> (usize, Vec<usize>) {
-    let terms: Vec<&str> = edges
+    let terms: BTreeSet<&str> = edges
         .iter()
         .flat_map(|e| [e.u.as_str(), e.v.as_str()])
-        .collect::<BTreeSet<_>>()
-        .into_iter()
         .collect();
     let index: BTreeMap<&str, usize> = terms.iter().enumerate().map(|(i, t)| (*t, i)).collect();
-    let mut best: Option<Vec<usize>> = None;
-    for mask in 0u64..(1u64 << terms.len()) {
-        let bit = |t: &str| mask & (1 << index[t]) != 0;
-        let bad: Vec<usize> = edges
-            .iter()
-            .enumerate()
-            .filter(|(_, e)| (bit(&e.u) ^ bit(&e.v)) != e.answer.bit())
-            .map(|(i, _)| i)
-            .collect();
-        if best.as_ref().is_none_or(|b| bad.len() < b.len()) {
-            best = Some(bad);
+    let pairs: Vec<(u64, u64, bool)> = edges
+        .iter()
+        .map(|e| {
+            (
+                1u64 << index[e.u.as_str()],
+                1u64 << index[e.v.as_str()],
+                e.answer.bit(),
+            )
+        })
+        .collect();
+    let bad = |mask: u64, a: u64, b: u64, t: bool| ((mask & a != 0) ^ (mask & b != 0)) != t;
+    // Flipping every sign changes nothing, so the last term can stay plus.
+    let span = terms.len().saturating_sub(1);
+    let (mut best, mut best_mask) = (usize::MAX, 0u64);
+    for mask in 0u64..(1u64 << span) {
+        let mut n = 0;
+        for &(a, b, t) in &pairs {
+            if bad(mask, a, b, t) {
+                n += 1;
+                if n >= best {
+                    break;
+                }
+            }
+        }
+        if n < best {
+            (best, best_mask) = (n, mask);
+            if n == 0 {
+                break;
+            }
         }
     }
-    let best = best.unwrap_or_default();
-    (best.len(), best)
+    let set: Vec<usize> = pairs
+        .iter()
+        .enumerate()
+        .filter(|(_, (a, b, t))| bad(best_mask, *a, *b, *t))
+        .map(|(i, _)| i)
+        .collect();
+    (set.len(), set)
+}
+
+/// How many independent loops hold an odd number of turns. The loops are the fundamental loops of
+/// a spanning tree grown breadth-first from each piece's alphabetically first term, taking edges
+/// in order. The count depends on that choice; whether it is zero does not.
+#[must_use]
+pub fn odd_loops(edges: &[&Edge]) -> usize {
+    let mut next: BTreeMap<&str, Vec<(usize, &str)>> = BTreeMap::new();
+    for (i, e) in edges.iter().enumerate() {
+        next.entry(e.u.as_str())
+            .or_default()
+            .push((i, e.v.as_str()));
+        next.entry(e.v.as_str())
+            .or_default()
+            .push((i, e.u.as_str()));
+    }
+    let mut side: BTreeMap<&str, bool> = BTreeMap::new();
+    let mut tree = vec![false; edges.len()];
+    for start in next.keys() {
+        if side.contains_key(start) {
+            continue;
+        }
+        side.insert(start, false);
+        let mut queue = VecDeque::from([*start]);
+        while let Some(t) = queue.pop_front() {
+            for &(i, o) in &next[t] {
+                if !side.contains_key(o) {
+                    side.insert(o, side[t] ^ edges[i].answer.bit());
+                    tree[i] = true;
+                    queue.push_back(o);
+                }
+            }
+        }
+    }
+    edges
+        .iter()
+        .enumerate()
+        .filter(|(i, e)| !tree[*i] && (side[e.u.as_str()] ^ side[e.v.as_str()] ^ e.answer.bit()))
+        .count()
 }
 
 // ---- The report ----
@@ -571,9 +651,15 @@ fn shape_line(edges: &[&Edge]) -> String {
     )
 }
 
-/// The whole round 13 report, as plain text. `key` is `None` when no key exists.
+/// The whole round 13 report, as plain text: one section per answer file, labelled; with no
+/// file, only what needs no answers.
 #[must_use]
-pub fn report(data: &Data13, chain: &ChainData, kinds: &BlindKinds, key: Option<&Key>) -> String {
+pub fn report(
+    data: &Data13,
+    chain: &ChainData,
+    kinds: &BlindKinds,
+    files: &[(String, AnswerFile)],
+) -> String {
     let mut out = String::new();
     let _ = writeln!(out, "\n== Round 13: chain-built statements ==");
     let _ = writeln!(
@@ -602,25 +688,25 @@ pub fn report(data: &Data13, chain: &ChainData, kinds: &BlindKinds, key: Option<
             .collect::<Vec<_>>()
             .join("; ")
     );
-    match key {
-        None => {
-            let _ = writeln!(
-                out,
-                "\nThe owner's key, data/chain13/author-key.json, is not there. Only what needs no \
-                 key follows: no check is run and no count of answers is given."
-            );
-            let marked = data.marked();
-            let _ = writeln!(
-                out,
-                "b. Statements marked identity or definition: {} ({})",
-                marked.len(),
-                marked.join(", ")
-            );
-            for names in [Names::AsGiven, Names::Split] {
-                no_key(&mut out, data, &printed, names);
-            }
+    if files.is_empty() {
+        let _ = writeln!(
+            out,
+            "\nNo answer file was given (--answers), and there is no author key. Only what needs \
+             no answers follows: no check is run and no count of answers is given."
+        );
+        let marked = data.marked();
+        let _ = writeln!(
+            out,
+            "b. Statements marked identity or definition: {} ({})",
+            marked.len(),
+            marked.join(", ")
+        );
+        for names in [Names::AsGiven, Names::Split] {
+            no_key(&mut out, data, &printed, names);
         }
-        Some(key) => with_key(&mut out, data, chain, &printed, key),
+    }
+    for (label, file) in files {
+        with_file(&mut out, data, chain, &printed, label, file);
     }
     out
 }
@@ -723,46 +809,128 @@ fn no_key(out: &mut String, data: &Data13, printed: &[Edge], names: Names) {
     );
 }
 
-fn with_key(out: &mut String, data: &Data13, chain: &ChainData, printed: &[Edge], key: &Key) {
-    let owner = key_answers(key);
-    let _ = writeln!(
-        out,
-        "\nThe owner's key is there: {} marks, {} keeps or turns.",
-        key.len(),
-        owner.len()
-    );
-    for s in &data.statements {
-        match key.get(&s.id) {
-            Some(Mark::NoPartner) => {
-                let _ = writeln!(out, "  left out: {} (no partner)", s.id);
+/// One file's answers with the printed ones added, its shuffles and the three fixed patterns.
+struct Run<'a> {
+    label: &'a str,
+    own: BTreeMap<String, Answer>,
+    all: BTreeMap<String, Answer>,
+    shuffles: Vec<BTreeMap<String, Answer>>,
+    patterns: Vec<(&'static str, BTreeMap<String, Answer>)>,
+}
+
+impl Run<'_> {
+    /// Each fixed pattern's value, side by side.
+    fn beside_patterns(&self, f: impl Fn(&BTreeMap<String, Answer>) -> usize) -> String {
+        let parts: Vec<String> = self
+            .patterns
+            .iter()
+            .map(|(name, p)| format!("{name}: {}", f(p)))
+            .collect();
+        format!("fixed patterns: {}", parts.join("; "))
+    }
+
+    /// The plan's sentence for every fixed pattern that also reaches the file's result.
+    fn also(&self, out: &mut String, reaches: impl Fn(&BTreeMap<String, Answer>) -> bool) {
+        for (name, p) in &self.patterns {
+            if reaches(p) {
+                let mut first = name.chars();
+                let cap: String = first
+                    .next()
+                    .map(|c| c.to_uppercase().chain(first).collect())
+                    .unwrap_or_default();
+                let _ = writeln!(out, "  {cap} also fits; this fit says no more than that.");
             }
-            Some(Mark::Skip) => {
-                let _ = writeln!(out, "  left out: {} (skip)", s.id);
-            }
-            None => {
-                let _ = writeln!(out, "  left out: {} (no mark in the key)", s.id);
-            }
-            _ => {}
         }
     }
-    let mut all = owner.clone();
-    all.extend(chain.answers.iter().map(|(k, v)| (k.clone(), *v)));
-    let shuffles: Vec<BTreeMap<String, Answer>> = shuffled_answers(&owner, SEED, SHUFFLES)
-        .into_iter()
-        .map(|mut s| {
-            s.extend(chain.answers.iter().map(|(k, v)| (k.clone(), *v)));
-            s
+}
+
+/// The three fixed patterns, from the blind file alone, over the statements `own` answers.
+fn patterns(
+    data: &Data13,
+    own: &BTreeMap<String, Answer>,
+) -> Vec<(&'static str, BTreeMap<String, Answer>)> {
+    let make = |f: &dyn Fn(&str) -> Option<Answer>| -> BTreeMap<String, Answer> {
+        own.keys()
+            .filter_map(|k| f(k).map(|a| (k.clone(), a)))
+            .collect()
+    };
+    let by_kind = |id: &str| match data.statement(id).map(|s| s.kind) {
+        Some(StatementKind::Direct) => Some(Answer::Keeps),
+        Some(StatementKind::Inverse) => Some(Answer::Turns),
+        _ => None,
+    };
+    vec![
+        ("keeps for everything", make(&|_| Some(Answer::Keeps))),
+        ("turns for everything", make(&|_| Some(Answer::Turns))),
+        ("direct keeps, inverse turns", make(&by_kind)),
+    ]
+}
+
+fn with_file(
+    out: &mut String,
+    data: &Data13,
+    chain: &ChainData,
+    printed: &[Edge],
+    label: &str,
+    file: &AnswerFile,
+) {
+    let own = file_answers(file);
+    let left: Vec<String> = data
+        .statements
+        .iter()
+        .filter_map(|s| match file.get(&s.id) {
+            Some(Reply::None) => Some(format!("{} (none)", s.id)),
+            None => Some(format!("{} (missing)", s.id)),
+            Some(_) => None,
         })
         .collect();
+    let add_printed = |mut m: BTreeMap<String, Answer>| {
+        m.extend(chain.answers.iter().map(|(k, v)| (k.clone(), *v)));
+        m
+    };
+    let run = Run {
+        label,
+        all: add_printed(own.clone()),
+        shuffles: shuffled_answers(&own, SEED, SHUFFLES)
+            .into_iter()
+            .map(add_printed)
+            .collect(),
+        patterns: patterns(data, &own)
+            .into_iter()
+            .map(|(n, p)| (n, add_printed(p)))
+            .collect(),
+        own,
+    };
+    let _ = writeln!(out, "\n=== Answer file {label} ===");
     let _ = writeln!(
         out,
-        "Control: {SHUFFLES} shuffles of the owner's keeps and turns among the {} statements \
-         answered so, seed {SEED}. Printed answers are not shuffled.",
-        owner.len()
+        "{} keeps or turns; left out {}: {}",
+        run.own.len(),
+        left.len(),
+        if left.is_empty() {
+            "none".to_string()
+        } else {
+            left.join(", ")
+        }
     );
-    check_b(out, data, &owner, &all, &shuffles);
+    let _ = writeln!(
+        out,
+        "Control: {SHUFFLES} shuffles of this file's keeps and turns among its {} answered \
+         statements, seed {SEED}. Printed answers are not shuffled. Fixed patterns, from the blind \
+         file alone over the same statements: keeps for everything; turns for everything; direct \
+         keeps, inverse turns.",
+        run.own.len()
+    );
+    check_b(out, data, &run);
     for names in [Names::AsGiven, Names::Split] {
-        let _ = writeln!(out, "\n-- {} --", names.title());
+        let _ = writeln!(out, "\n-- {label}: {} --", names.title());
+        let remain = data.edges(names, Some(&run.own));
+        let _ = writeln!(
+            out,
+            "Independent loops that remain among the 24 with {} left out: {}",
+            left.len(),
+            loops(&remain.iter().collect::<Vec<_>>())
+        );
         composition(
             out,
             "a. Composition, links among the 24",
@@ -770,9 +938,7 @@ fn with_key(out: &mut String, data: &Data13, chain: &ChainData, printed: &[Edge]
             names,
             &[],
             &data.blind.links,
-            &owner,
-            &all,
-            &shuffles,
+            &run,
         );
         composition(
             out,
@@ -781,38 +947,28 @@ fn with_key(out: &mut String, data: &Data13, chain: &ChainData, printed: &[Edge]
             names,
             printed,
             &data.blind.cross_links,
-            &owner,
-            &all,
-            &shuffles,
+            &run,
         );
         sign_run(
             out,
             "c. One sign for each term, the 24",
             data,
             names,
-            &owner,
             &[],
-            &shuffles,
+            &run,
         );
         sign_run(
             out,
             "c. One sign for each term, with the printed relationships added",
             data,
             names,
-            &owner,
             printed,
-            &shuffles,
+            &run,
         );
     }
 }
 
-fn check_b(
-    out: &mut String,
-    data: &Data13,
-    owner: &BTreeMap<String, Answer>,
-    all: &BTreeMap<String, Answer>,
-    shuffles: &[BTreeMap<String, Answer>],
-) {
+fn check_b(out: &mut String, data: &Data13, run: &Run) {
     let _ = writeln!(
         out,
         "\nb. Identities and definitions keep (the same in both name versions)"
@@ -821,7 +977,7 @@ fn check_b(
     let answered: Vec<&str> = marked
         .iter()
         .copied()
-        .filter(|m| owner.contains_key(*m))
+        .filter(|m| run.own.contains_key(*m))
         .collect();
     if answered.is_empty() {
         let _ = writeln!(
@@ -836,8 +992,8 @@ fn check_b(
             .filter(|id| ans.get(**id) == Some(&Answer::Keeps))
             .count()
     };
-    let s: Vec<usize> = shuffles.iter().map(keeps).collect();
-    let real = keeps(all);
+    let s: Vec<usize> = run.shuffles.iter().map(keeps).collect();
+    let real = keeps(&run.all);
     let _ = writeln!(
         out,
         "  {}; {} answered keeps in every marked statement",
@@ -848,6 +1004,7 @@ fn check_b(
         ),
         share(Some(0), answered.len())
     );
+    let _ = writeln!(out, "  {}", run.beside_patterns(keeps));
     let (above, below, equal) = place(real, &s);
     let _ = writeln!(
         out,
@@ -872,8 +1029,9 @@ fn check_b(
             )
         );
     }
+    run.also(out, |p| keeps(p) >= real);
     for id in &answered {
-        if all.get(*id) == Some(&Answer::Turns) {
+        if run.all.get(*id) == Some(&Answer::Turns) {
             let _ = writeln!(
                 out,
                 "  mismatch with the model as built: {id} is marked identity or definition and answered turns"
@@ -885,7 +1043,6 @@ fn check_b(
 /// A named count drawn from [`Counts`].
 type Field = (&'static str, fn(&Counts) -> usize);
 
-#[allow(clippy::too_many_arguments)]
 fn composition(
     out: &mut String,
     title: &str,
@@ -893,10 +1050,9 @@ fn composition(
     names: Names,
     printed: &[Edge],
     set: &[Link12],
-    owner: &BTreeMap<String, Answer>,
-    all: &BTreeMap<String, Answer>,
-    shuffles: &[BTreeMap<String, Answer>],
+    run: &Run,
 ) {
+    let (own, all) = (&run.own, &run.all);
     let _ = writeln!(out, "\n{title}");
     let mut counted: Vec<&Link12> = Vec::new();
     for l in set {
@@ -922,16 +1078,24 @@ fn composition(
     let vars: Vec<String> = counted
         .iter()
         .flat_map(|l| l.link.rows())
-        .filter(|id| owner.contains_key(*id))
+        .filter(|id| own.contains_key(*id))
         .map(String::from)
         .collect::<BTreeSet<_>>()
         .into_iter()
         .collect();
     let fixed: BTreeMap<String, Answer> = all
         .iter()
-        .filter(|(k, _)| !owner.contains_key(*k))
+        .filter(|(k, _)| !own.contains_key(*k))
         .map(|(k, v)| (k.clone(), *v))
         .collect();
+    let real = count12(&counted, all);
+    let _ = writeln!(
+        out,
+        "  {}: {} of {} counted links hold as built.",
+        run.label,
+        real.holds(),
+        counted.len()
+    );
     let _ = writeln!(
         out,
         "  Of all markings of the {} answered statements in these links (printed held), every \
@@ -942,8 +1106,7 @@ fn composition(
             vars.len()
         )
     );
-    let real = count12(&counted, all);
-    let sh: Vec<Counts> = shuffles.iter().map(|s| count12(&counted, s)).collect();
+    let sh: Vec<Counts> = run.shuffles.iter().map(|s| count12(&counted, s)).collect();
     let fields: [Field; 9] = [
         ("same links that hold", |c| c.same_holds),
         ("same links that do not", |c| c.same_forks),
@@ -963,6 +1126,8 @@ fn composition(
         let s: Vec<usize> = sh.iter().map(f).collect();
         let _ = writeln!(out, "  {}", beside(name, f(&real), &s));
     }
+    let pattern_holds = |p: &BTreeMap<String, Answer>| count12(&counted, p).holds();
+    let _ = writeln!(out, "  holds, {}", run.beside_patterns(pattern_holds));
     let s: Vec<usize> = sh.iter().map(Counts::holds).collect();
     let (above, below, equal) = place(real.holds(), &s);
     let _ = writeln!(
@@ -988,6 +1153,7 @@ fn composition(
             )
         );
     }
+    run.also(out, |p| pattern_holds(p) >= real.holds());
     for l in &counted {
         let holds = link_equations(&[*l])
             .first()
@@ -1012,7 +1178,11 @@ fn composition(
     }
     let _ = writeln!(out, "  d. Two laws on these counted links:");
     for law in [Law::Parity, Law::Sticky] {
-        let s: Vec<usize> = shuffles.iter().map(|x| holds12(law, &counted, x)).collect();
+        let s: Vec<usize> = run
+            .shuffles
+            .iter()
+            .map(|x| holds12(law, &counted, x))
+            .collect();
         let name = match law {
             Law::Parity => "holds under parity",
             Law::Sticky => "holds under sticky",
@@ -1025,6 +1195,11 @@ fn composition(
             out,
             "    {}; {fits}",
             beside(name, holds12(law, &counted, all), &s)
+        );
+        let _ = writeln!(
+            out,
+            "    {}",
+            run.beside_patterns(|p| holds12(law, &counted, p))
         );
     }
     let differ: Vec<&&Link12> = counted
@@ -1050,17 +1225,18 @@ fn sign_run(
     title: &str,
     data: &Data13,
     names: Names,
-    owner: &BTreeMap<String, Answer>,
     printed: &[Edge],
-    shuffles: &[BTreeMap<String, Answer>],
+    run: &Run,
 ) {
     let _ = writeln!(out, "\n{title}");
-    let free = data.edges(names, Some(owner));
-    let edges: Vec<Edge> = free
-        .iter()
-        .cloned()
-        .chain(printed.iter().cloned())
-        .collect();
+    let with = |answers: &BTreeMap<String, Answer>| -> Vec<Edge> {
+        data.edges(names, Some(answers))
+            .into_iter()
+            .chain(printed.iter().cloned())
+            .collect()
+    };
+    let free = data.edges(names, Some(&run.own));
+    let edges = with(&run.own);
     let refs: Vec<&Edge> = edges.iter().collect();
     let _ = writeln!(out, "  {}", shape_line(&refs));
     let _ = writeln!(
@@ -1076,20 +1252,44 @@ fn sign_run(
         );
         return;
     }
-    let s: Vec<usize> = shuffles
-        .iter()
-        .map(|sh| {
-            let e: Vec<Edge> = data
-                .edges(names, Some(sh))
-                .into_iter()
-                .chain(printed.iter().cloned())
-                .collect();
-            fewest_left_out(&e.iter().collect::<Vec<_>>()).0
-        })
-        .collect();
+    let odd = |a: &BTreeMap<String, Answer>| odd_loops(&with(a).iter().collect::<Vec<_>>());
+    let fewest =
+        |a: &BTreeMap<String, Answer>| fewest_left_out(&with(a).iter().collect::<Vec<_>>()).0;
     let (n, set) = fewest_left_out(&refs);
+    let fits = signs(&refs).is_some();
+    if fits {
+        let _ = writeln!(
+            out,
+            "  {}: the answers fit one sign per term as built.",
+            run.label
+        );
+    } else {
+        let _ = writeln!(
+            out,
+            "  {}: the answers do not fit one sign per term as built.",
+            run.label
+        );
+    }
+    let odd_s: Vec<usize> = run.shuffles.iter().map(odd).collect();
+    let _ = writeln!(
+        out,
+        "  {}",
+        beside(
+            "independent loops with an odd number of turns",
+            odd(&run.all),
+            &odd_s
+        )
+    );
+    let _ = writeln!(out, "  {}", run.beside_patterns(odd));
+    let s: Vec<usize> = run.shuffles.iter().map(fewest).collect();
+    let _ = writeln!(out, "  {}", beside("fewest answers to change", n, &s));
+    let _ = writeln!(out, "  {}", run.beside_patterns(fewest));
+    let (above, below, equal) = place(n, &s);
+    let _ = writeln!(
+        out,
+        "  Real fewest above the shuffle's in {above} of {SHUFFLES}, below in {below}, equal in {equal}."
+    );
     if let Some(sign) = signs(&refs) {
-        let _ = writeln!(out, "  The answers fit one sign per term.");
         for piece in pieces(&refs) {
             let (plus, minus): (Vec<&String>, Vec<&String>) = piece.iter().partition(|t| !sign[*t]);
             let smaller = if plus.len() <= minus.len() {
@@ -1102,8 +1302,8 @@ fn sign_run(
                 "  groups {plus:?} and {minus:?}; the smaller {smaller:?}"
             );
         }
+        run.also(out, |p| fewest(p) == 0);
     } else {
-        let _ = writeln!(out, "  The answers do not fit one sign per term as built.");
         for i in &set {
             let _ = writeln!(
                 out,
@@ -1115,10 +1315,4 @@ fn sign_run(
             );
         }
     }
-    let _ = writeln!(out, "  {}", beside("fewest to leave out", n, &s));
-    let (above, below, equal) = place(n, &s);
-    let _ = writeln!(
-        out,
-        "  Real fewest above the shuffle's in {above} of {SHUFFLES}, below in {below}, equal in {equal}."
-    );
 }
