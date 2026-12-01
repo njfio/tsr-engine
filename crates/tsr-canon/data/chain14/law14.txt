@@ -1,0 +1,90 @@
+ROUND 14: THE MODEL CHANGED TO SORT RELATIONSHIPS
+Written 2026-12-01, before any round 14 statement exists and before any reader has seen a round 14 sheet.
+Nothing here is changed afterwards. If a part cannot be built as written, the build stops and says so.
+
+WHY THIS ROUND
+Round 13 (round13-result.md) found that the model's law "one side for each quantity" did not hold on the answers
+of readers who had the printed rule. That law is not in the rule. Book 1 p. 20 sorts relationships: "keep each
+relationship, and flip the condition", and a definition keeps its shape "even with mass in it". The owner said:
+"yes run one more round with the model corrected". Round 13 is not rescored. This round uses statements that do not
+exist yet.
+
+WHAT IS DROPPED
+"One side for each quantity" is no longer a law of the model. Its figures are still printed, under the label
+"stricter than the printed rule; not a law of this model", so the change can be seen.
+
+THE MODEL
+Quantities sit in three places: the physical side, the nonphysical side, and the centre with one energy in it
+(Book 1 p. 117, p. 169). The mirror sends each physical quantity to its partner and leaves the centre where it is.
+A relationship is a statement that more of one quantity goes with more, or with less, of another, with what is held
+fixed said in the statement. Reflected, a relationship either keeps its shape or turns around.
+Sorting is by relationship. Two different relationships between the same two quantities may be sorted differently.
+
+LAW 1, CHAINS (logic, no key)
+If statement C follows from statement A then statement B (x to y, y to z, so x to z), then
+C turns exactly when one of A and B turns, and C keeps when both keep or both turn.
+Reason: the reflected A and the reflected B still chain, and what they chain to is the reflected C.
+Two turns in a row cancel. A reader whose answers break this has described a reflected side that contradicts itself
+at that place.
+
+LAW 2, TRIANGLES (logic, no key)
+One relation among exactly three quantities gives three statements: each pair, with the third held fixed.
+Of those three statements, none or two turn. Never one, never three.
+Reason: on either side, how two of the quantities move together with the third held fixed is settled by how each
+of them moves with the third. Turning one statement alone, or all three, leaves no single relation that the three
+reflected statements can all be readings of.
+
+LAW 3, THE PRINTED RULE ON ONE RELATIONSHIP (keyed from print, with physics marks made blind)
+ (i)   A statement that is one reading of a definition or identity, two names for one thing, KEEPS.
+       Named in print (Book 1 p. 20): mass is density times volume; force is mass times acceleration.
+       These two are definitions for the model whatever the physics marker calls them. Every other statement is
+       marked definition or law of nature by a reader of physics who has neither the book nor the rule.
+ (ii)  A statement from a law of nature, in which one of the two quantities is a mass or a separation between
+       bodies and more of it means more or less of the other quantity, TURNS.
+ (iii) A statement from a law of nature whose two quantities are both a mass or a separation, with the third
+       quantity of its triangle held fixed, is not sorted by (ii). It gets its sort from Law 2: the other two
+       sides of its triangle turn, so it KEEPS.
+ (iv)  A statement from a law of nature with no mass and no separation among its two quantities KEEPS.
+ (v)   A statement that follows by a chain gets its sort from Law 1 applied to its two premises.
+ (vi)  Energy: rest energy and mass (E = m c squared) KEEPS (Book 1 p. 117, p. 169). Any other statement with
+       energy in it is sorted by (i) to (v). Where the model as built for the centre gives a different sort from
+       (i) to (v), both are printed and the statement is listed as "centre", with no sort claimed.
+For every statement two things are recorded before any reader runs:
+   the model's sort, with which of (i) to (vi) gave it; and
+   the rule read on the statement alone: KEEPS if it is a definition, TURNS if it is a law of nature with a mass
+   or a separation among its two quantities, KEEPS otherwise.
+A statement where these two differ is called a PULL statement. Those are the places where the model can fail.
+
+THE STATEMENTS
+Written by a writer who has neither the book nor the rule, from the requirements below and textbook physics only.
+Marked by a second reader of physics who has neither the book nor the rule and is not the writer.
+School and first-year mechanics and Newtonian gravitation. Every statement says what is held fixed.
+No statement is taken word for word from rounds 12 or 13.
+ - 30 to 36 statements.
+ - At least 4 triangles from definitions. One is force, mass, acceleration. One has energy of motion in it.
+ - At least 4 triangles from laws of nature with a mass or a separation in them. One is Newtonian gravitation
+   with the force, one mass and the separation. At least 2 hold two quantities that are a mass or a separation.
+ - At least 6 chains across different relations. In at least 3 of them, both premises are sorted TURNS by Law 3.
+ - At least 4 statements with energy in them. One is rest energy and mass.
+If textbook physics does not allow a requirement to be met with correct statements, the build says how many it
+could write and stops short there. It does not bend a statement to fit.
+
+WHAT IS COUNTED FOR EACH FILE OF ANSWERS
+ - Law 1: chains that hold, of all chains; and of the chains whose premises the reader both turned.
+ - Law 2: triangles with none or two turned, of all triangles.
+ - Law 3: answers that match the model's sort, of all statements; and of the pull statements alone.
+ - Every count beside: 1,000 shuffles of that file's own answers (seed 20261201); the exact share of all markings
+   that pass; and five plain patterns:
+     keeps for everything; turns for everything; direct keeps and inverse turns;
+     the rule read on each statement alone (as recorded above); the model's own sort.
+ - The old "one side for each quantity" figures, labelled as above.
+The reader groups, what is compared with what, and what each outcome will be taken to mean are fixed in plan14.txt,
+written after the statements exist and before any reader sees a sheet.
+
+WHAT THIS CAN AND CANNOT SHOW
+Laws 1 and 2 need no key. They can show whether a stranger's answers give a reflected side that agrees with itself.
+Law 3 is keyed from what Book 1 prints. A match shows that a stranger's reading of the rule paragraph and the
+model's reading of the same paragraph agree. It does not show that either is right about the world.
+Nothing here can show that any answer is right.
+
+NO FORECAST IS RECORDED.
