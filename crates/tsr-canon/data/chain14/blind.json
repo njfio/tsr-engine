@@ -1,0 +1,947 @@
+{
+ "note": "Built by program (build_blind.py, round 14) from marker-raw.md, the reply of a blind physics marker who had neither the book nor the rule. Field values are the marker's words, split by field; nothing is reworded. The marker's closing notes are kept verbatim in marker_notes.",
+ "marker_notes": "- Every statement is correct textbook physics. The orbit statements assume the light body's mass is negligible against the heavy body's, and c14-28 means rest energy.\n- The gravity triple c14-16, c14-17, c14-18 has the other body's mass fixed in all three statements, so it is a triangle only if that constant is not counted as a quantity. Counting it, F = Gm₁m₂/r² has four quantities.\n- Each closed chain triple (for example c14-19, c14-22, c14-29) also reads in the other two orders. Any two statements fix the direction of the third by composing monotonic directions. The six chains listed are the ones where C is the statement that is not a member of a triangle. The reorderings are logically valid but only restate the same three-way consistency.\n- The statements that are definitions or rearrangements of definitions are c14-04 to c14-15 and c14-32. The statements that are laws of nature or consequences of them are c14-01 to c14-03, c14-16 to c14-31, c14-33 and c14-34.\n- In c14-25 to c14-27 the distance is measured to a point rather than to a second body. I classed it as a separation because it is a distance from the attracting body's centre.",
+ "statements": [
+  {
+   "id": "c14-01",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "net force",
+     "sense": "resultant force on the body",
+     "class": "other"
+    },
+    {
+     "name": "acceleration",
+     "sense": "of that body",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "mass of the body",
+   "relation": "acceleration equals net force divided by mass — a = F/m",
+   "relation_kind": "law",
+   "relation_kind_reason": "Newton's second law links separately measured force, mass and acceleration, and was found by experiment.",
+   "reference": "Halliday, Resnick & Walker (HRW), Fundamentals of Physics, Newton's second law; Young & Freedman, University Physics, ch. 4"
+  },
+  {
+   "id": "c14-02",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "inertial mass of the body",
+     "class": "mass"
+    },
+    {
+     "name": "acceleration",
+     "sense": "of that body",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "net force",
+   "relation": "acceleration equals net force divided by mass — a = F/m",
+   "relation_kind": "law",
+   "relation_kind_reason": "Newton's second law, found by experiment.",
+   "reference": "HRW, Newton's second law; Young & Freedman ch. 4"
+  },
+  {
+   "id": "c14-03",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "inertial mass of the body",
+     "class": "mass"
+    },
+    {
+     "name": "net force",
+     "sense": "resultant force needed",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "acceleration",
+   "relation": "net force equals mass times acceleration — F = ma",
+   "relation_kind": "law",
+   "relation_kind_reason": "Newton's second law, found by experiment.",
+   "reference": "HRW, Newton's second law; Young & Freedman ch. 4"
+  },
+  {
+   "id": "c14-04",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "of the moving body",
+     "class": "mass"
+    },
+    {
+     "name": "kinetic energy",
+     "sense": "energy of motion",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "speed",
+   "relation": "kinetic energy is half mass times speed squared — KE = ½mv²",
+   "relation_kind": "definition",
+   "relation_kind_reason": "kinetic energy is defined as ½mv². The work-energy theorem is a separate result.",
+   "reference": "HRW, Kinetic Energy; Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-05",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "speed",
+     "sense": "of the body",
+     "class": "other"
+    },
+    {
+     "name": "kinetic energy",
+     "sense": "energy of motion",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "mass",
+   "relation": "KE = ½mv²",
+   "relation_kind": "definition",
+   "relation_kind_reason": "kinetic energy is defined by this formula.",
+   "reference": "HRW, Kinetic Energy; Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-06",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "of the body",
+     "class": "mass"
+    },
+    {
+     "name": "speed",
+     "sense": "needed to carry that kinetic energy",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "kinetic energy",
+   "relation": "speed equals the square root of twice the kinetic energy over the mass — v = √(2KE/m)",
+   "relation_kind": "definition",
+   "relation_kind_reason": "this is a rearrangement of the defining formula for KE.",
+   "reference": "HRW, Kinetic Energy; Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-07",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "of the body",
+     "class": "mass"
+    },
+    {
+     "name": "density",
+     "sense": "mass per unit volume",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "volume",
+   "relation": "density is mass divided by volume — ρ = m/V",
+   "relation_kind": "definition",
+   "relation_kind_reason": "density is defined as mass per volume.",
+   "reference": "HRW, Density (fluids chapter); Young & Freedman ch. 12"
+  },
+  {
+   "id": "c14-08",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "volume",
+     "sense": "occupied by the body",
+     "class": "other"
+    },
+    {
+     "name": "density",
+     "sense": "mass per unit volume",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "mass",
+   "relation": "ρ = m/V",
+   "relation_kind": "definition",
+   "relation_kind_reason": "density is defined as mass per volume.",
+   "reference": "HRW, Density; Young & Freedman ch. 12"
+  },
+  {
+   "id": "c14-09",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "volume",
+     "sense": "occupied by the body",
+     "class": "other"
+    },
+    {
+     "name": "mass",
+     "sense": "of the body",
+     "class": "mass"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "density",
+   "relation": "mass is density times volume — m = ρV",
+   "relation_kind": "definition",
+   "relation_kind_reason": "this is a rearrangement of the definition of density.",
+   "reference": "HRW, Density; Young & Freedman ch. 12"
+  },
+  {
+   "id": "c14-10",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "distance covered",
+     "sense": "path length travelled",
+     "class": "other"
+    },
+    {
+     "name": "steady speed",
+     "sense": "constant speed",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "time of travel",
+   "relation": "speed is distance over time — v = d/t",
+   "relation_kind": "definition",
+   "relation_kind_reason": "steady speed is defined as distance per unit time.",
+   "reference": "HRW, Average Velocity and Average Speed; Young & Freedman ch. 2"
+  },
+  {
+   "id": "c14-11",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "time of travel",
+     "sense": "duration",
+     "class": "other"
+    },
+    {
+     "name": "steady speed",
+     "sense": "constant speed",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "distance covered",
+   "relation": "v = d/t",
+   "relation_kind": "definition",
+   "relation_kind_reason": "speed is defined as distance per time.",
+   "reference": "HRW, Average Speed; Young & Freedman ch. 2"
+  },
+  {
+   "id": "c14-12",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "time of travel",
+     "sense": "duration",
+     "class": "other"
+    },
+    {
+     "name": "distance covered",
+     "sense": "path length travelled",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "steady speed",
+   "relation": "distance is speed times time — d = vt",
+   "relation_kind": "definition",
+   "relation_kind_reason": "this is a rearrangement of the definition of speed.",
+   "reference": "HRW, Average Speed; Young & Freedman ch. 2"
+  },
+  {
+   "id": "c14-13",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "net force",
+     "sense": "steady force along the motion",
+     "class": "other"
+    },
+    {
+     "name": "work done on the body",
+     "sense": "energy transferred by the force",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "distance moved along the force",
+   "relation": "work is force times distance along the force — W = Fd",
+   "relation_kind": "definition",
+   "relation_kind_reason": "work is defined as force times displacement along the force.",
+   "reference": "HRW, Work (Work and Kinetic Energy chapter); Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-14",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "distance moved along the force",
+     "sense": "displacement in the force direction",
+     "class": "other"
+    },
+    {
+     "name": "work done on the body",
+     "sense": "energy transferred",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "steady net force",
+   "relation": "W = Fd",
+   "relation_kind": "definition",
+   "relation_kind_reason": "work is defined as force times distance along the force.",
+   "reference": "HRW, Work; Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-15",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "net force",
+     "sense": "steady force along the motion",
+     "class": "other"
+    },
+    {
+     "name": "distance moved along the force",
+     "sense": "displacement in the force direction",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "amount of work done",
+   "relation": "distance equals work divided by force — d = W/F",
+   "relation_kind": "definition",
+   "relation_kind_reason": "this is a rearrangement of the definition of work.",
+   "reference": "HRW, Work; Young & Freedman ch. 6"
+  },
+  {
+   "id": "c14-16",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of one body",
+     "sense": "one of the two attracting bodies",
+     "class": "mass"
+    },
+    {
+     "name": "gravitational force",
+     "sense": "attraction between the two bodies",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "other body's mass and the separation",
+   "relation": "force is G times the product of the masses over the separation squared — F = Gm₁m₂/r²",
+   "relation_kind": "law",
+   "relation_kind_reason": "Newton's law of universal gravitation, found by experiment. The 1/r² and the product of masses could have been otherwise.",
+   "reference": "HRW, Newton's Law of Gravitation; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-17",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "separation",
+     "sense": "distance apart between the two bodies",
+     "class": "separation"
+    },
+    {
+     "name": "gravitational force",
+     "sense": "attraction between them",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "both masses",
+   "relation": "F = Gm₁m₂/r²",
+   "relation_kind": "law",
+   "relation_kind_reason": "the inverse-square law is found by experiment.",
+   "reference": "HRW, Newton's Law of Gravitation; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-18",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of one body",
+     "sense": "one of the two bodies",
+     "class": "mass"
+    },
+    {
+     "name": "separation",
+     "sense": "distance apart between the bodies, at which the force has the given value",
+     "class": "separation"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "other body's mass and the gravitational force",
+   "relation": "separation is the square root of G m₁m₂ over F — r = √(Gm₁m₂/F)",
+   "relation_kind": "law",
+   "relation_kind_reason": "this is a rearrangement of the law of gravitation.",
+   "reference": "HRW, Newton's Law of Gravitation; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-19",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "orbit radius",
+     "sense": "separation of light body from heavy body",
+     "class": "separation"
+    },
+    {
+     "name": "orbital period",
+     "sense": "time for one revolution",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "heavy body's mass",
+   "relation": "T² = 4π²r³/(GM), so T = 2π√(r³/GM) (Kepler's third law)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it follows from universal gravitation plus Newton's second law. Kepler found it empirically.",
+   "reference": "HRW, Satellites: Orbits and Energy / Kepler's Third Law; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-20",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the heavy body",
+     "sense": "central mass",
+     "class": "mass"
+    },
+    {
+     "name": "orbital period",
+     "sense": "time for one revolution",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "orbit radius",
+   "relation": "T = 2π√(r³/GM)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it follows from universal gravitation plus Newton's second law.",
+   "reference": "HRW, Kepler's Third Law; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-21",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the heavy body",
+     "sense": "central mass",
+     "class": "mass"
+    },
+    {
+     "name": "orbit radius",
+     "sense": "separation of light body from heavy body",
+     "class": "separation"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "orbital period",
+   "relation": "r = (GMT²/4π²)^(1/3)",
+   "relation_kind": "law",
+   "relation_kind_reason": "this is a rearrangement of Kepler's third law, which follows from gravitation and F = ma.",
+   "reference": "HRW, Kepler's Third Law; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-22",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "orbit radius",
+     "sense": "separation of light body from heavy body",
+     "class": "separation"
+    },
+    {
+     "name": "orbital speed",
+     "sense": "speed along the circle",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "heavy body's mass",
+   "relation": "v = √(GM/r)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it follows from setting gravitational force equal to mass times centripetal acceleration.",
+   "reference": "HRW, Satellites: Orbits and Energy; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-23",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the heavy body",
+     "sense": "central mass",
+     "class": "mass"
+    },
+    {
+     "name": "orbital speed",
+     "sense": "speed along the circle",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "orbit radius",
+   "relation": "v = √(GM/r)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it follows from gravitation plus F = ma.",
+   "reference": "HRW, Satellites: Orbits and Energy; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-24",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the heavy body",
+     "sense": "central mass",
+     "class": "mass"
+    },
+    {
+     "name": "orbit radius",
+     "sense": "separation of light body from heavy body",
+     "class": "separation"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "orbital speed",
+   "relation": "r = GM/v²",
+   "relation_kind": "law",
+   "relation_kind_reason": "this is a rearrangement of v² = GM/r, which follows from gravitation plus F = ma.",
+   "reference": "HRW, Satellites: Orbits and Energy; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-25",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the attracting body",
+     "sense": "source of the field",
+     "class": "mass"
+    },
+    {
+     "name": "gravitational field strength",
+     "sense": "force per unit mass at the point",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "distance from the attracting body",
+   "relation": "g = GM/r²",
+   "relation_kind": "law",
+   "relation_kind_reason": "field strength is defined as F/m, but its dependence on M and r comes from the law of gravitation.",
+   "reference": "HRW, Gravitation Near Earth's Surface / Gravitational Field; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-26",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "distance from the attracting body",
+     "sense": "distance from its centre to the point",
+     "class": "separation"
+    },
+    {
+     "name": "gravitational field strength",
+     "sense": "force per unit mass at the point",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "mass of the attracting body",
+   "relation": "g = GM/r²",
+   "relation_kind": "law",
+   "relation_kind_reason": "the inverse-square dependence comes from the law of gravitation.",
+   "reference": "HRW, Gravitation Near Earth's Surface; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-27",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass of the attracting body",
+     "sense": "source of the field",
+     "class": "mass"
+    },
+    {
+     "name": "distance from the attracting body",
+     "sense": "where the field has the given strength",
+     "class": "separation"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "gravitational field strength",
+   "relation": "r = √(GM/g)",
+   "relation_kind": "law",
+   "relation_kind_reason": "this is a rearrangement of g = GM/r².",
+   "reference": "HRW, Gravitation Near Earth's Surface; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-28",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": "of the body",
+     "class": "mass"
+    },
+    {
+     "name": "rest energy",
+     "sense": "energy of the body at rest",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "the speed of light",
+   "relation": "rest energy equals mass times c squared — E₀ = mc²",
+   "relation_kind": "law",
+   "relation_kind_reason": "the mass-energy equivalence follows from special relativity and is tested in nuclear mass defects. It could have been otherwise.",
+   "reference": "HRW, Mass and Energy (relativity chapter); Young & Freedman ch. 37"
+  },
+  {
+   "id": "c14-29",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "orbital period",
+     "sense": "time for one revolution",
+     "class": "other"
+    },
+    {
+     "name": "orbital speed",
+     "sense": "speed along the circle",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "heavy body's mass. The radius is not fixed; it changes along with both quantities.",
+   "relation": "v = 2πr/T together with T² = 4π²r³/GM gives v = (2πGM/T)^(1/3)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it combines the kinematic definition of speed with Kepler's third law.",
+   "reference": "HRW, Kepler's Third Law; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-30",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "gravitational field strength",
+     "sense": "at that distance",
+     "class": "other"
+    },
+    {
+     "name": "circular orbital speed",
+     "sense": "speed of a body in a circular orbit at that distance",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "distance from the centre",
+   "relation": "v = √(g r), because g = v²/r for a circular orbit",
+   "relation_kind": "law",
+   "relation_kind_reason": "this is Newton's second law with centripetal acceleration supplied by gravity.",
+   "reference": "HRW, Satellites: Orbits and Energy; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-31",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "gravitational force",
+     "sense": "between the two bodies",
+     "class": "other"
+    },
+    {
+     "name": "orbital period",
+     "sense": "time for one revolution",
+     "class": "other"
+    }
+   ],
+   "kind": "inverse",
+   "two_more_or_less": true,
+   "held_fixed": "both masses. The radius changes, since a weaker force means a larger orbit.",
+   "relation": "r = √(GMm/F) and T = 2π√(r³/GM), so T = 2π(GMm/F)^(3/4)/√(GM)",
+   "relation_kind": "law",
+   "relation_kind_reason": "it combines the law of gravitation with Kepler's third law.",
+   "reference": "HRW, Newton's Law of Gravitation and Kepler's Third Law; Young & Freedman ch. 13"
+  },
+  {
+   "id": "c14-32",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "distance covered",
+     "sense": "path length at steady speed in the fixed time",
+     "class": "other"
+    },
+    {
+     "name": "kinetic energy",
+     "sense": "energy of motion",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "mass and time of travel",
+   "relation": "KE = ½m(d/t)²",
+   "relation_kind": "definition",
+   "relation_kind_reason": "this follows from two definitions, speed = d/t and KE = ½mv². No law is involved.",
+   "reference": "HRW, Average Speed and Kinetic Energy; Young & Freedman ch. 2 and ch. 6"
+  },
+  {
+   "id": "c14-33",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "density",
+     "sense": "mass per unit volume",
+     "class": "other"
+    },
+    {
+     "name": "net force",
+     "sense": "needed for that acceleration",
+     "class": "other"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "volume and acceleration",
+   "relation": "F = ma with m = ρV, so F = ρVa",
+   "relation_kind": "law",
+   "relation_kind_reason": "it combines the definition of density with Newton's second law, which is the law of nature.",
+   "reference": "HRW, Newton's second law and Density; Young & Freedman ch. 4 and ch. 12"
+  },
+  {
+   "id": "c14-34",
+   "relationship": true,
+   "correct": "yes",
+   "quantities": [
+    {
+     "name": "acceleration",
+     "sense": "of the body",
+     "class": "other"
+    },
+    {
+     "name": "work done on the body",
+     "sense": "energy transferred by the net force",
+     "class": "energy"
+    }
+   ],
+   "kind": "direct",
+   "two_more_or_less": true,
+   "held_fixed": "mass and distance moved along the force",
+   "relation": "W = Fd with F = ma, so W = mad",
+   "relation_kind": "law",
+   "relation_kind_reason": "it combines the definition of work with Newton's second law, which is the law of nature.",
+   "reference": "HRW, Work and Newton's second law; Young & Freedman ch. 4 and ch. 6"
+  }
+ ],
+ "triangles": [
+  {
+   "statements": [
+    "c14-01",
+    "c14-02",
+    "c14-03"
+   ],
+   "relation": "Newton's second law, F = ma, among net force, mass and acceleration"
+  },
+  {
+   "statements": [
+    "c14-04",
+    "c14-05",
+    "c14-06"
+   ],
+   "relation": "kinetic energy, KE = ½mv², among mass, speed and kinetic energy"
+  },
+  {
+   "statements": [
+    "c14-07",
+    "c14-08",
+    "c14-09"
+   ],
+   "relation": "density, ρ = m/V, among mass, volume and density"
+  },
+  {
+   "statements": [
+    "c14-10",
+    "c14-11",
+    "c14-12"
+   ],
+   "relation": "steady speed, v = d/t, among distance, time and speed"
+  },
+  {
+   "statements": [
+    "c14-13",
+    "c14-14",
+    "c14-15"
+   ],
+   "relation": "work, W = Fd, among force, distance along the force and work"
+  },
+  {
+   "statements": [
+    "c14-16",
+    "c14-17",
+    "c14-18"
+   ],
+   "relation": "law of gravitation, F = Gm₁m₂/r², among a mass, the separation and the force. The other body's mass is fixed in all three, so strictly four quantities with one held constant throughout (see Notes)."
+  },
+  {
+   "statements": [
+    "c14-19",
+    "c14-20",
+    "c14-21"
+   ],
+   "relation": "Kepler's third law, T² = 4π²r³/GM, among period, orbit radius and central mass"
+  },
+  {
+   "statements": [
+    "c14-22",
+    "c14-23",
+    "c14-24"
+   ],
+   "relation": "circular orbital speed, v² = GM/r, among speed, orbit radius and central mass"
+  },
+  {
+   "statements": [
+    "c14-25",
+    "c14-26",
+    "c14-27"
+   ],
+   "relation": "field strength, g = GM/r², among field strength, distance and central mass"
+  }
+ ],
+ "links": [
+  {
+   "kind": "chain",
+   "a": "c14-19",
+   "b": "c14-22",
+   "c": "c14-29",
+   "shared": "orbit radius",
+   "why": "a larger radius gives a longer period (A) and a lower speed (B). So a longer period goes with a lower speed (C). The heavy mass is fixed in all three."
+  },
+  {
+   "kind": "chain",
+   "a": "c14-25",
+   "b": "c14-23",
+   "c": "c14-30",
+   "shared": "mass of the heavy (attracting) body",
+   "why": "more central mass gives a stronger field (A) and a greater circular speed (B). So a stronger field goes with a greater speed (C). The distance is fixed in all three."
+  },
+  {
+   "kind": "chain",
+   "a": "c14-17",
+   "b": "c14-19",
+   "c": "c14-31",
+   "shared": "orbit radius (separation)",
+   "why": "a larger separation gives a weaker force (A) and a longer period (B). So a weaker force goes with a longer period (C). The masses are fixed in all three."
+  },
+  {
+   "kind": "chain",
+   "a": "c14-07",
+   "b": "c14-03",
+   "c": "c14-33",
+   "shared": "mass",
+   "why": "a greater density at the same volume means more mass (A), and more mass at the same acceleration means more force (B). So a greater density goes with a larger force (C)."
+  },
+  {
+   "kind": "chain",
+   "a": "c14-01",
+   "b": "c14-13",
+   "c": "c14-34",
+   "shared": "net force",
+   "why": "a larger acceleration at fixed mass means a larger force (A), and a larger force over a fixed distance means more work (B). So a larger acceleration goes with more work (C)."
+  },
+  {
+   "kind": "chain",
+   "a": "c14-10",
+   "b": "c14-05",
+   "c": "c14-32",
+   "shared": "speed",
+   "why": "at a fixed time a greater distance means a greater speed (A), and at a fixed mass a greater speed means more kinetic energy (B). So a greater distance goes with more kinetic energy (C)."
+  }
+ ],
+ "withdrawn": []
+}
