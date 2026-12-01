@@ -258,3 +258,119 @@ yet" (stops as a quotient; the filter at the centre as a reflector; culmination 
 colimit and limit; the four directions as a diagram; entities as dynamical systems; any
 machine-checked proof). Where a part does not fit the data, it is reported as "could not be
 tested" with the reason, not forced.
+
+## Round 12: thirty new statements (2026-12-01)
+
+Written and committed before the stripped file, before the blind file, and before any answer to the
+thirty exists. No forecast is made here of any count or of any answer.
+
+### Inputs
+
+- Source, read-only: `tsr_01/research/blind-test-candidate-statements-2026-12-01.md`, sha256
+  `91d251897a619f77c7c6a3c883d8c87c145b692fd1f90eecd352cd9240d4d741`. Only its first two columns
+  (number, statement) are used. The other columns go to no sub-agent and to no code.
+- `data/chain12/statements.json`: id `n12-01` to `n12-30` and the statement text, copied by
+  program, nothing else.
+- `data/chain12/blind.json`: written by a fresh sub-agent that has seen no TSR text, from the
+  stripped file and `data/chain/statements.json` only, each entry with a textbook reference. It
+  holds: one fixed list of quantity names, each sorted as mass, distance or separation, or
+  neither; for each of the 30, whether it is a relationship, the quantities it relates (names from
+  the list only), its kind (direct, inverse, identity or definition, or other), and whether it
+  joins exactly two quantities in a more-or-less way; links among the 30 (same, chain with the
+  shared quantity, adds with the extra quantity or condition and its sort); a separately labelled
+  set of links between the 30 and the 22; and the two forgetting questions (below) for each of the
+  52 statements. Committed before any code reads it and never edited; a bad entry stays, marked
+  withdrawn with the reason.
+- The owner's answers: `data/chain12/author-key.json`, id to `keeps`, `turns`, `no_partner` or
+  `skip`. It does not exist when this is written. It comes from the coordinator; it is not looked
+  for.
+
+### Rules fixed now
+
+- Statements the owner marks `no_partner` or `skip` are left out of checks a to d and listed, with
+  their mark.
+- A link is counted when every statement in it has a keeps or turns answer and the blind file says
+  it joins exactly two quantities in a more-or-less way. Every other link is listed as not counted,
+  with why.
+- The place requirement of the first run is not used here: the new quantities have no printed
+  place, and none is added. Quantities with no printed place in `data/chain/places.json` are listed.
+- An adds link's extra counts as mass or distance when the blind file sorts it so.
+- Links among the 30 and links between the 30 and the 22 are counted and reported separately. On
+  the second set, the 22 carry their printed answers from `canon.json`, unchanged.
+- Control: 1,000 shuffles of the owner's keeps and turns answers among the statements the owner
+  answered keeps or turns, seed `20261201`. Printed answers are never shuffled in this round. Every
+  count is shown with the shuffles' average, lowest and highest beside it, and for the main count
+  of each check, how often the real count is above, below and equal to the shuffle's.
+- With no key, `tsr-canon chain` says the key is missing and prints only what needs no key: how
+  many statements qualify for each check, how many links of each type, and how many independent
+  loops the sign test will have before any statement is left out by its answer.
+
+### Checks, and what the report will say
+
+**a. Composition** (keep then keep keeps, turn then turn keeps, one of each turns; adds by the
+first run's rule). Count: links that hold; forks.
+- No counted link: "Nothing to test: no link among these statements could be counted."
+- Fewer than 5 counted: the counts, then "Too few links for the control to separate the answers
+  from chance."
+- 5 or more, real holds above the shuffle in at least 950 of 1,000: "The answers respect
+  composition more often than shuffled answers do." Below in at least 950: "less often". Otherwise:
+  "about as often as shuffled answers do; the check gives no support either way beyond the list of
+  forks."
+- Every fork is listed with both statements, their answers, and the blind reason. No fork is
+  resolved.
+
+**b. Identities and definitions keep.** Count: statements the blind file marks identity or
+definition that the owner answers keeps; each answered turns is a fork, listed. Also the unmarked
+statements answered keeps. With shuffles beside each.
+- None marked and answered: "Nothing to test: no marked statement has a keeps or turns answer."
+- Otherwise the counts and the list of forks, with no judgement; the same 5 and 950 wording as a.
+
+**c. One sign for each term.** On the statements the blind file gives as exactly two quantities,
+direct or inverse, answered keeps or turns. Run on the 30 alone, and separately on the 30 with the
+22 (the 22 with their printed answers).
+- Zero independent loops: "Signs always exist with no loops, so the test had nothing to test."
+- Loops, and signs exist: "Signs exist", the groups, and the smaller group, with the shuffle count
+  of the smallest number to leave out beside it.
+- Loops, and no signs exist: the smallest set to leave out, each a fork listed, with shuffles.
+
+**d. Parity against sticky.** For counted links: how many hold under each law, with shuffles beside
+each, and every link where the two laws predict differently, with its answers.
+- No turn meets a turn on any counted link: "The two laws predict the same on every link here."
+- Otherwise the two counts, the list, and no law picked.
+
+## Stops as a forgetting step (2026-12-01)
+
+Written and committed before the blind file and before any code. From the proposal's section 2: the
+mirror factors through a step that forgets units and forgets separation, and a statement with
+nothing left after that step stops at the mirror. This is tested, not assumed.
+
+### Model
+
+Before the functor acts, a forgetting step. A statement whose content does not survive it has no
+arrow for the functor to carry, so it gets no keeps or turns: it stops. Every other statement
+crosses.
+
+The blind file answers two questions for each of the 52 statements: (i) once every unit and every
+number value is forgotten, is anything left (a more-or-less relationship, an identity, an
+ordering, a symmetry), or is its whole content a count, a rate in units, or a measured value; (ii)
+can it be stated at all without two separate places.
+
+Two versions, both declared now, neither picked:
+- **A.** A statement stops when nothing is left after units and numbers are forgotten (i).
+- **B.** A statement stops when A holds or it cannot be stated without two separate places (ii).
+
+### Test
+
+- The 15 rows with both a physics statement and a printed crosses or stops. For each version: how
+  many of the 15 the model calls as print does, beside 1,000 shuffles of the printed crosses and
+  stops among those 15 (seed `20261201`), and how often the real count is above, below and equal
+  to the shuffle's. Every row where the model and print differ is listed with its printed `reason`
+  and `source`, quoted, or "none found". No difference is explained or judged.
+- Report wording: real count above the shuffle's in at least 950 of 1,000: "Version X calls more
+  rows as print does than shuffled answers do." Below in at least 950: "fewer". Otherwise: "about
+  as many as shuffled answers do; the test gives no support either way beyond the list of
+  differences."
+- One consistency check over all 60 rows: how many print stops and also print keeps or turns.
+- Rows with a statement and no printed crosses or stops: what each version says, no judgement.
+- The 30 new statements: what each version says is stored and printed, to set beside the owner's
+  `no_partner` answers when the key arrives. Nothing about agreement is reported before then.
