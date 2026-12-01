@@ -487,3 +487,45 @@ shuffles and shares beside each, and every link where the two laws predict diffe
 - No turn meets a turn on any counted link: "The two laws predict the same on every link here."
 - Otherwise: both counts and the list. No law is picked. A link that does not hold under a law is
   a mismatch with that law as built.
+
+### Amendment (2026-12-01): no author key; answer files from blind readers
+
+Added after the sections above were committed; they are not rewritten. Where this amendment and
+the text above differ, this amendment holds.
+
+The owner will not mark these statements. There is no author key, for this set or for the thirty
+of round 12. Answers come from blind readers given the printed rule. Each reader's answers are one
+file, kept outside this repository.
+
+- **Answer files.** `tsr-canon chain --answers <path>`, repeatable. Each file is labelled by its
+  file name. A file maps statement id to `keeps`, `turns` or `none`. An id that is not one of the
+  24 is an error. `none` and missing ids are left out and listed, with the loop count that remains.
+  With no `--answers`, the command prints the no-key printout above, unchanged. The round 12
+  `author-key.json` handling is not changed.
+- **Checks, for each file, in both name versions.** Wherever the text above says "the owner's
+  answers", read "this file's answers".
+  - **c.** How many independent loops hold an odd number of turns, and the fewest answers that
+    would have to change for one sign per term to fit. The independent loops are the fundamental
+    loops of a spanning tree grown breadth-first from each piece's alphabetically first quantity,
+    taking statements in file order. The odd count depends on that choice; whether it is zero, and
+    the fewest to change, do not.
+  - **a.** Which chain triples compose and which do not (adds links as above).
+  - **d.** Parity against sticky, as above.
+  - **b** runs as above.
+- **Beside every count:**
+  - 1,000 shuffles of that file's own keeps and turns among its answered statements, seed
+    `20261201`;
+  - the exact number of all markings that fit (as above);
+  - three fixed patterns worked out from the blind file alone, over the same answered statements:
+    keeps for everything; turns for everything; direct keeps, inverse turns.
+
+**What the report says for each file, written now.** A file fits or does not fit the model as
+built, with its controls beside it. Never a statement about the book, never proof.
+- c, a fit: "<file>: the answers fit one sign per term as built." A miss: "<file>: the answers do
+  not fit one sign per term as built", with the fewest to change listed as mismatches.
+- a: "<file>: N of M counted links hold as built", then each link that does not hold as a mismatch
+  between the answers and composition as built, with the 5 and 950 wording above.
+- d: both laws' counts and every link where they predict differently; no law is picked.
+- Whenever a fixed pattern reaches the same result as the file (fits where the file fits, or holds
+  on at least as many links), the report says so: "Keeps for everything also fits; this fit says
+  no more than that." (or the same with the pattern's name).
