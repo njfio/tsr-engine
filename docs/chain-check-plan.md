@@ -374,3 +374,116 @@ Two versions, both declared now, neither picked:
 - Rows with a statement and no printed crosses or stops: what each version says, no judgement.
 - The 30 new statements: what each version says is stored and printed, to set beside the owner's
   `no_partner` answers when the key arrives. Nothing about agreement is reported before then.
+
+## Round 13: chain-built statements (2026-12-01)
+
+This section was written and committed before the stripped file, before the blind file, and before
+any answer to these statements exists. It makes no forecast of any count or of any answer. Stops
+are not part of this round, and these statements are not linked to the thirty of round 12.
+
+### Inputs
+
+- **Source, read-only:** `tsr_01/research/chain-test-candidate-statements-2026-12-01.md`, sha256
+  `591e37888bd553407a05902900a9e948370e1802a3ecc848ce977615330c4773`. Only the first two columns
+  (number, statement) of the first 24 rows of its first table are used to build anything. The
+  other columns and the lower tables go to no sub-agent and to no code. They are read once, after
+  the blind file is committed, for a report of differences that changes nothing.
+- **`data/chain13/statements.json`:** id `c13-01` to `c13-24` in table order, and the statement
+  text. It is copied by program and holds nothing else.
+- **`data/chain13/blind.json`:** written by a fresh sub-agent that has seen no TSR text. Its inputs
+  are the stripped file, `data/chain/statements.json` (the 22), and ten quantity names used as a
+  controlled vocabulary: mass, density, volume, distance, time, velocity, acceleration, force,
+  energy, momentum. Every entry has a textbook reference. For each of the 24 it gives:
+  - the quantities joined, by vocabulary name, each with a sense label when the statement uses
+    the word for something physically narrower than, or different from, its use elsewhere;
+  - the kind (direct, inverse, identity or definition, or other);
+  - whether it joins exactly two quantities in a more-or-less way;
+  - what is held fixed.
+
+  It also gives links among the 24 (same; chain with the shared quantity and what is held fixed
+  across the trip; adds with the extra and its sort), and a separately labelled set of links
+  between the 24 and the 22. The file is committed before any code reads it and is never edited.
+  A bad entry stays, marked withdrawn with the reason.
+- **The owner's answers:** `data/chain13/author-key.json`, mapping id to `keeps`, `turns`,
+  `no_partner` or `skip`. It does not exist when this is written, and it is not looked for.
+
+### Two quantity-name versions, both declared now, neither preferred
+
+- **Names as given:** each quantity is its vocabulary name.
+- **Names split by sense:** a quantity with a sense label in the blind file becomes a separate
+  quantity, "name [sense]". Two uses share a quantity only when both name and label match exactly.
+  The 22 carry no sense labels, so they use the names as given in both versions.
+
+Every count below is computed and printed in both versions.
+
+### Rules fixed now
+
+- **What qualifies.** A statement qualifies for checks a, c and d when the blind file says it joins
+  exactly two quantities in a more-or-less way, it is not withdrawn, and (once the key exists) the
+  owner answers it keeps or turns. Statements marked `no_partner` or `skip` are left out and
+  listed. The loop count that remains after they are left out is printed.
+- **Chain triples.** A chain link qualifies when all three statements qualify, the quantities of
+  the first two share exactly one quantity, and the third joins the other two. This is tested on
+  the quantity names of the version in use.
+- **The 22.** These carry their printed answers from `canon.json`, unchanged. Only the two with a
+  printed keeps or turns that join two quantities more or less enter the sign test: velocity with
+  energy, and mass with energy. Every count is also printed with these two added.
+- **Control.** 1,000 shuffles of the owner's keeps and turns answers among the statements the
+  owner answered keeps or turns, with seed `20261201`. Printed answers are never shuffled. Every
+  count shows the shuffles' average, lowest and highest. For the main count of each check, it also
+  shows how often the real count is above, below and equal to the shuffle's.
+- **The exact share of markings that fit.** Every count also sits beside a count of patterns: of
+  all keeps-or-turns markings of the statements the check uses (printed answers held as printed),
+  how many fit. This is a count of patterns, not a prediction of any answer.
+  - **c:** markings that allow one sign per term.
+  - **a:** markings under which every counted link holds (same: equal; chain: the third is the
+    composition of the first two; adds: by the first run's rule).
+  - **b:** markings under which every marked statement keeps.
+  - **d:** for each law, markings under which every counted chain and adds link holds under that
+    law. This is counted by enumeration when at most 20 statements are involved. Otherwise it is
+    reported as not computed.
+- **Without the key.** `tsr-canon chain` says the key is missing and prints only what needs no key,
+  in both name versions:
+  - how many statements qualify for the sign check, over how many quantities, in how many pieces,
+    and how many independent loops (statements minus quantities plus pieces);
+  - how many chain triples qualify;
+  - which pairs of quantities are joined by more than one statement;
+  - the same loop and chain counts with the two printed relationships added;
+  - of all keeps-or-turns markings of the qualifying statements, the exact number that allow one
+    sign per term.
+
+### What the report will say
+
+A mismatch is reported as a mismatch between the owner's answers and the model as built (one sign
+per term, or the law in use). It is never reported as a fault in the book. A fit is reported as a
+fit with its control and its share beside it, never as proof.
+
+**a. Composition.**
+- No counted link: "Nothing to test: no link among these statements could be counted."
+- Fewer than 5 counted: the counts, then "Too few links for the control to separate the answers
+  from chance."
+- Otherwise, if real holds are above the shuffle's in at least 950 of 1,000: "The answers fit
+  composition more often than shuffled answers do." If below in at least 950: "less often".
+  Otherwise: "about as often as shuffled answers do; the check gives no support either way beyond
+  the list of mismatches."
+- Every link that does not hold is listed as "mismatch between the answers and composition as
+  built", with its statements, their answers, and the blind reason. Nothing is resolved.
+
+**b. Identities and definitions keep.**
+- None marked and answered: "Nothing to test: no marked statement has a keeps or turns answer."
+- Otherwise: the counts, with the same 5 and 950 wording as a. Each marked statement answered
+  turns is listed as a mismatch with the model as built.
+
+**c. One sign for each term.** This runs on the 24 alone, and again with the two printed
+relationships added.
+- Zero loops: "Signs always exist with no loops, so the test had nothing to test."
+- Loops, and signs exist: "The answers fit one sign per term", the groups, the share of markings
+  that fit, and the shuffles' smallest number to leave out beside 0.
+- Loops, and no signs exist: "The answers do not fit one sign per term as built". Then the
+  smallest set to leave out, each item listed as a mismatch, with the shuffles beside it.
+
+**d. Parity against sticky.** The counted chain and adds links that hold under each law, with
+shuffles and shares beside each, and every link where the two laws predict differently.
+- No turn meets a turn on any counted link: "The two laws predict the same on every link here."
+- Otherwise: both counts and the list. No law is picked. A link that does not hold under a law is
+  a mismatch with that law as built.
