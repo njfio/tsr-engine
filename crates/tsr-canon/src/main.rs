@@ -8,6 +8,7 @@ use std::process::ExitCode;
 
 use clap::{Parser, Subcommand, ValueEnum};
 use tsr_canon::chain::{report, ChainData};
+use tsr_canon::chain12;
 use tsr_canon::functor;
 use tsr_canon::{canon, Claim, CoCreatedOutcome, Outcome};
 
@@ -75,6 +76,24 @@ fn main() -> ExitCode {
             };
             print!("{}", report(&data, &canon));
             print!("{}", functor::report(&data, &canon, &kinds, &centre));
+            let round12 = match chain12::Data12::embedded(&data) {
+                Ok(d) => d,
+                Err(e) => {
+                    eprintln!("tsr-canon: {e}");
+                    return ExitCode::from(4);
+                }
+            };
+            let key = match chain12::load_key(std::path::Path::new(chain12::KEY_PATH), &round12) {
+                Ok(k) => k,
+                Err(e) => {
+                    eprintln!("tsr-canon: {e}");
+                    return ExitCode::from(4);
+                }
+            };
+            print!(
+                "{}",
+                chain12::report(&round12, &data, &kinds, &canon, key.as_ref())
+            );
             ExitCode::SUCCESS
         }
         Command::Check {

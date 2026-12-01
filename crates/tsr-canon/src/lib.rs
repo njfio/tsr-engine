@@ -20,6 +20,7 @@
 #![forbid(unsafe_code)]
 
 pub mod chain;
+pub mod chain12;
 pub mod functor;
 
 use std::collections::BTreeSet;
