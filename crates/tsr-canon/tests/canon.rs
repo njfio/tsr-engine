@@ -248,7 +248,7 @@ fn every_row_has_a_printed_co_created_result_with_a_page_or_not_printed() {
             CoCreated::NotPrinted => counts.1 += 1,
         }
     }
-    assert_eq!(counts, (24, 36), "(printed, not printed)");
+    assert_eq!(counts, (25, 35), "(printed, not printed)");
 }
 
 #[test]
@@ -281,7 +281,7 @@ fn the_gravity_row_gives_attraction() {
 
 /// Book 1's reference table, pp. 170-172, row by row: (checker row, nonphysical, physical,
 /// co-created result, page). Rows an earlier checker row already matched keep that row's id.
-const TABLE: [(&str, &str, &str, &str, u16); 23] = [
+const TABLE: [(&str, &str, &str, &str, u16); 24] = [
     ("b1-p170-01", "Limitless", "Limited", "Awareness", 170),
     ("b1-p170-02", "Receptive", "Resistant", "Attraction", 170),
     ("b1-p170-03", "Collection", "Radiation", "Momentum", 170),
@@ -318,6 +318,16 @@ const TABLE: [(&str, &str, &str, &str, u16); 23] = [
         "Frequency = Movement × Appreciation",
         "`F = m × a`",
         "Contrast at the Point of Reflection",
+        171,
+    ),
+    // Relational formula, `C² × M = E` | `E = m × c²` | `C² × M = E = m × c²`: carried by
+    // b3-table-05, whose key `E = m × c²` is the physical cell and whose partner is the left side
+    // of the nonphysical cell.
+    (
+        "b3-table-05",
+        "C² × M",
+        "`E = m × c²` and `Δm = ΔE / c²`",
+        "C² × M = E = m × c²",
         171,
     ),
     (
@@ -430,13 +440,6 @@ fn every_reference_table_row_is_in_the_checker_with_its_co_created_result() {
         assert_eq!(row.partner.as_deref(), Some(partner), "{id}");
         assert_eq!(row.co_created, printed(result, page), "{id}");
     }
-    // The table's 24th row, Relational formula `C² × M = E` | `E = m × c²` | `C² × M = E = m × c²`
-    // (p. 171), is left out: `E = m × c²` is already a key of b3-table-05, so a claim on it would
-    // match two rows.
-    assert!(canon
-        .rows
-        .iter()
-        .all(|r| r.co_created != printed("C² × M = E = m × c²", 171)));
     let from_table = canon
         .rows
         .iter()

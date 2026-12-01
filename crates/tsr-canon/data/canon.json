@@ -85,7 +85,12 @@
       "physical": "`E = m × c²` and `Δm = ΔE / c²`",
       "physics": "Mass and energy trade at the rate `c²`",
       "partner": "C² × M",
-      "co_created": "not_printed",
+      "co_created": {
+        "printed": {
+          "result": "C² × M = E = m × c²",
+          "page": 171
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. The Equation of the Present, `C² × M = E = m × c²`, with `Focus → Tune` at the two product signs, `Realization` and `Actualization` at the two equals signs, and `Radiation → Collection` meeting at `E`",
       "keys": [

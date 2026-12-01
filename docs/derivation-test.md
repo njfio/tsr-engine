@@ -263,12 +263,13 @@ rule.
 
 The co-created field holds the third column of Book 1's reference table (pp. 170–172), word for
 word with its page, or, for gravity, Attraction (p. 117: "Gravity reflects as Attraction"). It is
-"not printed" where Book 1 prints none for the row. 24 rows have a printed co-created result and 36
-do not. Of the 24, 18 are reference-table rows that no earlier row matched, added with an unstated
-verdict because the table prints no crosses or stops (the three property rows among them). Five are
-earlier rows whose physical form and partner are a table row's two sides, and one is gravity. One
-table row is not in the checker: the Relational formula row (`C² × M = E`, `E = m × c²`,
-co-created `C² × M = E = m × c²`), because `E = m × c²` already names another row.
+"not printed" where Book 1 prints none for the row. 25 rows have a printed co-created result and 35
+do not. Of the 25, 18 are reference-table rows that no earlier row matched, added with an unstated
+verdict because the table prints no crosses or stops (the three property rows among them). Six are
+earlier rows that match a table row, and one is gravity. Every table row is in the checker.
+`b3-table-05` carries the Relational formula row (co-created `C² × M = E = m × c²`): its key
+`E = m × c²` is that row's physical cell, and its partner `C² × M` is the left side of the
+nonphysical cell `C² × M = E`.
 
 ## 6. Limits
 
@@ -279,7 +280,7 @@ co-created `C² × M = E = m × c²`), because `E = m × c²` already names anot
   readers' own.
 - Round 8 hands readers the printed reason. It shows the reason is enough once stated, not that a
   reader finds it alone.
-- The checker's co-created field is "not printed" on 36 of its 60 rows; 28 of them are Book 3
+- The checker's co-created field is "not printed" on 35 of its 60 rows; 27 of them are Book 3
   physics statements. Book 1 prints a co-created result for the table's rows and for gravity, not
   for the rest.
 - On every blind sheet the gravity statement read "Mass and energy warp space-time; that warping is
