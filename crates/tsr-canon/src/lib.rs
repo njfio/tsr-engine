@@ -21,6 +21,7 @@
 
 pub mod chain;
 pub mod chain12;
+pub mod chain13;
 pub mod functor;
 
 use std::collections::BTreeSet;
