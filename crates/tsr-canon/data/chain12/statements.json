@@ -1,0 +1,122 @@
+[
+ {
+  "id": "n12-01",
+  "statement": "A rigid body's moment of inertia about any axis equals that about a parallel axis through its center of mass plus mass times squared axis separation."
+ },
+ {
+  "id": "n12-02",
+  "statement": "Along a perfectly flexible uniform string held at fixed nonzero tension, small transverse waves travel more slowly when the string has more mass per unit length."
+ },
+ {
+  "id": "n12-03",
+  "statement": "Any three-dimensional rigid orientation change of a body with one point held fixed equals a single rotation around some axis passing through that fixed point."
+ },
+ {
+  "id": "n12-04",
+  "statement": "Around a steady nonzero isotropic point sound source in an unbounded uniform lossless stationary medium, sound intensity drops inversely with squared distance from the source."
+ },
+ {
+  "id": "n12-05",
+  "statement": "Between two timelike-separated events in flat spacetime, an inertial clock moving straight between them records more elapsed time than a clock on any other timelike worldline."
+ },
+ {
+  "id": "n12-06",
+  "statement": "For two point masses at a fixed nonzero separation, increasing one mass while holding the other fixed moves their center of mass closer to the increased mass."
+ },
+ {
+  "id": "n12-07",
+  "statement": "In a stationary lossless fluid around fixed rigid obstacles of any shape, swapping an isotropic point sound source and a point listener leaves the received sound unchanged."
+ },
+ {
+  "id": "n12-08",
+  "statement": "In an isolated head-on elastic collision of a moving point mass with a stationary target mass, the incoming particle rebounds backward whenever its mass is smaller."
+ },
+ {
+  "id": "n12-09",
+  "statement": "In an isolated Newtonian system of two point masses under mutual central force, their relative motion matches one reduced mass moving around a fixed force center."
+ },
+ {
+  "id": "n12-10",
+  "statement": "In general relativity, the exterior vacuum spacetime geometry around a radially pulsating spherical mass matches that around a static spherical mass of equal total mass."
+ },
+ {
+  "id": "n12-11",
+  "statement": "In steady nonzero flow of an incompressible fluid through a rigid pipe without leaks, the section-averaged speed increases wherever the pipe's transverse area narrows."
+ },
+ {
+  "id": "n12-12",
+  "statement": "Moving at constant nonzero speed along a circle, a point experiences a larger inward radial acceleration when the circle has a smaller radius."
+ },
+ {
+  "id": "n12-13",
+  "statement": "Moving straight in force-free space at fixed nonzero relative exhaust speed, a rocket gains more speed when it expels a larger fraction of its initial mass."
+ },
+ {
+  "id": "n12-14",
+  "statement": "Neglecting surface tension under uniform gravity, small-amplitude waves much longer than a frictionless liquid's uniform depth travel slower when that uniform depth is smaller."
+ },
+ {
+  "id": "n12-15",
+  "statement": "Under a fixed nonzero net torque around a fixed rotation axis, shifting a rigid body's mass farther radially from that axis produces a smaller angular acceleration."
+ },
+ {
+  "id": "n12-16",
+  "statement": "Under central equal-and-opposite internal forces and zero net external torque about an inertial origin, a system of point masses maintains constant total angular momentum."
+ },
+ {
+  "id": "n12-17",
+  "statement": "Under constant nonzero downward acceleration over a flat horizontal plane, trajectories launched from that plane at equal nonzero speed with complementary elevation angles reach equal horizontal range."
+ },
+ {
+  "id": "n12-18",
+  "statement": "Under constant straight-line acceleration over any time interval, the displacement equals that of uniform motion at the average of the initial and final velocities."
+ },
+ {
+  "id": "n12-19",
+  "statement": "Under equal and opposite internal forces and zero net external force, a Newtonian system of point masses maintains constant total linear momentum."
+ },
+ {
+  "id": "n12-20",
+  "statement": "Under equal and opposite internal forces and zero net external force, the center of mass of a Newtonian system of masses moves at constant velocity."
+ },
+ {
+  "id": "n12-21",
+  "statement": "Under isolated Newtonian gravity, two point masses in a bound orbit of fixed semimajor axis complete each revolution in less time when their combined mass is larger."
+ },
+ {
+  "id": "n12-22",
+  "statement": "Under Newtonian gravity, a uniform hollow spherical shell of mass exerts zero net gravitational force on a point mass anywhere inside its hollow cavity."
+ },
+ {
+  "id": "n12-23",
+  "statement": "Under Newtonian gravity, dispersing a uniform solid sphere of fixed radius completely to infinity requires more work when the sphere has greater mass."
+ },
+ {
+  "id": "n12-24",
+  "statement": "When a block oscillates without friction on an ideal linear spring of negligible mass and fixed stiffness, a larger block mass gives a longer oscillation period."
+ },
+ {
+  "id": "n12-25",
+  "statement": "When a circular wheel rolls in one plane without slipping along a flat straight track, its center's displacement equals the arc length traced along its rim."
+ },
+ {
+  "id": "n12-26",
+  "statement": "When a plane sound wave passes obliquely between two uniform stationary fluids into the fluid with slower sound speed, the transmitted wave bends toward the normal."
+ },
+ {
+  "id": "n12-27",
+  "statement": "When a plane sound wave reflects off an unbounded flat rigid wall in a uniform stationary lossless medium, the angle of reflection equals the angle of incidence."
+ },
+ {
+  "id": "n12-28",
+  "statement": "When a small acoustic disturbance source moves steadily faster than sound along a straight line in a uniform stationary medium, its Mach cone narrows at higher speed."
+ },
+ {
+  "id": "n12-29",
+  "statement": "Whenever a moving point's acceleration always points along the line joining it to one fixed center, the radius line sweeps out equal areas in equal times."
+ },
+ {
+  "id": "n12-30",
+  "statement": "Whenever acceleration depends smoothly on position alone, reversing the velocity vector at the end of any trajectory retraces the exact same spatial path backward."
+ }
+]
