@@ -1,0 +1,247 @@
+{
+  "note": "Where each term in blind-links.json sits, by the fixed list in docs/chain-check-plan.md (Book 1 v58: the reference table pp. 170-173, and p. 117 for energy). 'not_placed' means print does not place it.",
+  "terms": [
+    {
+      "term": "speed of light (c)",
+      "place": "physical",
+      "printed": "c: the speed of light",
+      "where": "p. 171"
+    },
+    {
+      "term": "relative velocity of observers (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "time separation of events (Δt)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "spatial separation of events (Δx)",
+      "place": "physical",
+      "printed": "Space",
+      "where": "p. 173"
+    },
+    {
+      "term": "energy (E)",
+      "place": "centre",
+      "printed": "there’s one energy, at the center, shared by both sides",
+      "where": "p. 117"
+    },
+    {
+      "term": "speed (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "momentum (p)",
+      "place": "not_placed"
+    },
+    {
+      "term": "rest mass (m)",
+      "place": "physical",
+      "printed": "m: mass",
+      "where": "p. 172"
+    },
+    {
+      "term": "rest energy (E0)",
+      "place": "centre",
+      "printed": "there’s one energy, at the center, shared by both sides",
+      "where": "p. 117"
+    },
+    {
+      "term": "proper time (τ)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "spacetime interval (s)",
+      "place": "not_placed"
+    },
+    {
+      "term": "refractive index (n)",
+      "place": "not_placed"
+    },
+    {
+      "term": "phase speed of light in a medium (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "speed of light in vacuum (c)",
+      "place": "physical",
+      "printed": "c: the speed of light",
+      "where": "p. 171"
+    },
+    {
+      "term": "wave amplitude (ψ)",
+      "place": "not_placed"
+    },
+    {
+      "term": "wave speed (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "frequency (ω)",
+      "place": "not_placed"
+    },
+    {
+      "term": "wavenumber (k)",
+      "place": "not_placed"
+    },
+    {
+      "term": "force (F)",
+      "place": "physical",
+      "printed": "Force",
+      "where": "p. 173"
+    },
+    {
+      "term": "frequency (f)",
+      "place": "not_placed"
+    },
+    {
+      "term": "relative velocity of source and observer (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "coordinate time (t)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "relative velocity (v)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "length along motion (L)",
+      "place": "physical",
+      "printed": "Space",
+      "where": "p. 173"
+    },
+    {
+      "term": "proper length (L0)",
+      "place": "physical",
+      "printed": "Space",
+      "where": "p. 173"
+    },
+    {
+      "term": "time interval on clock 1 (Δt1)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "time interval on clock 2 (Δt2)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "separation of the clocks (d)",
+      "place": "physical",
+      "printed": "Space",
+      "where": "p. 173"
+    },
+    {
+      "term": "gravitational acceleration (g)",
+      "place": "physical",
+      "printed": "Acceleration",
+      "where": "p. 173"
+    },
+    {
+      "term": "apparent weight (W)",
+      "place": "not_placed"
+    },
+    {
+      "term": "horizon radius (r_s)",
+      "place": "not_placed"
+    },
+    {
+      "term": "mass (M)",
+      "place": "physical",
+      "printed": "m: mass",
+      "where": "p. 172"
+    },
+    {
+      "term": "escape velocity (v_esc)",
+      "place": "physical",
+      "printed": "Velocity (Space over Time)",
+      "where": "p. 173"
+    },
+    {
+      "term": "gravitational redshift (z)",
+      "place": "not_placed"
+    },
+    {
+      "term": "Hawking temperature (T_H)",
+      "place": "not_placed"
+    },
+    {
+      "term": "vacuum state (|0>)",
+      "place": "not_placed"
+    },
+    {
+      "term": "zero-point energy (E0)",
+      "place": "centre",
+      "printed": "there’s one energy, at the center, shared by both sides",
+      "where": "p. 117"
+    },
+    {
+      "term": "electric charge (q)",
+      "place": "not_placed"
+    },
+    {
+      "term": "radiation of fields",
+      "place": "physical",
+      "printed": "Radiation",
+      "where": "p. 170"
+    },
+    {
+      "term": "Pauli exclusion (fermion statistics)",
+      "place": "not_placed"
+    },
+    {
+      "term": "measurement outcomes at lab A",
+      "place": "not_placed"
+    },
+    {
+      "term": "operation on particle B",
+      "place": "not_placed"
+    },
+    {
+      "term": "quantum state (ψ)",
+      "place": "not_placed"
+    },
+    {
+      "term": "time (t)",
+      "place": "physical",
+      "printed": "Time",
+      "where": "p. 173"
+    },
+    {
+      "term": "measurement outcome probability (P)",
+      "place": "not_placed"
+    },
+    {
+      "term": "correlation between measurements (E(a,b))",
+      "place": "not_placed"
+    },
+    {
+      "term": "measurement settings (a,b)",
+      "place": "not_placed"
+    }
+  ]
+}

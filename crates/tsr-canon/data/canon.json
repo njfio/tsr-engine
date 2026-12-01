@@ -1,5 +1,5 @@
 {
-  "note": "Crossings and stops as printed in the TSR books. Copied, not inferred. 'verdict' is 'crosses' or 'stops' only where the printed cell opens with that word (Book 3 table), the rule names it as having no partner (Book 3 Ground Rule 5), or the pair is listed under 'Reflected partnerships' (Book 1 p. 173); otherwise 'unstated', and the checker reports a claim on that row as not covered. Book 2 (What the Words Knew) prints no crossing or stop table and contributes no rows. 'co_created' is the third column of Book 1's reference table (pp. 170-172), or Book 1's own statement for the row's subject (gravity, p. 117), with its Book 1 page; 'not_printed' where Book 1 prints none for the row. Rows b1-p170-*, b1-p171-* and b1-p172-* are reference-table rows no earlier row matched; the table prints no crosses or stops, so their verdict is 'unstated'.",
+  "note": "Crossings and stops as printed in the TSR books. Copied, not inferred. 'verdict' is 'crosses' or 'stops' only where the printed cell opens with that word (Book 3 table), the rule names it as having no partner (Book 3 Ground Rule 5), or the pair is listed under 'Reflected partnerships' (Book 1 p. 173); otherwise 'unstated', and the checker reports a claim on that row as not covered. Book 2 (What the Words Knew) prints no crossing or stop table and contributes no rows. 'co_created' is the third column of Book 1's reference table (pp. 170-172), or Book 1's own statement for the row's subject (gravity, p. 117), with its Book 1 page; 'not_printed' where Book 1 prints none for the row. Rows b1-p170-*, b1-p171-* and b1-p172-* are reference-table rows no earlier row matched; the table prints no crosses or stops, so their verdict is 'unstated'. 'mirror' is 'keeps' or 'turns' only where a book prints, for the row's relationship, that it keeps its shape (or never flips) or turns around (turns over, inverts, flips), with the book, page or chapter line, and quote; otherwise 'not_printed'. It is never read from 'verdict'.",
   "rows": [
     {
       "id": "b3-table-01",
@@ -7,6 +7,14 @@
       "physics": "One speed of light, the same for every observer, however speeds combine",
       "partner": "C",
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 3,
+          "where": "chapters/01-one-speed-every-observer.md line 90",
+          "quote": "One `c` for everybody keeps its shape: one constant met the same way by every Movement, untouched by any entity's resistance."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. `c → C`: the Current of Consciousness is the invariant reference for every Movement",
       "keys": [
@@ -28,6 +36,14 @@
       "physics": "Observers in relative motion do not share one \"now\" for distant events",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "turns",
+          "book": 1,
+          "where": "p. 119",
+          "quote": "whether two things happen at once depends on the distance between them. Distance is what resistance makes, and there is none on the nonphysical side, so the relationship turns over: every Movement shares the Current."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present",
       "keys": [
@@ -46,6 +62,14 @@
       "physics": "The energy cost of pushing mass climbs without end as `v` nears `c`",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "turns",
+          "book": 3,
+          "where": "chapters/02-the-limit-that-isnt-a-wall.md line 71",
+          "quote": "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`)."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops",
       "keys": [
@@ -67,6 +91,14 @@
       "physics": "Ties energy to momentum and rest mass",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 3,
+          "where": "chapters/02-the-limit-that-isnt-a-wall.md line 73",
+          "quote": "The master equation (`E² = (mc²)² + (pc)²`) is an identity, so it keeps its shape once `mass` flips to `Movement`."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as a relationship, without the numbers. `C² × M` reflects rest energy and is met through `Tune`. A Movement shifting in Vibration reflects kinetic energy",
       "keys": [
@@ -91,6 +123,14 @@
           "page": 171
         }
       },
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 116",
+          "quote": "That’s why number seven, mass and energy as two forms of one thing, keeps its shape, reflected as Movement and conscious energy, two forms of one thing,"
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. The Equation of the Present, `C² × M = E = m × c²`, with `Focus → Tune` at the two product signs, `Realization` and `Actualization` at the two equals signs, and `Radiation → Collection` meeting at `E`",
       "keys": [
@@ -110,6 +150,14 @@
       "physics": "No wristwatch time passes along a light ray, and light has no rest frame",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 3,
+          "where": "chapters/04-light-takes-no-time.md line 81",
+          "quote": "The null interval keeps its shape across the glass."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. The zero gap is the invariant: Expansion never stops",
       "keys": [
@@ -130,6 +178,7 @@
       "physics": "Sort every event into past, future, and an unreachable elsewhere, with cause before effect",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "The Four Directions at `E` keep the incoming and outgoing flows. The spatial walls, the elsewhere, and the step-by-step sequence stop",
       "keys": [
@@ -151,6 +200,7 @@
       "physics": "Light slows inside glass while `c` itself never changes",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "The broad relationship reaches the mirror. The Current is invariant and only receptivity differs. At `E`, a resistant physical environment holds open the gap between realization and actualization",
       "keys": [
@@ -169,6 +219,7 @@
       "physics": "Describe how a wave travels through matter",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "Stay physical under Ground Rule 4. Refractive index `n` and physical wave quantities with units do not cross",
       "keys": [
@@ -199,6 +250,14 @@
           "page": 171
         }
       },
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 20",
+          "quote": "If it’s an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there’s nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. `Frequency = Movement × Appreciation`",
       "keys": [
@@ -217,6 +276,7 @@
       "physics": "Wave cycles per second, and how motion shifts them",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner",
       "keys": [
@@ -236,6 +296,14 @@
       "physics": "One moving clock ticks less over its own journey",
       "partner": "Expansion Dilation",
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 116",
+          "quote": "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as Expansion Dilation, the relationship without the number",
       "keys": [
@@ -254,6 +322,14 @@
       "physics": "Lengths shorten along the line of motion",
       "partner": "Vibrational Contraction",
       "co_created": "not_printed",
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 116",
+          "quote": "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as Vibrational Contraction, the relationship without the number",
       "keys": [
@@ -272,6 +348,7 @@
       "physics": "The same law counted on two clocks a distance apart",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Stops. The two-clock reading stays physical because it needs an outside grid of synchronized clocks",
       "keys": [
@@ -296,6 +373,14 @@
           "page": 117
         }
       },
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 117",
+          "quote": "So if seven keeps its shape, gravity does too."
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as Attraction: a gravity well physically, a Vortex nonphysically. Vortexes nest",
       "keys": [
@@ -314,6 +399,7 @@
       "physics": "The one-way horizon, gravitational redshift, escape velocity, and Hawking temperature",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner. A Vortex is not a thing you escape",
       "keys": [
@@ -335,6 +421,7 @@
       "physics": "Take every particle away and `c` and the ground state remain",
       "partner": "Idle-Reflected",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as `Electro-Magnetic → Idle-Reflected`. The two baselines meet at `E`: zero dimensions, never zero energy",
       "keys": [
@@ -354,6 +441,7 @@
       "physics": "The energy left in a field's ground state",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "Numbers and units, `ℏ`, `ω`, and `J/m³`, stay physical under Ground Rule 4. The one energy itself crosses at `E`",
       "keys": [
@@ -373,6 +461,7 @@
       "physics": "Bound to `±q`, fields stop radiating, cancel at scale, and with Pauli exclusion build solid matter",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair",
       "keys": [
@@ -392,6 +481,7 @@
       "physics": "Nothing done to one particle of a pair changes what the other lab measures",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "Local Actualization at the right-hand equals sign obeys `ρ_A' = ρ_A`, matching Sovereignty: no remote control on either side, and neither one outruns `c`. Density-matrix operators stay physical",
       "keys": [
@@ -411,6 +501,7 @@
       "physics": "Quantum states evolve smoothly while isolated, register as whole-quantum clicks with Born probabilities, and lose interference through environmental decoherence",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "Right-hand equals sign, Actualization via `Out Through` and `In From`, reflected across `E` by Realization via `Out For` and `In To`, where culmination is the nonphysical face of thermodynamic entropy. `ℏ` and state vectors stay physical",
       "keys": [
@@ -433,6 +524,7 @@
       "physics": "Correlations between measurements that no local instruction set explains",
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": "Each particle's detector click is local Actualization, while reversible two-particle entanglement is not a Vortex. Bell and CHSH numbers stay physical",
       "keys": [
@@ -454,6 +546,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -472,6 +565,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -490,6 +584,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -508,6 +603,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -526,6 +622,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -544,6 +641,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -562,6 +660,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -580,6 +679,7 @@
       "physics": null,
       "partner": null,
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -598,6 +698,7 @@
       "physics": null,
       "partner": "Vibration",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -617,6 +718,7 @@
       "physics": null,
       "partner": "Expansion",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -636,6 +738,7 @@
       "physics": null,
       "partner": "Vibration over Expansion",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -655,6 +758,7 @@
       "physics": null,
       "partner": "Desire",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -674,6 +778,7 @@
       "physics": null,
       "partner": "Vibrance",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -698,6 +803,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -717,6 +823,7 @@
       "physics": null,
       "partner": "Appreciation",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -736,6 +843,7 @@
       "physics": null,
       "partner": "Imagination",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -755,6 +863,7 @@
       "physics": null,
       "partner": "Frequency",
       "co_created": "not_printed",
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -779,6 +888,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -803,6 +913,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -827,6 +938,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -851,6 +963,7 @@
           "page": 170
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -875,6 +988,7 @@
           "page": 170
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -899,6 +1013,7 @@
           "page": 170
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -923,6 +1038,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -947,6 +1063,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -971,6 +1088,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -995,6 +1113,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1019,6 +1138,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1043,6 +1163,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1067,6 +1188,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1091,6 +1213,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1115,6 +1238,7 @@
           "page": 171
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1139,6 +1263,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1161,6 +1286,14 @@
         "printed": {
           "result": "A particular: Movement and mass",
           "page": 172
+        }
+      },
+      "mirror": {
+        "printed": {
+          "answer": "keeps",
+          "book": 1,
+          "where": "p. 20",
+          "quote": "If it’s an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there’s nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape."
         }
       },
       "verdict": "unstated",
@@ -1187,6 +1320,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1211,6 +1345,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1235,6 +1370,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
@@ -1259,6 +1395,7 @@
           "page": 172
         }
       },
+      "mirror": "not_printed",
       "verdict": "unstated",
       "reason": null,
       "keys": [
