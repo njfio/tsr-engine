@@ -1,0 +1,90 @@
+[
+ {
+  "id": "b3-table-01",
+  "physics": "One speed of light, the same for every observer, however speeds combine"
+ },
+ {
+  "id": "b3-table-02",
+  "physics": "Observers in relative motion do not share one \"now\" for distant events"
+ },
+ {
+  "id": "b3-table-03",
+  "physics": "The energy cost of pushing mass climbs without end as `v` nears `c`"
+ },
+ {
+  "id": "b3-table-04",
+  "physics": "Ties energy to momentum and rest mass"
+ },
+ {
+  "id": "b3-table-05",
+  "physics": "Mass and energy trade at the rate `c²`"
+ },
+ {
+  "id": "b3-table-06",
+  "physics": "No wristwatch time passes along a light ray, and light has no rest frame"
+ },
+ {
+  "id": "b3-table-07",
+  "physics": "Sort every event into past, future, and an unreachable elsewhere, with cause before effect"
+ },
+ {
+  "id": "b3-table-08",
+  "physics": "Light slows inside glass while `c` itself never changes"
+ },
+ {
+  "id": "b3-table-09",
+  "physics": "Describe how a wave travels through matter"
+ },
+ {
+  "id": "b3-table-10",
+  "physics": "Force, measured"
+ },
+ {
+  "id": "b3-table-11",
+  "physics": "Wave cycles per second, and how motion shifts them"
+ },
+ {
+  "id": "b3-table-12",
+  "physics": "One moving clock ticks less over its own journey"
+ },
+ {
+  "id": "b3-table-13",
+  "physics": "Lengths shorten along the line of motion"
+ },
+ {
+  "id": "b3-table-14",
+  "physics": "The same law counted on two clocks a distance apart"
+ },
+ {
+  "id": "b3-table-15",
+  "physics": "Gravity: a body in free fall feels no weight, and a hovering one strains"
+ },
+ {
+  "id": "b3-table-16",
+  "physics": "The one-way horizon, gravitational redshift, escape velocity, and Hawking temperature"
+ },
+ {
+  "id": "b3-table-17",
+  "physics": "Take every particle away and `c` and the ground state remain"
+ },
+ {
+  "id": "b3-table-18",
+  "physics": "The energy left in a field's ground state"
+ },
+ {
+  "id": "b3-table-19",
+  "physics": "Bound to `±q`, fields stop radiating, cancel at scale, and with Pauli exclusion build solid matter"
+ },
+ {
+  "id": "b3-table-20",
+  "physics": "Nothing done to one particle of a pair changes what the other lab measures"
+ },
+ {
+  "id": "b3-table-21",
+  "physics": "Quantum states evolve smoothly while isolated, register as whole-quantum clicks with Born probabilities, and lose interference through environmental decoherence"
+ },
+ {
+  "id": "b3-table-22",
+  "physics": "Correlations between measurements that no local instruction set explains"
+ }
+]
