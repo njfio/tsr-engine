@@ -1,171 +1,170 @@
 # Derivation test: does TSR's own rule produce the verdicts?
 
 A trial of the outside category-theory proposal
-(`tsr_01/research/category-theory-proposal-2026-11-30.md`). This version starts from the rule as
-Book 1 prints it, not from criteria about measuring setups.
+(`tsr_01/research/category-theory-proposal-2026-11-30.md`), starting from the rule as Book 1 prints
+it.
 
-**Result: 24 hits and 14 misses over 38 rows** (Book 3's 22-row table: 15 hits, 7 misses. Book 1's
-Twelve Reflections: 7 hits, 5 misses. Book 1's four reader rows: 2 hits, 2 misses). Eight of the
-hits needed a judgment call in step (ii) or in what counts as essential. The idea is partly right. The stop side is mostly the dictionary.
-Keeping shape and turning around really are one operation, and an order without numbers is enough for
-it. The dictionary catches six of Book 3's seven printed stops, but it also stops five rows the book
-crosses. It still does not derive the verdicts. Whether a row counts as an identity or as a dependence
-stays a reading exactly at the hard cases, and Book 3 stops some rows that Book 1's rule would keep or
-turn around.
+## Counts, round 3 beside round 2
 
-**Not blind.** I built the canon data, so I knew all 22 Book 3 verdicts. Book 1 prints its own
-verdict beside each of the twelve. To limit this, I fixed the procedure below before scoring, and I
-applied it even where it produced a miss.
+| Rows | Round 2 (Map p. 173 only) | Round 3 (whole Map + Book 3 terms table) |
+| --- | --- | --- |
+| Book 3 table (22) | 15 hit, 7 miss | 20 hit (11 J), 0 miss, 2 author's call |
+| Twelve Reflections (12) | 7 hit, 5 miss | 6 hit (3 J), 0 miss, 3 author's call, 3 author-extended |
+| Book 1 reader rows (4) | 2 hit, 2 miss | 2 hit, 0 miss, 2 author-extended |
+| **All (38)** | **24 hit, 14 miss** | **28 hit (14 J), 0 miss, 10 not decided by the rule** |
+
+- **J:** a judgment call was needed, either about the kind of relationship in step (ii) or about what
+  counts as essential.
+- **Author's call:** the author says the verdict is his own call (Book 1 p. 117), or it follows from
+  that call.
+- **Author-extended:** a term outside the Map as printed, given a reflection by the author in the
+  text. Only the author may extend the dictionary, so these rows are not counted as rule failures.
+  They are not hits either.
+
+**Read the zero with care.** The misses went to zero because the scoring changed in three ways, and
+all three changes were made after the round 2 misses were known:
+1. a larger dictionary;
+2. reading the two-clock row and the light-cone walls as counts or distances;
+3. setting the author's own calls and extensions apart.
+
+Each change rests on printed text, cited below. The cost is plain: only **14 of 38 rows are hits a
+second person would reproduce mechanically**. Fourteen more need a reading, and 10 are decided by the
+author, not the rule. **The rule does not derive the verdicts.** What it does show is that every
+printed verdict is *consistent* with the rule once those readings and calls are granted.
+
+**Not blind.** I built the canon data, and Book 1 prints its own verdicts.
 
 ## The rule, formalized
 
 Book 1 p. 20: "keep each relationship, and flip the condition … If it depends on resistance, or on
-the distance resistance makes, so that more mass or more separation means more of something,
-flipping resistant to receptive turns it around … If it's an identity or a definition, two names for
-one thing … the relationship keeps its shape."
+the distance resistance makes … turns it around … If it's an identity or a definition … keeps its
+shape." Book 1 p. 116 adds a third keep case: "or the work of the one energy both sides share".
 
-1. **Dictionary.** The dictionary is the Map's pairs (pp. 171–173), for example:
-   - space → Vibration, time → Expansion, velocity → Vibration over Expansion;
-   - density → Desire, volume → Vibrance, acceleration → Appreciation, force → Frequency;
-   - mass → Movement, `c` → `C`, Electro-Magnetic → Idle-Reflected, physical → conscious energy.
+1. **Dictionary.** The whole Map, pp. 169–173:
+   - the reflected pairs (p. 173);
+   - the reference table (pp. 170–172), including the co-created column: Awareness, Attraction
+     (gravity's reflection, p. 170), Momentum (with Collection/Radiation and with
+     Idle-Reflected/Electro-Magnetic), Conscious/physical energy, Realization/Actualization, and the
+     Four Directions;
+   - Book 3's 33-row terms table (`00-terms-at-a-glance.md`), which adds Sovereignty, Vortex,
+     Convergence and Resistance, and states that Actualization operates "at the scale of matter in
+     quantum interactions".
 
-   A term with no entry, or a bare number, unit or constant, has no image (Book 3 Ground Rules 4 and
-   5).
-2. **One order map.** Reverse the resistant–receptive order and leave every other order alone.
+   Numbers, constants, units and homonyms have no image (Book 1 p. 23, "Units don't cross the
+   mirror, only relationships do"; Book 3 Ground Rule 4).
+2. **One order map.** Reverse resistant ↔ receptive. Turning around and keeping shape are one
+   operation, and an order without numbers is enough for it.
+   - Equalities with products (`m = ρV`, `F = ma`) are carried by swapping symbols through the
+     dictionary, not by the order map.
+   - The map gives the right sign only after each quantity has been placed on or off the resistance
+     order.
+   - New in this round: a co-created term ("what receptive and resistant make together", p. 117) is
+     fixed by the swap, because swapping its two parts leaves it unchanged.
 3. **Verdicts.**
-   - Stop: an essential term has no image, or the row is only numbers.
-   - Crosses: an identity or definition among terms that have images.
-   - Crosses as the inverse: a quantity that rises with mass (resistance) or with separation.
+   - Stop: an essential term has no image.
+   - Crosses: an identity, a definition, or the one energy.
+   - Inverse: a dependence on mass or separation.
+   - A relationship crosses once. If a row restates it and adds only a count or a distance, that
+     row's residue stays physical.
 
-**Is step 2 one operation? Yes, with a caveat.**
-- If `Q` rises with `x`, `x` sits on the resistance order, and `Q`'s own "more" is left alone, then
-  after reversal `Q` falls as `x`'s image rises: "more Movement means less of that thing" (p. 20).
-  That needs only a preorder, so an order without numbers is enough. It also matches Book 1's own
-  comparative wording.
-- Caveat 1: equalities are kept by *any* map, not because the map reverses an order. For an identity
-  with products (`m = ρV`, `F = m a`), keeping its shape means swapping symbols through the
-  dictionary. A bare order has no `×` to respect. Ground Rule 4 already treats `×` as a mark, not
-  arithmetic, so this fits. But the work is done by symbol substitution, not by the order map.
-- Caveat 2: if `Q` itself sits on the resistance order, reversal flips both sides and the dependence
-  keeps its sign. So the single operation gives the right answer only after every quantity has been
-  placed on or off the resistance order. That placement is the judgment the rule needs.
+## What changed, item by item
 
-Book 1 p. 116 adds a third keep-shape case that the brief's formalization leaves out: "the work of the
-one energy both sides share". It is what keeps `E = mc²` and gravity.
+**1. The bigger dictionary.** Of the five rows that round 2 stopped but the book crosses:
 
-## Book 3's 22 rows (ch. 14 lines 7–28)
+| Row | Now in the dictionary | Round 3 |
+| --- | --- | --- |
+| 4, `E² = (pc)² + (mc²)²` | `p` ↦ Momentum (terms table: "`m × c`" on the physical side); `E` ↦ the one energy | Hit, J: `p = γmv` is not literally `m × c` |
+| 8, `v_p = c/n` | `c` ↦ `C`; `n` is a constant and stays; slowing by the medium ↦ Resistant/Receptive | Hit, J: reading `n` as the medium's resistance is mine |
+| 15, curvature | gravity ↦ Attraction (p. 170) | **Author's call.** Step (ii) on mass predicts inverse. It keeps shape only through #7 (see below) |
+| 20, no-signaling | local outcomes ↦ Actualization; Sovereignty (terms table); `ρ` stays | Hit, J: an invariance, so it keeps shape |
+| 21, quantum | clicks ↦ Actualization; `ψ`, `H`, `ℏ` stay | Hit, J, partial: decoherence as culmination, "the nonphysical face of thermodynamic entropy", uses a term the Map lacks (Ground Rule 5 gives heat and temperature no partner) |
 
-"J" marks a judgment call in step (ii) or in what counts as essential.
+Four become hits, all with J, and one moves to author's call. None stays a miss.
 
-| # | Row | (i) terms | (ii) kind | Predicted | Printed | |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | `c` invariant, velocity addition | in | identity | Crosses | Crosses | Hit |
-| 2 | `dt' = γ(dt − v dx/c²)` | in | separation | Inverse | Inverse | Hit |
-| 3 | `γ`, `E = γmc²`, `K`, `p` | `p` out (J: not essential) | cost rises with mass | Inverse | Inverse | Hit J |
-| 4 | `E² = (pc)² + (mc²)²` | `p` out, essential | — | Stop | Crosses without numbers | **Miss** J |
-| 5 | `E = mc²` | in | identity (J) | Crosses | Crosses | Hit J |
-| 6 | `ds²` | in | definition (J: contains `dx²`) | Crosses | Crosses | Hit J |
-| 7 | Light cones | in | sorted by separation | Inverse | Flows kept; elsewhere, walls, sequence stop | **Miss** |
-| 8 | `v_p = c/n` | `n` out | — | Stop | Relationship reaches the mirror | **Miss** |
-| 9 | Wave quantities | out | — | Stop | Stay physical | Hit |
-| 10 | `F = m a` | in | definition | Crosses | Crosses | Hit |
-| 11 | `v = λ f`, Doppler | `λ`, Hz out | — | Stop | Stop | Hit |
-| 12 | `dτ/dt = 1/γ` | in | no mass; nearness (J) | Crosses | Crosses | Hit J |
-| 13 | `L = L₀/γ` | in | no mass; nearness (J) | Crosses | Crosses | Hit J |
-| 14 | `Δt = γτ₀` | in | same law as 12 | Crosses | Stops | **Miss** |
-| 15 | Curvature by energy-momentum | gravity has no Map pair | rises with mass | Stop (or Inverse) | Crosses as Attraction | **Miss** |
-| 16 | `r_s`, `f_∞`, `v_esc`, `T_H` | `G`, Hz, temperature out | — | Stop | Stop | Hit |
-| 17 | `c = 1/√(μ₀ε₀)`, ground state | EM in; constants dropped (J) | identity | Crosses | Crosses | Hit J |
-| 18 | `E_0 = ½ℏω`, `ρ_vac` | `ℏ`, `ω` out | — | Stop | Numbers stay physical | Hit |
-| 19 | Gauss, Coulomb | `q` out | — | Stop | Stop | Hit |
-| 20 | No-signaling `ρ_A' = ρ_A` | `ρ` out | — | Stop | Matches Sovereignty | **Miss** |
-| 21 | Superposition, Born, decoherence | `ψ`, `H`, `ℏ` out | — | Stop | Read as Actualization / Realization | **Miss** |
-| 22 | Bell, CHSH | numbers only | — | Stop | Numbers stay physical | Hit |
+**2. The two-clock row.** The reading holds. `Δt = γτ₀` is the law `dτ/dt = 1/γ` integrated; Book 3
+ch. 8 calls them "not two different laws". The relationship crosses once, at row 12. Row 14 adds two
+things:
+- a count on a grid of clocks, which stays physical (p. 23; Ground Rule 4);
+- the grid's synchronization, a shared now across distance. That turns around, and the book prints
+  the turn at row 2 and in Book 1 #2 ("every Movement shares the Current").
 
-Book 3 prints seven stops (rows 9, 11, 14, 16, 18, 19, 22). The dictionary alone catches six of
-them; it misses row 14. It also predicts stop for five rows the book crosses (4, 8, 15, 20, 21).
+The only Book 1 sentence the stop could contradict is p. 20, "Every term reflects; that part always
+happens". The terms do reflect, at rows 12 and 2, and a count is not a term. **I have removed the
+claim of a tension between the books.**
 
-## Book 1's own rows
+**The light-cone row.**
+- Its relationships among dictionary terms are the incoming and outgoing flows: Future/Now and
+  Current/Past, the Four Directions at `E`. They keep shape, and the book keeps them.
+- Its walls (`ds² = 0` at distance `ct`; the null relation itself crossed at row 6) and its
+  elsewhere (more distance than light can bridge) are distances. Their flip is row 2's shared
+  present. So they stay as distances, which matches the printed stop.
+- "Step-by-step sequence" is the weakest part. Book 3 ch. 5 describes it as "physical clock time
+  marching cause to effect step by step", but Book 1 p. 21 reflects time's ordering as Expansion. It
+  is a hit only if "step-by-step" means pacing across distance. The row is scored hit, J.
 
-**Twelve Reflections (pp. 119–121).**
-- **Hits (7):** 2 (`c` keeps shape, and the no-shared-now part turns over), 5 dilation and 6
-  contraction (kept), 7 `E = mc²` (kept, J), 8 cost of speed (inverted, J), 9 "nothing with mass
-  reaches `c`" (inverted), and 10 one continuum (kept).
-- **Misses (5):**
-  - 1, 3 and 4 are framing statements whose terms ("laws", "observer", "frame", gravity) have no Map
-    entry. The rule predicts stop, but the book reflects them.
-  - 11 and 12 are gravity. More mass means more curvature, so the rule predicts it turns around; the
-    book keeps the shape. Book 1 says this is "the one call in it that's mine" and that blind models
-    split on it (p. 117).
+**3. The author's extensions and calls.**
+- Extensions:
+  - friction ↦ resonance, and pressure "only where the two sides touch" (pp. 117–118);
+  - Twelve #1, "observer" ↦ entity;
+  - #3, "frame" ↦ perspective and sovereignty;
+  - #4, the framing of special and general relativity.
 
-**Reader rows (pp. 117–119).**
-- **Hits:** Newton's third law (identity, kept) and interference (conservation kept; a null at a
-  location turns into resonance).
-- **Misses:** friction and pressure have no Map entry, so the rule predicts stop. But Book 1 reflects
-  friction as resonance, and pressure as something that "can only exist where the two sides touch".
+  None of these terms is in the Map. The author supplies them in the text.
+- Calls: #7 (p. 117: "The one call in it that's mine is number seven") and, following from it, #11,
+  #12 and Book 3 rows 5 and 15. The Map prints `C² × M = E = m × c²`, so a lookup reproduces row 5,
+  but the author made that pair.
+- A new observation, not a hit: once gravity is filed in the co-created column, the swap fixes it.
+  Filing it there, rather than as a mass-dependence, is the call. Blind models split on it (p. 117).
 
-## The hard cases
+## The standing result
 
-- **`E = mc²` versus `E = γmc²`.** Both are formulas for a body's energy, and both rise with `m`.
-  The book keeps the first as "an equivalence" and inverts the second as "a cost that rises with
-  resistance" (pp. 116–117). The difference is what the row is *about*, not the formula. A mechanical
-  sign test on `m` inverts both and misses `E = mc²`, `F = m a` and `m = ρV`: every identity with mass
-  in it.
-- **Dilation and contraction.** Book 1 keeps their shape because they are "the same for every mass,
-  so there's no resistance in them to flip" (p. 116) and "dilation reads off the nearness, not off
-  the mass, which is why the row doesn't flip" (p. 115). The sign test on `m` (zero) agrees. But
-  velocity is space over time, so whether "nearness" counts as "the distance resistance makes" is a
-  judgment.
-- **The two-clock row.** It is the same law as row 12 (Book 3 ch. 8: "not two different laws"), and
-  every term has an image. It is no more a count than row 12 is. Book 1 never mentions
-  synchronization or two clocks. If distance makes the difference, Book 1's rule says distance-
-  dependence *turns around*; it never says it *stops*. This is a real tension between the books. The
-  grid stop is a Book 3 criterion that Book 1's rule does not contain.
-- **Light cones.** The same pattern applies. Book 1 p. 119 turns no-shared-now into "every Movement
-  shares the Current", but Book 3 stops "the elsewhere" and "the spatial walls" instead of turning
-  them around.
-- **Quantum rows 20 and 21.** The book crosses relationships (no remote control ↔ Sovereignty;
-  clicks ↔ Actualization) whose terms are not in the Map. These rows are outside the rule's reach,
-  and they are crossed by reading.
-- **The dictionary itself.** Book 1 finds new words when a term has no entry (friction → resonance).
-  Book 3 says "Where the table stops, the book stops." So step (i) is not one rule across the books.
+**Mechanical (a second person gets the same answer).** 14 rows:
+- Book 3 rows 1, 2, 9, 10, 11, 16, 18, 19 and 22;
+- Twelve #2, #9 and #10;
+- Newton's third law;
+- interference.
 
-## What the rule cannot decide
+What makes them mechanical:
+- the dictionary lookup;
+- dropping numbers, constants and units;
+- the stops that follow from those (every one of Book 3's no-partner stops);
+- the sign of a dependence on `m` or on `dx` where the row is plainly not an identity.
 
-- **Settled mechanically:** the dictionary check, and the stop verdicts that follow from it (6 of
-  Book 3's 7 printed stops, with 5 false stops). The sign of `∂Q/∂m` and `∂Q/∂(separation)` is also mechanical. Two people would get
-  the same answer for both.
-- **Left to a reader:**
-  - whether a row is an identity (exempt even with mass in it) or a dependence;
-  - whether energy counts as "the one energy both sides share";
-  - whether nearness counts as distance;
-  - which terms are essential (`p` in rows 3 and 4, the constants in row 17).
+**A reading, and why.** 14 rows:
+- Book 3 rows 3, 4, 6, 7, 8, 12, 13, 14, 17, 20 and 21;
+- Twelve #5, #6 and #8.
 
-  These are the nine "J" rows (eight hits, one miss), and every hard case turns on one of these
-  questions. The rule also cannot give the
-  two-clock or light-cone stops, or the gravity and quantum crossings.
+The rule's text leaves four questions open:
+- whether a row is an identity or a dependence (`E = γmc²` is a cost, `ds²` a definition despite
+  `dx²`);
+- whether nearness counts as distance (dilation, contraction);
+- which row carries a relationship and which holds only its count (row 14, the light-cone walls);
+- which physical term lands on which dictionary term (`p` ↦ Momentum, `n` ↦ resistance, clicks ↦
+  Actualization).
+
+**Outside the rule.** 10 rows:
+- the author's calls: #7, #11, #12, and rows 5 and 15;
+- the author's extensions: friction, pressure, #1, #3 and #4.
+
+Also beyond the rule's reach, even in rows scored as hits:
+- Superposition, Schrödinger evolution and the Born rule as relationships: only the click crosses,
+  by name. The rule says nothing about how states evolve.
+- The culmination/entropy pairing.
+- "Entanglement is not a Vortex".
 
 ## What was tried first, and why it was the wrong place to start
 
-Earlier versions of this note tried four criteria about measuring setups:
-1. delete `dx`;
-2. stop if the setup needs clocks in two places;
-3. combine the two;
-4. worldline invariants cross, readings that need a synchronization convention collapse or invert.
-
-Rule 4 matched the three target rows and some others, but none of these is TSR's rule. They tested
-whether physics could reproduce Book 3's grid split, not whether the book's own rule produces its
-verdicts. The one lasting point: the one-clock versus two-clock split is real physics (proper time
-is invariant, coordinate time rests on a convention). It is also what Book 3 adds on top of Book 1's
-rule.
+Round 1 tried four criteria about measuring setups (delete `dx`; stop if two clocks are needed; a
+combination; worldline invariants against synchronization readings). They tested whether physics
+could reproduce Book 3's grid split, not whether the book's own rule produces its verdicts. Round 2
+used the rule but only the p. 173 pairs, and it read a row that restates a relationship with a count
+as a fresh relationship. Both choices were too narrow for the printed text.
 
 ## Plain conclusion
 
-Formalizing Book 1's rule as a partial dictionary plus one reversal of the resistance order works as
-far as it goes. Stops follow from missing dictionary entries. Keeping shape and turning around are
-one operation, and no numbers are needed. It does not derive the verdicts. On 38 rows it scores 24
-hits and 14 misses. Eight of the hits needed a reading of what a row is about. The misses cluster where
-Book 3 stops what Book 1's rule would turn around (two clocks, light cones), where the book makes a
-declared call (gravity), and where the book crosses terms that have no dictionary entry (quantum,
-friction). The checker in `crates/tsr-canon` still reports only whether a claim is consistent with
-what the books print.
+With the whole Map as the dictionary, "units don't cross" applied, and the author's own calls and
+extensions set apart, no printed verdict contradicts Book 1's rule: 28 hits, 0 misses, 10 rows
+decided by the author. The rule still does not derive the verdicts. Only 14 of 38 rows follow
+mechanically. Fourteen hits rest on a reading of what a row is about, and gravity, the deciding hard
+case, is the author's call. The checker in `crates/tsr-canon` still reports only whether a claim is
+consistent with what the books print.
