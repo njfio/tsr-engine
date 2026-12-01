@@ -1,0 +1,747 @@
+{
+ "a": {
+  "rows": {
+   "A": {
+    "K": 5,
+    "T": 0,
+    "sure": 2,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "ENERGY": 5
+    }
+   },
+   "B": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "LIMITED": 3,
+     "RADIATION": 2
+    },
+    "question": {
+     "ENERGY": 3,
+     "NONE": 2
+    }
+   },
+   "C": {
+    "K": 0,
+    "T": 5,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "D": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "ENERGY": 3,
+     "NONE": 2
+    }
+   },
+   "E": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "NONE": 4,
+     "RESISTANCE": 1
+    }
+   },
+   "F": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "NONE": 4,
+     "RESISTANCE": 1
+    }
+   },
+   "G": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 4,
+     "NONE": 1
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "H": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "I": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "J": {
+    "K": 5,
+    "T": 0,
+    "sure": 4,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "IDENTITY": 4,
+     "ENERGY": 1
+    }
+   },
+   "K": {
+    "K": 0,
+    "T": 5,
+    "sure": 3,
+    "hit": 0,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "L": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "M": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "MOMENTUM": 1,
+     "NONE": 3,
+     "RESISTANT": 1
+    },
+    "question": {
+     "ENERGY": 3,
+     "NONE": 1,
+     "RESISTANCE": 1
+    }
+   },
+   "N": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 0,
+    "place": {
+     "RADIATION": 1,
+     "NONE": 4
+    },
+    "question": {
+     "NONE": 4,
+     "ENERGY": 1
+    }
+   },
+   "O": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "MOMENTUM": 4,
+     "RESISTANT": 1
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "P": {
+    "K": 5,
+    "T": 0,
+    "sure": 3,
+    "hit": 5,
+    "place": {
+     "LIMITED": 1,
+     "NONE": 4
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "Q": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": null,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "NONE": 4,
+     "RESISTANCE": 1
+    }
+   },
+   "R": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": null,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   }
+  },
+  "reproduced": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "L",
+   "M",
+   "O",
+   "P"
+  ],
+  "xtab_place": {
+   "none/KEEPS": 27,
+   "side/KEEPS": 24,
+   "side/TURNS": 34,
+   "centre/KEEPS": 5
+  },
+  "xtab_question": {
+   "ENERGY/KEEPS": 16,
+   "RESISTANCE/TURNS": 34,
+   "NONE/KEEPS": 21,
+   "IDENTITY/KEEPS": 19
+  }
+ },
+ "b": {
+  "rows": {
+   "A": {
+    "K": 5,
+    "T": 0,
+    "sure": 1,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "ENERGY": 4,
+     "NONE": 1
+    }
+   },
+   "B": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "LIMITED": 3,
+     "RADIATION": 2
+    },
+    "question": {
+     "NONE": 1,
+     "ENERGY": 4
+    }
+   },
+   "C": {
+    "K": 0,
+    "T": 5,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "LIMITED": 3,
+     "RESISTANT": 2
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "D": {
+    "K": 5,
+    "T": 0,
+    "sure": 1,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "ENERGY": 1,
+     "NONE": 4
+    }
+   },
+   "E": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "NONE": 3,
+     "ENERGY": 1,
+     "RESISTANCE": 1
+    }
+   },
+   "F": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {
+     "NONE": 2,
+     "ENERGY": 2,
+     "RESISTANCE": 1
+    }
+   },
+   "G": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 4,
+     "NONE": 1
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "H": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "I": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "J": {
+    "K": 5,
+    "T": 0,
+    "sure": 3,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "K": {
+    "K": 0,
+    "T": 5,
+    "sure": 1,
+    "hit": 0,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "L": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   },
+   "M": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "MOMENTUM": 2,
+     "NONE": 2,
+     "ATTRACTION": 1
+    },
+    "question": {
+     "ENERGY": 5
+    }
+   },
+   "N": {
+    "K": 5,
+    "T": 0,
+    "sure": 2,
+    "hit": 0,
+    "place": {
+     "RADIATION": 1,
+     "NONE": 4
+    },
+    "question": {
+     "NONE": 4,
+     "ENERGY": 1
+    }
+   },
+   "O": {
+    "K": 5,
+    "T": 0,
+    "sure": 4,
+    "hit": 5,
+    "place": {
+     "MOMENTUM": 3,
+     "RESISTANT": 2
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "P": {
+    "K": 5,
+    "T": 0,
+    "sure": 2,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {
+     "IDENTITY": 5
+    }
+   },
+   "Q": {
+    "K": 3,
+    "T": 2,
+    "sure": 0,
+    "hit": null,
+    "place": {
+     "LIMITED": 4,
+     "RESISTANT": 1
+    },
+    "question": {
+     "NONE": 3,
+     "RESISTANCE": 2
+    }
+   },
+   "R": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": null,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {
+     "RESISTANCE": 5
+    }
+   }
+  },
+  "reproduced": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "L",
+   "M",
+   "O",
+   "P"
+  ],
+  "xtab_place": {
+   "none/KEEPS": 27,
+   "side/KEEPS": 23,
+   "side/TURNS": 34,
+   "centre/KEEPS": 6
+  },
+  "xtab_question": {
+   "ENERGY/KEEPS": 18,
+   "NONE/KEEPS": 18,
+   "RESISTANCE/TURNS": 34,
+   "IDENTITY/KEEPS": 20
+  }
+ },
+ "c": {
+  "rows": {
+   "A": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {}
+   },
+   "B": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "RADIATION": 3,
+     "LIMITED": 2
+    },
+    "question": {}
+   },
+   "C": {
+    "K": 0,
+    "T": 5,
+    "sure": 1,
+    "hit": 5,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {}
+   },
+   "D": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {}
+   },
+   "E": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {}
+   },
+   "F": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": 4,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {}
+   },
+   "G": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 4,
+     "RADIATION": 1
+    },
+    "question": {}
+   },
+   "H": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {}
+   },
+   "I": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "LIMITED": 3,
+     "RESISTANT": 2
+    },
+    "question": {}
+   },
+   "J": {
+    "K": 5,
+    "T": 0,
+    "sure": 4,
+    "hit": 5,
+    "place": {
+     "NONE": 5
+    },
+    "question": {}
+   },
+   "K": {
+    "K": 0,
+    "T": 5,
+    "sure": 1,
+    "hit": 0,
+    "place": {
+     "RESISTANT": 3,
+     "ATTRACTION": 2
+    },
+    "question": {}
+   },
+   "L": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 5
+    },
+    "question": {}
+   },
+   "M": {
+    "K": 5,
+    "T": 0,
+    "sure": 0,
+    "hit": 5,
+    "place": {
+     "RESISTANT": 2,
+     "MOMENTUM": 3
+    },
+    "question": {}
+   },
+   "N": {
+    "K": 5,
+    "T": 0,
+    "sure": 1,
+    "hit": 0,
+    "place": {
+     "RADIATION": 3,
+     "NONE": 2
+    },
+    "question": {}
+   },
+   "O": {
+    "K": 5,
+    "T": 0,
+    "sure": 5,
+    "hit": 5,
+    "place": {
+     "MOMENTUM": 5
+    },
+    "question": {}
+   },
+   "P": {
+    "K": 5,
+    "T": 0,
+    "sure": 4,
+    "hit": 5,
+    "place": {
+     "LIMITED": 3,
+     "NONE": 2
+    },
+    "question": {}
+   },
+   "Q": {
+    "K": 4,
+    "T": 1,
+    "sure": 0,
+    "hit": null,
+    "place": {
+     "LIMITED": 5
+    },
+    "question": {}
+   },
+   "R": {
+    "K": 0,
+    "T": 5,
+    "sure": 5,
+    "hit": null,
+    "place": {
+     "RESISTANT": 4,
+     "ATTRACTION": 1
+    },
+    "question": {}
+   }
+  },
+  "reproduced": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "L",
+   "M",
+   "O",
+   "P"
+  ],
+  "xtab_place": {
+   "none/KEEPS": 19,
+   "side/KEEPS": 30,
+   "side/TURNS": 30,
+   "centre/KEEPS": 8,
+   "centre/TURNS": 3
+  },
+  "xtab_question": {}
+ }
+}

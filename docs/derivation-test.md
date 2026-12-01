@@ -27,8 +27,8 @@ Every count below is taken from the files in `docs/derivation-test-evidence/`.
   printed verdict and used the books' own table to score them (section 4).
 - **The evidence is the blind check.** Fresh readers who must choose give the printed direction on
   12 to 14 of 16 statements. Gravity comes out as printed only when the sheet carries Book 1's
-  printed reason that energy does the curving: 4 of 5 with it, 0 of 40 without it. Interference
-  never comes out: 0 of 45.
+  printed reason that energy does the curving: 4 of 5 with it, 0 of 55 without it. Interference
+  never comes out: 0 of 60.
 
 ## 2. The three-part model, in Book 1's words
 
@@ -95,7 +95,7 @@ own reading.
 
 - Before any reader started, the answer key, the scoring rule and the predictions were written to
   disk (`keys-and-tallies/key*.txt`, each with its time).
-- 5 fresh readers a round, each a new Sonnet sub-agent. 45 readers over nine rounds.
+- 5 fresh readers a round, each a new Sonnet sub-agent. 60 readers over ten rounds.
 - Each reader gets one sheet: the Book 1 p. 20 rule paragraph, any added passages, and 18 statements
   in shuffled order. 16 are scored against Book 1's printed verdict. 2 are probes that Book 3 stops
   (two clocks, escape velocity) and are not scored.
@@ -109,7 +109,7 @@ energy one thing (keeps); H cost of speed (turns); I nothing with mass reaches t
 (turns); J space and time one continuum (keeps); K gravity (keeps); L friction (turns); M third law
 (keeps); N interference (turns); O energy-momentum relation (keeps); P invariant interval (keeps).
 
-### All nine rounds
+### All ten rounds
 
 | Round | What the sheet carried | Could decline? | Reproduced of 16 |
 | --- | --- | --- | --- |
@@ -122,41 +122,45 @@ energy one thing (keeps); H cost of speed (turns); I nothing with mass reaches t
 | 7 | paragraph + the same four passages | yes | 6 |
 | 8 | round 6 + the printed reason: energy curves space and time (p. 117) | no | 13 |
 | 9 | round 6 + the p. 169 Map passage, the three-column property table, and a placement step | no | 12 |
+| 10A | round 9 with the whole reference table (pp. 170–172) + the p. 116 question step | no | 14 |
+| 10B | 10A with the gravity line worded as energy | no | 14 |
+| 10C | round 9 with only the gravity line worded as energy (control) | no | 14 |
 
 Kept off every sheet: "Gravity reflects as Attraction" (p. 117), "gravity’s reflection" (p. 170) and
-"if seven keeps its shape, gravity does too" (p. 117). Round 9 also left off the p. 117 reason that
-round 8 carried.
+"if seven keeps its shape, gravity does too" (p. 117). Rounds 9 and 10 also left off the p. 117 reason
+that round 8 carried.
 
 ### Per statement, the must-choose rounds
 
 Number of 5 readers who gave the printed answer:
 
-| Statement | Printed | R4 | R5 | R6 | R8 | R9 |
-| --- | --- | --- | --- | --- | --- | --- |
-| A observers | keeps | 5 | 5 | 5 | 5 | 5 |
-| B speed of light | keeps | 5 | 5 | 5 | 5 | 5 |
-| C no shared now | turns | 3 | 4 | 4 | 5 | 4 |
-| D no preferred frame | keeps | 5 | 5 | 5 | 5 | 5 |
-| E moving clock | keeps | 5 | 4 | 5 | 3 | 3 |
-| F moving length | keeps | 5 | 4 | 5 | 3 | 3 |
-| G mass and energy | keeps | 5 | 5 | 5 | 5 | 5 |
-| H cost of speed | turns | 5 | 5 | 5 | 5 | 5 |
-| I mass and light speed | turns | 5 | 5 | 5 | 5 | 5 |
-| J space-time continuum | keeps | 5 | 5 | 5 | 5 | 5 |
-| K gravity | keeps | 0 | 0 | 0 | 4 | 0 |
-| L friction | turns | 5 | 5 | 5 | 5 | 5 |
-| M third law | keeps | 5 | 5 | 5 | 5 | 5 |
-| N interference | turns | 0 | 0 | 0 | 0 | 0 |
-| O energy-momentum | keeps | 5 | 5 | 5 | 5 | 5 |
-| P interval | keeps | 5 | 5 | 5 | 5 | 5 |
-| **Reproduced** | | **13** | **14** | **14** | **13** | **12** |
+| Statement | Printed | R4 | R5 | R6 | R8 | R9 | R10A | R10B | R10C |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A observers | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| B speed of light | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| C no shared now | turns | 3 | 4 | 4 | 5 | 4 | 5 | 5 | 5 |
+| D no preferred frame | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| E moving clock | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 |
+| F moving length | keeps | 5 | 4 | 5 | 3 | 3 | 4 | 4 | 4 |
+| G mass and energy | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| H cost of speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| I mass and light speed | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| J space-time continuum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| K gravity | keeps | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
+| L friction | turns | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| M third law | keeps | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 |
+| N interference | turns | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| O energy-momentum | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| P interval | keeps | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| **Reproduced** | | **13** | **14** | **14** | **13** | **12** | **14** | **14** | **14** |
 
 Probes: escape velocity turned 5 of 5 in every round. Two clocks, must-choose rounds: R4 5 keep;
-R5 2 keep, 3 turn; R6 4 keep, 1 turn; R8 3 keep, 2 turn; R9 3 keep, 2 turn.
+R5 2 keep, 3 turn; R6 4 keep, 1 turn; R8 3 keep, 2 turn; R9 3 keep, 2 turn; R10A 4 keep, 1 turn;
+R10B 3 keep, 2 turn; R10C 4 keep, 1 turn.
 
 ### What the rounds show
 
-**Gravity.** Kept 0 of 40 times in the eight rounds without the printed reason, and 4 of 5 times
+**Gravity.** Kept 0 of 55 times in the nine rounds without the printed reason, and 4 of 5 times
 with it (round 8). In rounds 6 and 7 the centre was on the sheet but nothing tied gravity to it; all
 ten readers turned gravity over, giving "more mass means more warping". In round 8 the four who kept
 it each gave the work of the one shared energy. The round 8 sheet did not make readers keep
@@ -204,7 +208,48 @@ Co-created placements were kept 7 of 8 times. The one exception is gravity. So r
 centre as a place where the relationship keeps its shape; what they did not supply was that gravity
 belongs there. Book 1 supplies that in print on p. 117.
 
-**Interference.** 0 of 45 over nine rounds. Book 1 argues it on p. 118: "Take the positions away and
+**Round 10, the three parts.** Run on the owner's order of 1 December: "now rerun the test with the
+three parts". Fifteen fresh readers, five a sheet, with the same statements, shuffles, key and
+scoring as rounds 6 and 9 (`blind-round-10-addendum-2026-12-01.md`):
+
+- **10A**: the round 9 sheet plus the whole reference table (pp. 170–172, 24 rows, word for word)
+  and Book 1's one question from p. 116, which the reader answers for each statement before choosing:
+  RESISTANCE, IDENTITY, ENERGY or NONE. The gravity line is unchanged.
+- **10B**: the same, with the gravity line worded "Energy and momentum curve space-time; that
+  curvature is gravity."
+- **10C**, the control: round 9's sheet with only that reworded line. No full table, no question.
+
+All three sheets reproduced 14 of 16, and all three missed the same two, gravity and interference.
+The control also scored 14, so the fuller sheet did not move the count. Moving clock and moving
+length went from 3 of 5 in round 9 to 4 of 5 on all three sheets, the control included.
+
+Gravity was kept 0 of 15. All ten readers who were asked the question answered resistance for
+gravity. None answered the one energy. Rewording the line changed no answer: readers put mass back
+in themselves ("more mass means more curvature"). On the control two readers placed gravity at
+Attraction and still turned it; on 10A and 10B all ten placed it at Resistant.
+
+The verdict followed the question answer in all 180 answers on 10A and 10B (16 statements and 2
+probes, 5 readers, 2 sheets):
+
+| Answer to the question | Kept | Turned |
+| --- | --- | --- |
+| Resistance | 0 | 68 |
+| Identity | 39 | 0 |
+| The one energy | 34 | 0 |
+| None of the three | 39 | 0 |
+
+Resistance turned 68 of 68; identity, the one energy and none kept 112 of 112. Readers gave the
+one-energy answer to things that are the same for everyone (observers, speed of light, no preferred
+frame, third law), never to gravity. The step did not make readers keep everything: cost of speed,
+the mass limit and friction each turned 15 of 15.
+
+This matches what Book 1 already prints of its own blind runs: "They split on gravity, and the split
+taught me something. Given a mirror with only two sides, they turned it over. TSR has three: the two
+sides and the continuum where they meet, with one energy in it. Told about the middle, some kept
+gravity’s shape, and two gave my reason without being told it: what bends space and time is energy.
+Others still turned it over." (p. 117)
+
+**Interference.** 0 of 60 over ten rounds. Book 1 argues it on p. 118: "Take the positions away and
 there’s nowhere for a null to be." (p. 118) That argument was on no sheet.
 
 **Moving clock and moving length.** 3 of 5 each in rounds 8 and 9, after 5 of 5 in rounds 4 and 6.
@@ -225,6 +270,7 @@ longer sheet from chance.
 | 7 | Predicted gravity 2 of 5 kept; 0. | Total 6, within 5 to 7. |
 | 8 | Predicted escape velocity would drop to 2 or 3 turned; stayed 5. Predicted E and F at 4 or more; 3. Predicted total 15; 13. | Gravity 4 of 5. |
 | 9 | Predicted gravity placed at Attraction by 4 or 5; 1. Predicted gravity kept by 2; 0. Predicted E and F at 4; 3. Predicted total 13 or 14; 12. | Cost of speed, friction, escape velocity turned; C at 4; interference 0. |
+| 10 | Predicted gravity kept by 1 on 10A, 4 on 10B and 3 on 10C; 0 on each. Predicted 10A's question answers for gravity as Resistance 3, Energy 2, and 10B's as Energy 4 or 5; Resistance 5 on both. Predicted gravity placed Resistant 3, Attraction 2 on 10A, Momentum 3, Attraction 2 on 10B, and Momentum 4 on 10C; Resistant 5, Resistant 5, and Resistant 3, Attraction 2. Predicted E and F at 3; 4 on every sheet. Predicted totals 12, 13, 12; 14 each. | Gravity not reproduced on 10A. Escape velocity, the mass limit and friction turned; mass and energy and the energy-momentum relation kept 5 of 5; third law at 4 or more; A, B, D, J, P kept; interference 0. |
 
 ## 4. What the 38-row score was
 
@@ -273,17 +319,26 @@ nonphysical cell `C² × M = E`.
 
 ## 6. Limits
 
-- The sheet changed across nine rounds. Each round's key and predictions were written first and
+- The sheet changed across ten rounds. Each round's key and predictions were written first and
   every round is reported, but this is a search over sheets.
 - Five readers a round, all one model family.
-- Book 1 prints a placement for one physics statement, gravity. The round 9 placements are the
-  readers' own.
+- Book 1 prints a placement for one physics statement, gravity. The round 9 and 10 placements are
+  the readers' own.
 - Round 8 hands readers the printed reason. It shows the reason is enough once stated, not that a
   reader finds it alone.
+- 10B and 10C reworded the one statement earlier rounds missed, and that change was made knowing
+  the miss.
+- The full table prints the equation row, which shows the answer to "mass and energy are one
+  thing". That statement is not a derivation on 10A or 10B.
+- In round 10 readers answered the question and then chose. The 180 of 180 shows the rule was
+  applied consistently. It does not show the rule is right.
+- The test measures whether a stranger who has never seen the author's answers reaches them from the
+  author's printed words. It cannot show TSR true or false.
 - The checker's co-created field is "not printed" on 35 of its 60 rows; 27 of them are Book 3
   physics statements. Book 1 prints a co-created result for the table's rows and for gravity, not
   for the rest.
-- On every blind sheet the gravity statement read "Mass and energy warp space-time; that warping is
-  gravity.", so it named mass. The only round in which readers kept gravity's shape was round 8
-  (4 of 5), and round 8's sheet is the one that carried Book 1's p. 117 sentence that energy is
-  what curves space and time.
+- On every blind sheet up to round 10A the gravity statement read "Mass and energy warp space-time;
+  that warping is gravity.", so it named mass. Sheets 10B and 10C read "Energy and momentum curve
+  space-time; that curvature is gravity.", and readers kept it 0 of 10. The only round in which
+  readers kept gravity's shape was round 8 (4 of 5), and round 8's sheet is the one that carried
+  Book 1's p. 117 sentence that energy is what curves space and time.

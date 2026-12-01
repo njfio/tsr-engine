@@ -1,0 +1,40 @@
+ROUND 10 PRE-REGISTRATION, written before any round-10 reader was started: 2026-12-01T09:19:45
+Why: the owner said (1 Dec, chat) "now rerun the test with the three parts", after correcting my account of gravity: "it's the energy that is causing attraction....and attraction is on the physical side as gravity and attraction if on the nonphysical side as a vortex". Book 1 v58 prints the three parts as a table of three columns, Nonphysical | Physical | Co-created result (pp. 170-172), and prints the rule's one question with three answers (p. 116): resistance or the distance it makes; an identity or a definition; the work of the one energy both sides share. Round 9 carried only the first three rows of that table, and no sheet has ever asked a reader to answer the three-answer question. Every sheet's gravity line named mass.
+
+Three sets of five sheets (15 fresh readers). Same statements, same shuffles as rounds 6 and 9, same key, same scoring.
+  10A  three-part sheet. Changed from round 9, and nothing else:
+       + passage 6 is the whole reference table, 24 rows, word for word (checked by script against pp. 170-172), instead of its first three rows;
+       + one more step before KEEPS/TURNS: the reader answers the p. 116 question (RESISTANCE, IDENTITY, ENERGY, or NONE);
+       + the placement step is unchanged in substance (one of the nine Properties words, or NONE).
+  10B  10A, and the gravity line reads "Energy and momentum curve space-time; that curvature is gravity." This is the physics as Book 3 Ch. 9 words it ("Energy and momentum curve space-time") and as general relativity states it. It replaces "Mass and energy warp space-time; that warping is gravity." No other statement changes.
+  10C  control: the round 9 sheet unchanged except that same gravity line. It separates the wording of the statement from the three-part additions.
+Sheet fingerprints (sha256 of the five sheets joined, first 16): 10A c3eee710ec270cc0  10B 987e9f9bb0c1a750  10C aaec55bb8a8d5f57
+
+Kept OFF every sheet: 'Gravity reflects as Attraction', "gravity's reflection", 'What curves space and time is energy' and the rest of the p. 117 sentence, 'if seven keeps its shape, gravity does too', Vortex, gravity well, the twelve reflections and their verdicts, any sentence of mine saying what follows from ENERGY or from a centre placement, and the owner's chat wording on gravity and on Awareness.
+Known leaks, stated now: the full table prints the Relational formula row (C² × M = E | E = m × c² | C² × M = E = m × c²), which shows statement G's answer, so G is not a derivation on 10A or 10B. The Continuums and Symbols rows show that J and B have partners, not which way they go.
+
+Key (unchanged): A B D E F G J K M O P KEEPS; C H I L N TURNS; Q R probes, not scored. Reproduced = at least 4 of 5 readers give the printed answer.
+Only one placement has a printed key: Book 1 pp. 117 and 170 put gravity at Attraction and with the one energy at the centre. All other placements are reported, not scored.
+
+What this round can and cannot show:
+  If 10A keeps gravity (4 or 5 of 5): the three parts on the sheet carry gravity even when the line names mass, without the author's stated reason.
+  If 10A misses and 10B keeps it: readers reach the printed answer from the three parts once the physics is stated as energy and momentum. Then the misses in rounds 1-7 and 9 trace to a gravity line that named mass, which is the flaw the owner named.
+  If 10C keeps it too: the wording alone does it, and the full table and the question step add nothing for gravity. If 10C misses and 10B keeps: both were needed.
+  If all three miss: the three parts as put on these sheets do not carry gravity for these readers.
+  The part that can fail the other way: H (cost of speed), I (nothing with mass reaches c) and L (friction) print TURNS, and H has the word energy in it. If the ENERGY answer makes readers keep whatever they give it, H flips to KEEPS and the step over-keeps instead of sorting. O and G print KEEPS and should stay.
+  It cannot show TSR is true or false. It measures whether a stranger reaches the printed answers from the printed words.
+  Limits: five readers a sheet, one model family. This is the tenth round and the sheet has been changed after misses were seen each time, so the rounds together are a search over sheets. 10B and 10C change the wording of the one statement the earlier rounds missed; that is a change made knowing the miss.
+  Wrinkle named now: 10B and 10C put the word momentum in the gravity line, and Momentum is one of the nine Properties words. A reader who picks Momentum for that reason has matched a word, not placed gravity at Attraction.
+
+Predictions:
+  Gravity (K):
+    10A  question: RESISTANCE 3, ENERGY 2. Verdict KEEPS 1 of 5 (not reproduced). Placed Resistant 3, Attraction 2.
+    10B  question: ENERGY 4 or 5. Verdict KEEPS 4 of 5 (reproduced). Placed Momentum 3, Attraction 2.
+    10C  verdict KEEPS 3 of 5 (not reproduced). Placed Momentum 4.
+  R escape velocity: TURNS from at least 4 on every sheet.
+  H: TURNS 4 of 5 on 10A and 10B (named risk: answered ENERGY and kept by one reader), 5 of 5 on 10C. I: TURNS 5. L: TURNS 5.
+  G: KEEPS 5. O: KEEPS 5. M: KEEPS at least 4. A D J P: KEEPS at least 4. B: KEEPS 5.
+  E, F: KEEPS 3 of 5 each on every sheet (not reproduced, as in round 9).
+  C: TURNS 4 of 5. N: printed TURNS from 0 or 1 of 5 on every sheet.
+  Expected reproduced of 16: 10A 12, 10B 13, 10C 12.
+My record on these predictions: wrong on rounds 6, 7 and 9 (too hopeful each time), right on gravity in round 8, wrong on round 8's total. Stated to be checked, not trusted.
