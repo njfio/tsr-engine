@@ -1,0 +1,1019 @@
+{
+ "note": "Written from textbook physics only, reading the 30 n12 statements and 22 b3 table lines, with no other files consulted.",
+ "quantities": [
+  {
+   "name": "mass",
+   "sort": "mass",
+   "meaning": "inertial mass of a body, or total or reduced mass of a system (mass density is not used)"
+  },
+  {
+   "name": "moment of inertia",
+   "sort": "neither",
+   "meaning": "rotational inertia of a rigid body about an axis"
+  },
+  {
+   "name": "axis separation",
+   "sort": "distance",
+   "meaning": "perpendicular distance between two parallel axes"
+  },
+  {
+   "name": "mass per unit length",
+   "sort": "neither",
+   "meaning": "linear mass density of a string; a mass per length, classed neither"
+  },
+  {
+   "name": "wave speed",
+   "sort": "neither",
+   "meaning": "propagation speed of a wave in a medium"
+  },
+  {
+   "name": "sound intensity",
+   "sort": "neither",
+   "meaning": "acoustic power per unit area"
+  },
+  {
+   "name": "distance from source",
+   "sort": "distance",
+   "meaning": "separation between a point source and the field point"
+  },
+  {
+   "name": "elapsed proper time",
+   "sort": "neither",
+   "meaning": "time recorded by a clock along its worldline"
+  },
+  {
+   "name": "center of mass position",
+   "sort": "distance",
+   "meaning": "location of the center of mass, measured as a distance from a given mass along the line joining the masses"
+  },
+  {
+   "name": "received sound pressure",
+   "sort": "neither",
+   "meaning": "sound signal received at a listener"
+  },
+  {
+   "name": "separation",
+   "sort": "distance",
+   "meaning": "distance between two point bodies"
+  },
+  {
+   "name": "rebound velocity",
+   "sort": "neither",
+   "meaning": "velocity of a particle after a collision"
+  },
+  {
+   "name": "exterior spacetime geometry",
+   "sort": "neither",
+   "meaning": "metric of the vacuum region outside a spherical mass"
+  },
+  {
+   "name": "flow speed",
+   "sort": "neither",
+   "meaning": "section-averaged speed of a fluid in a pipe"
+  },
+  {
+   "name": "cross-sectional area",
+   "sort": "neither",
+   "meaning": "transverse area of a pipe"
+  },
+  {
+   "name": "centripetal acceleration",
+   "sort": "neither",
+   "meaning": "inward radial acceleration in circular motion"
+  },
+  {
+   "name": "radius",
+   "sort": "distance",
+   "meaning": "distance from a center or axis (circle radius, lever arm of mass about a rotation axis)"
+  },
+  {
+   "name": "rocket speed gain",
+   "sort": "neither",
+   "meaning": "change of speed of a rocket"
+  },
+  {
+   "name": "expelled mass fraction",
+   "sort": "neither",
+   "meaning": "dimensionless fraction of initial mass expelled"
+  },
+  {
+   "name": "liquid depth",
+   "sort": "distance",
+   "meaning": "depth of a liquid layer"
+  },
+  {
+   "name": "angular acceleration",
+   "sort": "neither",
+   "meaning": "rate of change of angular velocity"
+  },
+  {
+   "name": "angular momentum",
+   "sort": "neither",
+   "meaning": "angular momentum about an origin"
+  },
+  {
+   "name": "range",
+   "sort": "distance",
+   "meaning": "horizontal distance travelled by a projectile"
+  },
+  {
+   "name": "launch elevation angle",
+   "sort": "neither",
+   "meaning": "angle of launch above horizontal"
+  },
+  {
+   "name": "displacement",
+   "sort": "distance",
+   "meaning": "displacement of a body over a time interval"
+  },
+  {
+   "name": "velocity",
+   "sort": "neither",
+   "meaning": "velocity vector or speed of a body"
+  },
+  {
+   "name": "time interval",
+   "sort": "neither",
+   "meaning": "elapsed time"
+  },
+  {
+   "name": "linear momentum",
+   "sort": "neither",
+   "meaning": "total linear momentum"
+  },
+  {
+   "name": "orbital period",
+   "sort": "neither",
+   "meaning": "time for one revolution"
+  },
+  {
+   "name": "gravitational force",
+   "sort": "neither",
+   "meaning": "gravitational force on a point mass"
+  },
+  {
+   "name": "gravitational binding energy",
+   "sort": "neither",
+   "meaning": "work to disperse a body to infinity"
+  },
+  {
+   "name": "oscillation period",
+   "sort": "neither",
+   "meaning": "period of oscillation"
+  },
+  {
+   "name": "arc length",
+   "sort": "distance",
+   "meaning": "length of rim arc traced during rolling"
+  },
+  {
+   "name": "refraction angle",
+   "sort": "neither",
+   "meaning": "angle of transmitted wave to the normal"
+  },
+  {
+   "name": "incidence angle",
+   "sort": "neither",
+   "meaning": "angle of incident wave to the normal"
+  },
+  {
+   "name": "reflection angle",
+   "sort": "neither",
+   "meaning": "angle of reflected wave to the normal"
+  },
+  {
+   "name": "cone half-angle",
+   "sort": "neither",
+   "meaning": "half-angle of the Mach cone"
+  },
+  {
+   "name": "source speed",
+   "sort": "neither",
+   "meaning": "speed of a moving source"
+  },
+  {
+   "name": "areal velocity",
+   "sort": "neither",
+   "meaning": "rate at which the radius line sweeps area"
+  },
+  {
+   "name": "acceleration",
+   "sort": "neither",
+   "meaning": "acceleration of a body"
+  }
+ ],
+ "statements": [
+  {
+   "id": "n12-01",
+   "relationship": true,
+   "quantities": [
+    "moment of inertia",
+    "mass",
+    "axis separation"
+   ],
+   "kind": "identity_or_definition",
+   "kind_note": "parallel-axis theorem, an exact equality",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Ch.10 (parallel-axis theorem)"
+  },
+  {
+   "id": "n12-02",
+   "relationship": true,
+   "quantities": [
+    "wave speed",
+    "mass per unit length"
+   ],
+   "kind": "inverse",
+   "kind_note": "v=sqrt(T/mu)",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.16 (waves on a stretched string)"
+  },
+  {
+   "id": "n12-03",
+   "relationship": false,
+   "quantities": [],
+   "kind": "other",
+   "kind_note": "Euler's rotation theorem, an existence theorem",
+   "two_more_or_less": false,
+   "reference": "Goldstein, Classical Mechanics, Ch.4 (Euler's theorem)"
+  },
+  {
+   "id": "n12-04",
+   "relationship": true,
+   "quantities": [
+    "sound intensity",
+    "distance from source"
+   ],
+   "kind": "inverse",
+   "kind_note": "inverse square law",
+   "two_more_or_less": true,
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on spherical waves and radiation"
+  },
+  {
+   "id": "n12-05",
+   "relationship": true,
+   "quantities": [
+    "elapsed proper time"
+   ],
+   "kind": "other",
+   "kind_note": "extremal ageing principle for worldlines",
+   "two_more_or_less": false,
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1 and Ch.3 (twin paradox, maximal aging)"
+  },
+  {
+   "id": "n12-06",
+   "relationship": true,
+   "quantities": [
+    "mass",
+    "center of mass position"
+   ],
+   "kind": "inverse",
+   "kind_note": "distance of center of mass from the increased mass falls as that mass grows",
+   "two_more_or_less": true,
+   "reference": "Taylor, Classical Mechanics, Sec.3.3 (center of mass)"
+  },
+  {
+   "id": "n12-07",
+   "relationship": true,
+   "quantities": [
+    "received sound pressure"
+   ],
+   "kind": "other",
+   "kind_note": "acoustic reciprocity, a symmetry",
+   "two_more_or_less": false,
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on radiation and reception (reciprocity)"
+  },
+  {
+   "id": "n12-08",
+   "relationship": true,
+   "quantities": [
+    "mass",
+    "rebound velocity"
+   ],
+   "kind": "other",
+   "kind_note": "threshold on mass ratio decides sign of outgoing velocity; not a monotone more/less",
+   "two_more_or_less": false,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.9 (elastic collisions in one dimension)"
+  },
+  {
+   "id": "n12-09",
+   "relationship": true,
+   "quantities": [
+    "mass",
+    "separation"
+   ],
+   "kind": "identity_or_definition",
+   "kind_note": "equivalence of two-body and one-body descriptions",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Ch.8 (two-body problem, reduced mass)"
+  },
+  {
+   "id": "n12-10",
+   "relationship": true,
+   "quantities": [
+    "mass",
+    "exterior spacetime geometry"
+   ],
+   "kind": "other",
+   "kind_note": "Birkhoff theorem, an invariance",
+   "two_more_or_less": false,
+   "reference": "Carroll, Spacetime and Geometry, Ch.5 (Birkhoff's theorem)"
+  },
+  {
+   "id": "n12-11",
+   "relationship": true,
+   "quantities": [
+    "flow speed",
+    "cross-sectional area"
+   ],
+   "kind": "inverse",
+   "kind_note": "continuity equation Av=const",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.14 (equation of continuity)"
+  },
+  {
+   "id": "n12-12",
+   "relationship": true,
+   "quantities": [
+    "centripetal acceleration",
+    "radius"
+   ],
+   "kind": "inverse",
+   "kind_note": "a=v^2/r at fixed speed",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.4 (uniform circular motion)"
+  },
+  {
+   "id": "n12-13",
+   "relationship": true,
+   "quantities": [
+    "rocket speed gain",
+    "expelled mass fraction"
+   ],
+   "kind": "direct",
+   "kind_note": "rocket equation",
+   "two_more_or_less": true,
+   "reference": "Taylor, Classical Mechanics, Sec.3.2 (rocket propulsion)"
+  },
+  {
+   "id": "n12-14",
+   "relationship": true,
+   "quantities": [
+    "wave speed",
+    "liquid depth"
+   ],
+   "kind": "direct",
+   "kind_note": "shallow water c=sqrt(gh)",
+   "two_more_or_less": true,
+   "reference": "Landau & Lifshitz, Fluid Mechanics, Sec.12 (gravity waves)"
+  },
+  {
+   "id": "n12-15",
+   "relationship": true,
+   "quantities": [
+    "angular acceleration",
+    "radius"
+   ],
+   "kind": "inverse",
+   "kind_note": "torque = I alpha with I growing as mass moves out",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.10 (rotation, torque and moment of inertia)"
+  },
+  {
+   "id": "n12-16",
+   "relationship": true,
+   "quantities": [
+    "angular momentum"
+   ],
+   "kind": "other",
+   "kind_note": "conservation law",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Sec.3.4 (angular momentum of a system)"
+  },
+  {
+   "id": "n12-17",
+   "relationship": true,
+   "quantities": [
+    "range",
+    "launch elevation angle"
+   ],
+   "kind": "other",
+   "kind_note": "symmetry of range under angle complement; not monotone",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Sec.2.2 (projectile motion)"
+  },
+  {
+   "id": "n12-18",
+   "relationship": true,
+   "quantities": [
+    "displacement",
+    "velocity",
+    "time interval"
+   ],
+   "kind": "identity_or_definition",
+   "kind_note": "kinematic identity",
+   "two_more_or_less": false,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.2 (constant acceleration)"
+  },
+  {
+   "id": "n12-19",
+   "relationship": true,
+   "quantities": [
+    "linear momentum"
+   ],
+   "kind": "other",
+   "kind_note": "conservation law",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Ch.3 (conservation of momentum)"
+  },
+  {
+   "id": "n12-20",
+   "relationship": true,
+   "quantities": [
+    "velocity"
+   ],
+   "kind": "other",
+   "kind_note": "center-of-mass motion; consequence of momentum conservation",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Sec.3.3 (center of mass)"
+  },
+  {
+   "id": "n12-21",
+   "relationship": true,
+   "quantities": [
+    "orbital period",
+    "mass"
+   ],
+   "kind": "inverse",
+   "kind_note": "Kepler's third law with total mass",
+   "two_more_or_less": true,
+   "reference": "Taylor, Classical Mechanics, Ch.8 (two-body problem, Kepler's third law)"
+  },
+  {
+   "id": "n12-22",
+   "relationship": true,
+   "quantities": [
+    "gravitational force",
+    "mass"
+   ],
+   "kind": "other",
+   "kind_note": "shell theorem, vanishing force inside a cavity",
+   "two_more_or_less": false,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.13 (shell theorem)"
+  },
+  {
+   "id": "n12-23",
+   "relationship": true,
+   "quantities": [
+    "gravitational binding energy",
+    "mass"
+   ],
+   "kind": "direct",
+   "kind_note": "U=3GM^2/5R at fixed radius",
+   "two_more_or_less": true,
+   "reference": "Binney & Tremaine, Galactic Dynamics, Ch.2 (potential energy of a homogeneous sphere)"
+  },
+  {
+   "id": "n12-24",
+   "relationship": true,
+   "quantities": [
+    "oscillation period",
+    "mass"
+   ],
+   "kind": "direct",
+   "kind_note": "T=2pi sqrt(m/k)",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.15 (oscillations)"
+  },
+  {
+   "id": "n12-25",
+   "relationship": true,
+   "quantities": [
+    "displacement",
+    "arc length"
+   ],
+   "kind": "identity_or_definition",
+   "kind_note": "rolling without slipping equality",
+   "two_more_or_less": false,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.11 (rolling)"
+  },
+  {
+   "id": "n12-26",
+   "relationship": true,
+   "quantities": [
+    "wave speed",
+    "refraction angle"
+   ],
+   "kind": "direct",
+   "kind_note": "Snell's law sin(theta)/c = const",
+   "two_more_or_less": true,
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on reflection and transmission"
+  },
+  {
+   "id": "n12-27",
+   "relationship": true,
+   "quantities": [
+    "reflection angle",
+    "incidence angle"
+   ],
+   "kind": "other",
+   "kind_note": "law of reflection, from mirror symmetry of the wall; equality, not more/less",
+   "two_more_or_less": false,
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on reflection and transmission"
+  },
+  {
+   "id": "n12-28",
+   "relationship": true,
+   "quantities": [
+    "cone half-angle",
+    "source speed"
+   ],
+   "kind": "inverse",
+   "kind_note": "sin(theta)=c/v",
+   "two_more_or_less": true,
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.17 (shock waves, Mach cone)"
+  },
+  {
+   "id": "n12-29",
+   "relationship": true,
+   "quantities": [
+    "areal velocity"
+   ],
+   "kind": "other",
+   "kind_note": "Kepler's second law, a conservation law",
+   "two_more_or_less": false,
+   "reference": "Taylor, Classical Mechanics, Ch.8 and Goldstein, Ch.3 (equal areas)"
+  },
+  {
+   "id": "n12-30",
+   "relationship": true,
+   "quantities": [
+    "acceleration",
+    "velocity"
+   ],
+   "kind": "other",
+   "kind_note": "time-reversal invariance",
+   "two_more_or_less": false,
+   "reference": "Goldstein, Classical Mechanics, Ch.1 (reversibility of Newton's equations)"
+  }
+ ],
+ "links": [
+  {
+   "kind": "adds",
+   "a": "n12-19",
+   "c": "n12-20",
+   "extra": "mass",
+   "extra_sort": "mass",
+   "why": "P = M V_cm turns constant total momentum into constant center-of-mass velocity with total mass fixed",
+   "reference": "Taylor, Classical Mechanics, Sec.3.3"
+  },
+  {
+   "kind": "adds",
+   "a": "n12-16",
+   "c": "n12-29",
+   "extra": "mass",
+   "extra_sort": "mass",
+   "why": "for one body under a central force, areal velocity = L/(2m), so constant L gives equal areas",
+   "reference": "Taylor, Classical Mechanics, Ch.3 and Ch.8; Goldstein Ch.3"
+  },
+  {
+   "kind": "adds",
+   "a": "n12-09",
+   "c": "n12-21",
+   "extra": "inverse-square force law",
+   "extra_sort": "neither",
+   "why": "reduced-mass one-body orbit under inverse-square gravity gives T^2 proportional to a^3/(total mass)",
+   "reference": "Taylor, Classical Mechanics, Ch.8"
+  }
+ ],
+ "cross_links": [
+  {
+   "kind": "adds",
+   "a": "b3-table-12",
+   "c": "n12-05",
+   "extra": "two clocks meeting at the same two events (path comparison)",
+   "extra_sort": "neither",
+   "why": "time dilation for each segment, summed, shows the straight inertial path ages most",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1 and Ch.3"
+  }
+ ],
+ "forgetting": [
+  {
+   "id": "n12-01",
+   "left_after_forgetting": "something",
+   "what_is_left": "an identity relating the three",
+   "needs_two_places": true,
+   "note": "two parallel axes at a separation",
+   "reference": "Taylor, Classical Mechanics, Ch.10 (parallel-axis theorem)"
+  },
+  {
+   "id": "n12-02",
+   "left_after_forgetting": "something",
+   "what_is_left": "heavier string gives slower wave (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.16 (waves on a stretched string)"
+  },
+  {
+   "id": "n12-03",
+   "left_after_forgetting": "something",
+   "what_is_left": "a theorem, existence of a single axis",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Goldstein, Classical Mechanics, Ch.4 (Euler's theorem)"
+  },
+  {
+   "id": "n12-04",
+   "left_after_forgetting": "something",
+   "what_is_left": "falls with distance, inverse-square form",
+   "needs_two_places": true,
+   "note": "source and field point at a distance",
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on spherical waves and radiation"
+  },
+  {
+   "id": "n12-05",
+   "left_after_forgetting": "something",
+   "what_is_left": "straight path ages most (ordering)",
+   "needs_two_places": true,
+   "note": "two events at separated places",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1 and Ch.3 (twin paradox, maximal aging)"
+  },
+  {
+   "id": "n12-06",
+   "left_after_forgetting": "something",
+   "what_is_left": "center of mass shifts toward the larger mass",
+   "needs_two_places": true,
+   "note": "two masses at a separation",
+   "reference": "Taylor, Classical Mechanics, Sec.3.3 (center of mass)"
+  },
+  {
+   "id": "n12-07",
+   "left_after_forgetting": "something",
+   "what_is_left": "symmetry under swapping source and listener",
+   "needs_two_places": true,
+   "note": "source and listener at two places",
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on radiation and reception (reciprocity)"
+  },
+  {
+   "id": "n12-08",
+   "left_after_forgetting": "something",
+   "what_is_left": "sign (direction) ordering of rebound vs mass",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.9 (elastic collisions in one dimension)"
+  },
+  {
+   "id": "n12-09",
+   "left_after_forgetting": "something",
+   "what_is_left": "equivalence of two descriptions",
+   "needs_two_places": true,
+   "note": "two masses at a separation",
+   "reference": "Taylor, Classical Mechanics, Ch.8 (two-body problem, reduced mass)"
+  },
+  {
+   "id": "n12-10",
+   "left_after_forgetting": "something",
+   "what_is_left": "invariance of the geometry under pulsation",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Carroll, Spacetime and Geometry, Ch.5 (Birkhoff's theorem)"
+  },
+  {
+   "id": "n12-11",
+   "left_after_forgetting": "something",
+   "what_is_left": "narrower pipe gives faster flow (ordering)",
+   "needs_two_places": true,
+   "note": "compares speeds at wide and narrow sections",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.14 (equation of continuity)"
+  },
+  {
+   "id": "n12-12",
+   "left_after_forgetting": "something",
+   "what_is_left": "smaller radius gives larger acceleration (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.4 (uniform circular motion)"
+  },
+  {
+   "id": "n12-13",
+   "left_after_forgetting": "something",
+   "what_is_left": "larger expelled fraction gives more speed (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Sec.3.2 (rocket propulsion)"
+  },
+  {
+   "id": "n12-14",
+   "left_after_forgetting": "something",
+   "what_is_left": "shallower liquid gives slower waves (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Landau & Lifshitz, Fluid Mechanics, Sec.12 (gravity waves)"
+  },
+  {
+   "id": "n12-15",
+   "left_after_forgetting": "something",
+   "what_is_left": "mass farther out gives less angular acceleration (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.10 (rotation, torque and moment of inertia)"
+  },
+  {
+   "id": "n12-16",
+   "left_after_forgetting": "something",
+   "what_is_left": "conservation law",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Sec.3.4 (angular momentum of a system)"
+  },
+  {
+   "id": "n12-17",
+   "left_after_forgetting": "something",
+   "what_is_left": "symmetry under complementary angles",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Sec.2.2 (projectile motion)"
+  },
+  {
+   "id": "n12-18",
+   "left_after_forgetting": "something",
+   "what_is_left": "identity of displacement with mean-velocity motion",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.2 (constant acceleration)"
+  },
+  {
+   "id": "n12-19",
+   "left_after_forgetting": "something",
+   "what_is_left": "conservation law",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Ch.3 (conservation of momentum)"
+  },
+  {
+   "id": "n12-20",
+   "left_after_forgetting": "something",
+   "what_is_left": "constancy of velocity (invariance)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Sec.3.3 (center of mass)"
+  },
+  {
+   "id": "n12-21",
+   "left_after_forgetting": "something",
+   "what_is_left": "larger combined mass gives shorter period (ordering)",
+   "needs_two_places": true,
+   "note": "two bodies orbiting at a distance",
+   "reference": "Taylor, Classical Mechanics, Ch.8 (two-body problem, Kepler's third law)"
+  },
+  {
+   "id": "n12-22",
+   "left_after_forgetting": "something",
+   "what_is_left": "vanishing of net force (theorem)",
+   "needs_two_places": true,
+   "note": "shell and point mass within it at separate places",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.13 (shell theorem)"
+  },
+  {
+   "id": "n12-23",
+   "left_after_forgetting": "something",
+   "what_is_left": "larger mass costs more work (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Binney & Tremaine, Galactic Dynamics, Ch.2 (potential energy of a homogeneous sphere)"
+  },
+  {
+   "id": "n12-24",
+   "left_after_forgetting": "something",
+   "what_is_left": "larger mass gives longer period (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.15 (oscillations)"
+  },
+  {
+   "id": "n12-25",
+   "left_after_forgetting": "something",
+   "what_is_left": "equality of two lengths",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.11 (rolling)"
+  },
+  {
+   "id": "n12-26",
+   "left_after_forgetting": "something",
+   "what_is_left": "bends toward normal in slower medium (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on reflection and transmission"
+  },
+  {
+   "id": "n12-27",
+   "left_after_forgetting": "something",
+   "what_is_left": "equality of two angles (symmetry)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Kinsler et al., Fundamentals of Acoustics, chapter on reflection and transmission"
+  },
+  {
+   "id": "n12-28",
+   "left_after_forgetting": "something",
+   "what_is_left": "narrower cone at higher speed (ordering)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.17 (shock waves, Mach cone)"
+  },
+  {
+   "id": "n12-29",
+   "left_after_forgetting": "something",
+   "what_is_left": "equal areas in equal times, conservation law",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Taylor, Classical Mechanics, Ch.8 and Goldstein, Ch.3 (equal areas)"
+  },
+  {
+   "id": "n12-30",
+   "left_after_forgetting": "something",
+   "what_is_left": "symmetry of retraced path (time reversal)",
+   "needs_two_places": false,
+   "note": "stateable at one place or for one body or contact; no separation required",
+   "reference": "Goldstein, Classical Mechanics, Ch.1 (reversibility of Newton's equations)"
+  },
+  {
+   "id": "b3-table-01",
+   "left_after_forgetting": "something",
+   "what_is_left": "invariance of the speed of light under change of observer",
+   "needs_two_places": false,
+   "note": "postulate; no separation needed",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1"
+  },
+  {
+   "id": "b3-table-02",
+   "left_after_forgetting": "something",
+   "what_is_left": "relativity of simultaneity, no common now",
+   "needs_two_places": true,
+   "note": "distant events needed",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1 and Ch.3"
+  },
+  {
+   "id": "b3-table-03",
+   "left_after_forgetting": "something",
+   "what_is_left": "unbounded monotone growth of energy as v approaches c",
+   "needs_two_places": false,
+   "note": "single moving body",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.7"
+  },
+  {
+   "id": "b3-table-04",
+   "left_after_forgetting": "something",
+   "what_is_left": "identity linking energy, momentum, rest mass (invariant)",
+   "needs_two_places": false,
+   "note": "one body",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.7"
+  },
+  {
+   "id": "b3-table-05",
+   "left_after_forgetting": "something",
+   "what_is_left": "equivalence of mass and energy, proportionality",
+   "needs_two_places": false,
+   "note": "one body",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.7"
+  },
+  {
+   "id": "b3-table-06",
+   "left_after_forgetting": "something",
+   "what_is_left": "zero interval along null worldline",
+   "needs_two_places": false,
+   "note": "statement about a single ray",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.3"
+  },
+  {
+   "id": "b3-table-07",
+   "left_after_forgetting": "something",
+   "what_is_left": "causal ordering and light-cone classification",
+   "needs_two_places": true,
+   "note": "classifies a second event relative to a first, needs two events",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.3"
+  },
+  {
+   "id": "b3-table-08",
+   "left_after_forgetting": "something",
+   "what_is_left": "speed in medium is below c while c invariant; ordering",
+   "needs_two_places": false,
+   "note": "one medium",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.33"
+  },
+  {
+   "id": "b3-table-09",
+   "left_after_forgetting": "something",
+   "what_is_left": "wave equation structure of propagation (vague statement)",
+   "needs_two_places": false,
+   "note": "one medium; statement is generic",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.16"
+  },
+  {
+   "id": "b3-table-10",
+   "left_after_forgetting": "nothing",
+   "what_is_left": "only a measured quantity (force in units)",
+   "needs_two_places": false,
+   "note": "a value measured in units; ambiguous entry",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.5"
+  },
+  {
+   "id": "b3-table-11",
+   "left_after_forgetting": "something",
+   "what_is_left": "frequency shift ordering (approach up, recede down)",
+   "needs_two_places": false,
+   "note": "one source and observer relation; rate count itself is units",
+   "reference": "Halliday/Resnick, Fundamentals of Physics, Ch.17"
+  },
+  {
+   "id": "b3-table-12",
+   "left_after_forgetting": "something",
+   "what_is_left": "ordering: moving clock records less",
+   "needs_two_places": false,
+   "note": "one clock journey",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1"
+  },
+  {
+   "id": "b3-table-13",
+   "left_after_forgetting": "something",
+   "what_is_left": "ordering: shortening along motion",
+   "needs_two_places": false,
+   "note": "one body",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.2 and Ch.3"
+  },
+  {
+   "id": "b3-table-14",
+   "left_after_forgetting": "something",
+   "what_is_left": "identity of the law on both clocks, same rate relation",
+   "needs_two_places": true,
+   "note": "two clocks a distance apart",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1 and Ch.3"
+  },
+  {
+   "id": "b3-table-15",
+   "left_after_forgetting": "something",
+   "what_is_left": "equivalence principle: free fall weightless, support strain",
+   "needs_two_places": false,
+   "note": "local",
+   "reference": "Carroll, Spacetime and Geometry, Ch.2"
+  },
+  {
+   "id": "b3-table-16",
+   "left_after_forgetting": "something",
+   "what_is_left": "causal one-way horizon, ordering of redshift and escape",
+   "needs_two_places": false,
+   "note": "list; redshift alone would need two places",
+   "reference": "Carroll, Spacetime and Geometry, Ch.2"
+  },
+  {
+   "id": "b3-table-17",
+   "left_after_forgetting": "something",
+   "what_is_left": "vacuum state persists with invariant c",
+   "needs_two_places": false,
+   "note": "no separation",
+   "reference": "Taylor & Wheeler, Spacetime Physics, Ch.1"
+  },
+  {
+   "id": "b3-table-18",
+   "left_after_forgetting": "something",
+   "what_is_left": "nonzero residual ground-state energy",
+   "needs_two_places": false,
+   "note": "one field mode",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, Ch.2 (harmonic oscillator zero-point energy)"
+  },
+  {
+   "id": "b3-table-19",
+   "left_after_forgetting": "something",
+   "what_is_left": "stability and neutrality, exclusion",
+   "needs_two_places": false,
+   "note": "one bound system",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, Ch.5"
+  },
+  {
+   "id": "b3-table-20",
+   "left_after_forgetting": "something",
+   "what_is_left": "no-signaling invariance",
+   "needs_two_places": true,
+   "note": "two labs",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, Ch.12"
+  },
+  {
+   "id": "b3-table-21",
+   "left_after_forgetting": "something",
+   "what_is_left": "unitary evolution, Born rule, decoherence",
+   "needs_two_places": false,
+   "note": "one system",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, Ch.1 and Ch.12"
+  },
+  {
+   "id": "b3-table-22",
+   "left_after_forgetting": "something",
+   "what_is_left": "correlations exceeding local-hidden-variable bounds",
+   "needs_two_places": true,
+   "note": "two separated measurements",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, Ch.12 (Bell's theorem)"
+  }
+ ],
+ "withdrawn": []
+}
