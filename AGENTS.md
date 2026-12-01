@@ -30,6 +30,8 @@ yet block actions, calibrate, decide or release (`README.md`).
 - `crates/tsr-forecast` (M2) — named events, forecast resolution, Brier, log loss, reliability bins.
 - `crates/tsr-learn` (M4) — the dataset and split, the logistic head, the isotonic calibrator, bundles
   and their verification, the controller-versus-generator report (`tsr train`).
+- `crates/tsr-canon` (trial, outside the PRD) — the crossings and stops TSR Books 1 to 3 print
+  (`data/canon.json`) and the `tsr-canon` checker; `docs/derivation-test.md` is its companion note.
 - `profiles/default.toml` — the default RATCHET profile (`docs/ratchet-profile.md`).
 - `fixtures/m0/` — M0's recorded sessions (frozen, below). `fixtures/m2/episodes/` — thirty synthetic
   episodes written by `crates/tsr-cli/tests/m2_episodes.rs`. `fixtures/m4/` — the synthetic M4 corpus

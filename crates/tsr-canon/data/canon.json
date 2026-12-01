@@ -1,0 +1,767 @@
+{
+  "note": "Crossings and stops as printed in the TSR books. Copied, not inferred. 'verdict' is 'crosses' or 'stops' only where the printed cell opens with that word (Book 3 table), the rule names it as having no partner (Book 3 Ground Rule 5), or the pair is listed under 'Reflected partnerships' (Book 1 p. 173); otherwise 'unstated', and the checker reports a claim on that row as not covered. Book 2 (What the Words Knew) prints no crossing or stop table and contributes no rows.",
+  "rows": [
+    {
+      "id": "b3-table-01",
+      "physical": "`c = 299,792,458 m/s`, `c = 1 / √(μ₀ ε₀)`, and `u = (u' + v) / (1 + u'v / c²)`",
+      "physics": "One speed of light, the same for every observer, however speeds combine",
+      "partner": "C",
+      "verdict": "crosses",
+      "reason": "Crosses. `c → C`: the Current of Consciousness is the invariant reference for every Movement",
+      "keys": [
+        "c = 299,792,458 m/s",
+        "c = 1 / √(μ₀ ε₀)",
+        "u = (u' + v) / (1 + u'v / c²)",
+        "c → C"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 1)",
+        "location": "chapters/14-every-equation-for-the-record.md line 7"
+      }
+    },
+    {
+      "id": "b3-table-02",
+      "physical": "`dt' = γ(dt − v dx / c²)`",
+      "physics": "Observers in relative motion do not share one \"now\" for distant events",
+      "partner": null,
+      "verdict": "crosses",
+      "reason": "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present",
+      "keys": [
+        "dt' = γ(dt − v dx / c²)"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 1)",
+        "location": "chapters/14-every-equation-for-the-record.md line 8"
+      }
+    },
+    {
+      "id": "b3-table-03",
+      "physical": "`γ = 1 / √(1 − v² / c²)`, `E = γ m c²`, `K = (γ − 1) m c²`, `p = γ m v`",
+      "physics": "The energy cost of pushing mass climbs without end as `v` nears `c`",
+      "partner": null,
+      "verdict": "crosses",
+      "reason": "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops",
+      "keys": [
+        "γ = 1 / √(1 − v² / c²)",
+        "E = γ m c²",
+        "K = (γ − 1) m c²",
+        "p = γ m v"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 2)",
+        "location": "chapters/14-every-equation-for-the-record.md line 9"
+      }
+    },
+    {
+      "id": "b3-table-04",
+      "physical": "`E² = (pc)² + (mc²)²`, with `E = pc` for light",
+      "physics": "Ties energy to momentum and rest mass",
+      "partner": null,
+      "verdict": "crosses",
+      "reason": "Crosses as a relationship, without the numbers. `C² × M` reflects rest energy and is met through `Tune`. A Movement shifting in Vibration reflects kinetic energy",
+      "keys": [
+        "E² = (pc)² + (mc²)²",
+        "E = pc"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 2)",
+        "location": "chapters/14-every-equation-for-the-record.md line 10"
+      }
+    },
+    {
+      "id": "b3-table-05",
+      "physical": "`E = m × c²` and `Δm = ΔE / c²`",
+      "physics": "Mass and energy trade at the rate `c²`",
+      "partner": "C² × M",
+      "verdict": "crosses",
+      "reason": "Crosses. The Equation of the Present, `C² × M = E = m × c²`, with `Focus → Tune` at the two product signs, `Realization` and `Actualization` at the two equals signs, and `Radiation → Collection` meeting at `E`",
+      "keys": [
+        "E = m × c²",
+        "Δm = ΔE / c²"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 3)",
+        "location": "chapters/14-every-equation-for-the-record.md line 11"
+      }
+    },
+    {
+      "id": "b3-table-06",
+      "physical": "`ds² = −c² dt² + dx² + dy² + dz²`, with `ds² = 0` and `dτ = 0` along light",
+      "physics": "No wristwatch time passes along a light ray, and light has no rest frame",
+      "partner": null,
+      "verdict": "crosses",
+      "reason": "Crosses. The zero gap is the invariant: Expansion never stops",
+      "keys": [
+        "ds² = −c² dt² + dx² + dy² + dz²",
+        "ds² = 0",
+        "dτ = 0"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 4)",
+        "location": "chapters/14-every-equation-for-the-record.md line 12"
+      }
+    },
+    {
+      "id": "b3-table-07",
+      "physical": "Light cones: `ds² < 0`, `ds² = 0`, `ds² > 0`",
+      "physics": "Sort every event into past, future, and an unreachable elsewhere, with cause before effect",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "The Four Directions at `E` keep the incoming and outgoing flows. The spatial walls, the elsewhere, and the step-by-step sequence stop",
+      "keys": [
+        "ds² < 0",
+        "ds² = 0",
+        "ds² > 0",
+        "Light cones"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 5)",
+        "location": "chapters/14-every-equation-for-the-record.md line 13"
+      }
+    },
+    {
+      "id": "b3-table-08",
+      "physical": "`v_p = c / n`",
+      "physics": "Light slows inside glass while `c` itself never changes",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "The broad relationship reaches the mirror. The Current is invariant and only receptivity differs. At `E`, a resistant physical environment holds open the gap between realization and actualization",
+      "keys": [
+        "v_p = c / n"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 6)",
+        "location": "chapters/14-every-equation-for-the-record.md line 14"
+      }
+    },
+    {
+      "id": "b3-table-09",
+      "physical": "`v_p`, `n`, `v_g = dω / dk`, `n(ω)`, `ω`, `f`, `k`, `λ`",
+      "physics": "Describe how a wave travels through matter",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "Stay physical under Ground Rule 4. Refractive index `n` and physical wave quantities with units do not cross",
+      "keys": [
+        "v_p",
+        "n",
+        "v_g = dω / dk",
+        "n(ω)",
+        "ω",
+        "f",
+        "k",
+        "λ"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 6)",
+        "location": "chapters/14-every-equation-for-the-record.md line 15"
+      }
+    },
+    {
+      "id": "b3-table-10",
+      "physical": "`F = m × a`",
+      "physics": "Force, measured",
+      "partner": "Frequency = Movement × Appreciation",
+      "verdict": "crosses",
+      "reason": "Crosses. `Frequency = Movement × Appreciation`",
+      "keys": [
+        "F = m × a"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 7)",
+        "location": "chapters/14-every-equation-for-the-record.md line 16"
+      }
+    },
+    {
+      "id": "b3-table-11",
+      "physical": "`v = λ f` and the Doppler shifts",
+      "physics": "Wave cycles per second, and how motion shifts them",
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Stop. No partner",
+      "keys": [
+        "v = λ f",
+        "Doppler shifts"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 7)",
+        "location": "chapters/14-every-equation-for-the-record.md line 17"
+      }
+    },
+    {
+      "id": "b3-table-12",
+      "physical": "`dτ / dt = 1 / γ`",
+      "physics": "One moving clock ticks less over its own journey",
+      "partner": "Expansion Dilation",
+      "verdict": "crosses",
+      "reason": "Crosses as Expansion Dilation, the relationship without the number",
+      "keys": [
+        "dτ / dt = 1 / γ"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 8)",
+        "location": "chapters/14-every-equation-for-the-record.md line 18"
+      }
+    },
+    {
+      "id": "b3-table-13",
+      "physical": "`L = L₀ / γ`",
+      "physics": "Lengths shorten along the line of motion",
+      "partner": "Vibrational Contraction",
+      "verdict": "crosses",
+      "reason": "Crosses as Vibrational Contraction, the relationship without the number",
+      "keys": [
+        "L = L₀ / γ"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 8)",
+        "location": "chapters/14-every-equation-for-the-record.md line 19"
+      }
+    },
+    {
+      "id": "b3-table-14",
+      "physical": "`Δt = γ τ₀`",
+      "physics": "The same law counted on two clocks a distance apart",
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Stops. The two-clock reading stays physical because it needs an outside grid of synchronized clocks",
+      "keys": [
+        "Δt = γ τ₀",
+        "two-clock reading"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 8)",
+        "location": "chapters/14-every-equation-for-the-record.md line 20"
+      }
+    },
+    {
+      "id": "b3-table-15",
+      "physical": "Curvature of space-time by energy-momentum",
+      "physics": "Gravity: a body in free fall feels no weight, and a hovering one strains",
+      "partner": "Vortex",
+      "verdict": "crosses",
+      "reason": "Crosses as Attraction: a gravity well physically, a Vortex nonphysically. Vortexes nest",
+      "keys": [
+        "Curvature of space-time by energy-momentum"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 9)",
+        "location": "chapters/14-every-equation-for-the-record.md line 21"
+      }
+    },
+    {
+      "id": "b3-table-16",
+      "physical": "`r_s = 2GM / c²`, `f_∞`, `v_esc`, `T_H`",
+      "physics": "The one-way horizon, gravitational redshift, escape velocity, and Hawking temperature",
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Stop. No partner. A Vortex is not a thing you escape",
+      "keys": [
+        "r_s = 2GM / c²",
+        "f_∞",
+        "v_esc",
+        "T_H"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 9)",
+        "location": "chapters/14-every-equation-for-the-record.md line 22"
+      }
+    },
+    {
+      "id": "b3-table-17",
+      "physical": "`c = 1 / √(μ₀ ε₀)` in empty space, and the fields' ground state",
+      "physics": "Take every particle away and `c` and the ground state remain",
+      "partner": "Idle-Reflected",
+      "verdict": "crosses",
+      "reason": "Crosses as `Electro-Magnetic → Idle-Reflected`. The two baselines meet at `E`: zero dimensions, never zero energy",
+      "keys": [
+        "c = 1 / √(μ₀ ε₀)",
+        "Electro-Magnetic → Idle-Reflected"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 10)",
+        "location": "chapters/14-every-equation-for-the-record.md line 23"
+      }
+    },
+    {
+      "id": "b3-table-18",
+      "physical": "`E_0 = ½ ℏ ω`, `ρ_vac`",
+      "physics": "The energy left in a field's ground state",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "Numbers and units, `ℏ`, `ω`, and `J/m³`, stay physical under Ground Rule 4. The one energy itself crosses at `E`",
+      "keys": [
+        "E_0 = ½ ℏ ω",
+        "ρ_vac"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 10)",
+        "location": "chapters/14-every-equation-for-the-record.md line 24"
+      }
+    },
+    {
+      "id": "b3-table-19",
+      "physical": "`∇ · E = ρ / ε₀` and `F_e = k_e q₁ q₂ / r²`",
+      "physics": "Bound to `±q`, fields stop radiating, cancel at scale, and with Pauli exclusion build solid matter",
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair",
+      "keys": [
+        "∇ · E = ρ / ε₀",
+        "F_e = k_e q₁ q₂ / r²"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 10)",
+        "location": "chapters/14-every-equation-for-the-record.md line 25"
+      }
+    },
+    {
+      "id": "b3-table-20",
+      "physical": "No-signaling: `ρ_A' = ρ_A`",
+      "physics": "Nothing done to one particle of a pair changes what the other lab measures",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "Local Actualization at the right-hand equals sign obeys `ρ_A' = ρ_A`, matching Sovereignty: no remote control on either side, and neither one outruns `c`. Density-matrix operators stay physical",
+      "keys": [
+        "ρ_A' = ρ_A",
+        "No-signaling"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 11)",
+        "location": "chapters/14-every-equation-for-the-record.md line 26"
+      }
+    },
+    {
+      "id": "b3-table-21",
+      "physical": "Quantum superposition, `iℏ ∂_t |ψ⟩ = H |ψ⟩`, Born rule `P_k = |⟨φ_k|ψ⟩|²`, and decoherence",
+      "physics": "Quantum states evolve smoothly while isolated, register as whole-quantum clicks with Born probabilities, and lose interference through environmental decoherence",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "Right-hand equals sign, Actualization via `Out Through` and `In From`, reflected across `E` by Realization via `Out For` and `In To`, where culmination is the nonphysical face of thermodynamic entropy. `ℏ` and state vectors stay physical",
+      "keys": [
+        "iℏ ∂_t |ψ⟩ = H |ψ⟩",
+        "P_k = |⟨φ_k|ψ⟩|²",
+        "Quantum superposition",
+        "Born rule",
+        "decoherence"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 11)",
+        "location": "chapters/14-every-equation-for-the-record.md line 27"
+      }
+    },
+    {
+      "id": "b3-table-22",
+      "physical": "Entangled states, Bell and CHSH, `|S| ≤ 2` and `2√2`",
+      "physics": "Correlations between measurements that no local instruction set explains",
+      "partner": null,
+      "verdict": "unstated",
+      "reason": "Each particle's detector click is local Actualization, while reversible two-particle entanglement is not a Vortex. Bell and CHSH numbers stay physical",
+      "keys": [
+        "|S| ≤ 2",
+        "2√2",
+        "Entangled states",
+        "Bell and CHSH"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "14 Every Equation, for the Record (table row for Chapter 11)",
+        "location": "chapters/14-every-equation-for-the-record.md line 28"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-doppler-shift",
+      "physical": "Doppler shift",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "Doppler shift"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-event-horizons",
+      "physical": "event horizons",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "event horizons"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-escape-velocity",
+      "physical": "escape velocity",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "escape velocity"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-heat",
+      "physical": "heat",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "heat"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-temperature",
+      "physical": "temperature",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "temperature"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-viscosity",
+      "physical": "viscosity",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "viscosity"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-molar-amount",
+      "physical": "molar amount",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "molar amount"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b3-ground-rule-5-electrical-circuits",
+      "physical": "electrical circuits",
+      "physics": null,
+      "partner": null,
+      "verdict": "stops",
+      "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
+      "keys": [
+        "electrical circuits"
+      ],
+      "source": {
+        "book": 3,
+        "title": "The Current of Consciousness",
+        "chapter": "Ground Rules, rule 5",
+        "location": "chapters/00-ground-rules.md line 13"
+      }
+    },
+    {
+      "id": "b1-p173-01",
+      "physical": "Space",
+      "physics": null,
+      "partner": "Vibration",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Space",
+        "Space → Vibration"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-02",
+      "physical": "Time",
+      "physics": null,
+      "partner": "Expansion",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Time",
+        "Time → Expansion"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-03",
+      "physical": "Velocity (Space over Time)",
+      "physics": null,
+      "partner": "Vibration over Expansion",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Velocity (Space over Time)",
+        "Velocity (Space over Time) → Vibration over Expansion"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-04",
+      "physical": "Density",
+      "physics": null,
+      "partner": "Desire",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Density",
+        "Density → Desire"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-05",
+      "physical": "Volume",
+      "physics": null,
+      "partner": "Vibrance",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Volume",
+        "Volume → Vibrance"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-06",
+      "physical": "Focus",
+      "physics": null,
+      "partner": "Tune",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Focus",
+        "Focus → Tune"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-07",
+      "physical": "Acceleration",
+      "physics": null,
+      "partner": "Appreciation",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Acceleration",
+        "Acceleration → Appreciation"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-08",
+      "physical": "Manifestation",
+      "physics": null,
+      "partner": "Imagination",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Manifestation",
+        "Manifestation → Imagination"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-09",
+      "physical": "Force",
+      "physics": null,
+      "partner": "Frequency",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Force",
+        "Force → Frequency"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-10",
+      "physical": "Strong force (Expectation)",
+      "physics": null,
+      "partner": "Strong frequency (Desire)",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Strong force (Expectation)",
+        "Strong force (Expectation) → Strong frequency (Desire)"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-11",
+      "physical": "Weak force (Belief)",
+      "physics": null,
+      "partner": "Weak frequency (Intuition / Imagination)",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Weak force (Belief)",
+        "Weak force (Belief) → Weak frequency (Intuition / Imagination)"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173"
+      }
+    },
+    {
+      "id": "b1-p173-12",
+      "physical": "Electro-Magnetic",
+      "physics": null,
+      "partner": "Idle-Reflected",
+      "verdict": "crosses",
+      "reason": null,
+      "keys": [
+        "Electro-Magnetic",
+        "Electro-Magnetic → Idle-Reflected"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, Reflected partnerships",
+        "location": "p. 173 (printed over two lines as 'Idle / Reflected' and 'Electro / Magnetic'; hyphenated as on p. 172)"
+      }
+    }
+  ]
+}
