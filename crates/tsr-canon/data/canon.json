@@ -1,11 +1,12 @@
 {
-  "note": "Crossings and stops as printed in the TSR books. Copied, not inferred. 'verdict' is 'crosses' or 'stops' only where the printed cell opens with that word (Book 3 table), the rule names it as having no partner (Book 3 Ground Rule 5), or the pair is listed under 'Reflected partnerships' (Book 1 p. 173); otherwise 'unstated', and the checker reports a claim on that row as not covered. Book 2 (What the Words Knew) prints no crossing or stop table and contributes no rows.",
+  "note": "Crossings and stops as printed in the TSR books. Copied, not inferred. 'verdict' is 'crosses' or 'stops' only where the printed cell opens with that word (Book 3 table), the rule names it as having no partner (Book 3 Ground Rule 5), or the pair is listed under 'Reflected partnerships' (Book 1 p. 173); otherwise 'unstated', and the checker reports a claim on that row as not covered. Book 2 (What the Words Knew) prints no crossing or stop table and contributes no rows. 'co_created' is the third column of Book 1's reference table (pp. 170-172), or Book 1's own statement for the row's subject (gravity, p. 117), with its Book 1 page; 'not_printed' where Book 1 prints none for the row. Rows b1-p170-*, b1-p171-* and b1-p172-* are reference-table rows no earlier row matched; the table prints no crosses or stops, so their verdict is 'unstated'.",
   "rows": [
     {
       "id": "b3-table-01",
       "physical": "`c = 299,792,458 m/s`, `c = 1 / √(μ₀ ε₀)`, and `u = (u' + v) / (1 + u'v / c²)`",
       "physics": "One speed of light, the same for every observer, however speeds combine",
       "partner": "C",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses. `c → C`: the Current of Consciousness is the invariant reference for every Movement",
       "keys": [
@@ -26,6 +27,7 @@
       "physical": "`dt' = γ(dt − v dx / c²)`",
       "physics": "Observers in relative motion do not share one \"now\" for distant events",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present",
       "keys": [
@@ -43,6 +45,7 @@
       "physical": "`γ = 1 / √(1 − v² / c²)`, `E = γ m c²`, `K = (γ − 1) m c²`, `p = γ m v`",
       "physics": "The energy cost of pushing mass climbs without end as `v` nears `c`",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops",
       "keys": [
@@ -63,6 +66,7 @@
       "physical": "`E² = (pc)² + (mc²)²`, with `E = pc` for light",
       "physics": "Ties energy to momentum and rest mass",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as a relationship, without the numbers. `C² × M` reflects rest energy and is met through `Tune`. A Movement shifting in Vibration reflects kinetic energy",
       "keys": [
@@ -81,6 +85,7 @@
       "physical": "`E = m × c²` and `Δm = ΔE / c²`",
       "physics": "Mass and energy trade at the rate `c²`",
       "partner": "C² × M",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses. The Equation of the Present, `C² × M = E = m × c²`, with `Focus → Tune` at the two product signs, `Realization` and `Actualization` at the two equals signs, and `Radiation → Collection` meeting at `E`",
       "keys": [
@@ -99,6 +104,7 @@
       "physical": "`ds² = −c² dt² + dx² + dy² + dz²`, with `ds² = 0` and `dτ = 0` along light",
       "physics": "No wristwatch time passes along a light ray, and light has no rest frame",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses. The zero gap is the invariant: Expansion never stops",
       "keys": [
@@ -118,6 +124,7 @@
       "physical": "Light cones: `ds² < 0`, `ds² = 0`, `ds² > 0`",
       "physics": "Sort every event into past, future, and an unreachable elsewhere, with cause before effect",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "The Four Directions at `E` keep the incoming and outgoing flows. The spatial walls, the elsewhere, and the step-by-step sequence stop",
       "keys": [
@@ -138,6 +145,7 @@
       "physical": "`v_p = c / n`",
       "physics": "Light slows inside glass while `c` itself never changes",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "The broad relationship reaches the mirror. The Current is invariant and only receptivity differs. At `E`, a resistant physical environment holds open the gap between realization and actualization",
       "keys": [
@@ -155,6 +163,7 @@
       "physical": "`v_p`, `n`, `v_g = dω / dk`, `n(ω)`, `ω`, `f`, `k`, `λ`",
       "physics": "Describe how a wave travels through matter",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "Stay physical under Ground Rule 4. Refractive index `n` and physical wave quantities with units do not cross",
       "keys": [
@@ -179,6 +188,12 @@
       "physical": "`F = m × a`",
       "physics": "Force, measured",
       "partner": "Frequency = Movement × Appreciation",
+      "co_created": {
+        "printed": {
+          "result": "Contrast at the Point of Reflection",
+          "page": 171
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses. `Frequency = Movement × Appreciation`",
       "keys": [
@@ -196,6 +211,7 @@
       "physical": "`v = λ f` and the Doppler shifts",
       "physics": "Wave cycles per second, and how motion shifts them",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner",
       "keys": [
@@ -214,6 +230,7 @@
       "physical": "`dτ / dt = 1 / γ`",
       "physics": "One moving clock ticks less over its own journey",
       "partner": "Expansion Dilation",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as Expansion Dilation, the relationship without the number",
       "keys": [
@@ -231,6 +248,7 @@
       "physical": "`L = L₀ / γ`",
       "physics": "Lengths shorten along the line of motion",
       "partner": "Vibrational Contraction",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as Vibrational Contraction, the relationship without the number",
       "keys": [
@@ -248,6 +266,7 @@
       "physical": "`Δt = γ τ₀`",
       "physics": "The same law counted on two clocks a distance apart",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Stops. The two-clock reading stays physical because it needs an outside grid of synchronized clocks",
       "keys": [
@@ -266,6 +285,12 @@
       "physical": "Curvature of space-time by energy-momentum",
       "physics": "Gravity: a body in free fall feels no weight, and a hovering one strains",
       "partner": "Vortex",
+      "co_created": {
+        "printed": {
+          "result": "Attraction",
+          "page": 117
+        }
+      },
       "verdict": "crosses",
       "reason": "Crosses as Attraction: a gravity well physically, a Vortex nonphysically. Vortexes nest",
       "keys": [
@@ -283,6 +308,7 @@
       "physical": "`r_s = 2GM / c²`, `f_∞`, `v_esc`, `T_H`",
       "physics": "The one-way horizon, gravitational redshift, escape velocity, and Hawking temperature",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner. A Vortex is not a thing you escape",
       "keys": [
@@ -303,6 +329,7 @@
       "physical": "`c = 1 / √(μ₀ ε₀)` in empty space, and the fields' ground state",
       "physics": "Take every particle away and `c` and the ground state remain",
       "partner": "Idle-Reflected",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": "Crosses as `Electro-Magnetic → Idle-Reflected`. The two baselines meet at `E`: zero dimensions, never zero energy",
       "keys": [
@@ -321,6 +348,7 @@
       "physical": "`E_0 = ½ ℏ ω`, `ρ_vac`",
       "physics": "The energy left in a field's ground state",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "Numbers and units, `ℏ`, `ω`, and `J/m³`, stay physical under Ground Rule 4. The one energy itself crosses at `E`",
       "keys": [
@@ -339,6 +367,7 @@
       "physical": "`∇ · E = ρ / ε₀` and `F_e = k_e q₁ q₂ / r²`",
       "physics": "Bound to `±q`, fields stop radiating, cancel at scale, and with Pauli exclusion build solid matter",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair",
       "keys": [
@@ -357,6 +386,7 @@
       "physical": "No-signaling: `ρ_A' = ρ_A`",
       "physics": "Nothing done to one particle of a pair changes what the other lab measures",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "Local Actualization at the right-hand equals sign obeys `ρ_A' = ρ_A`, matching Sovereignty: no remote control on either side, and neither one outruns `c`. Density-matrix operators stay physical",
       "keys": [
@@ -375,6 +405,7 @@
       "physical": "Quantum superposition, `iℏ ∂_t |ψ⟩ = H |ψ⟩`, Born rule `P_k = |⟨φ_k|ψ⟩|²`, and decoherence",
       "physics": "Quantum states evolve smoothly while isolated, register as whole-quantum clicks with Born probabilities, and lose interference through environmental decoherence",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "Right-hand equals sign, Actualization via `Out Through` and `In From`, reflected across `E` by Realization via `Out For` and `In To`, where culmination is the nonphysical face of thermodynamic entropy. `ℏ` and state vectors stay physical",
       "keys": [
@@ -396,6 +427,7 @@
       "physical": "Entangled states, Bell and CHSH, `|S| ≤ 2` and `2√2`",
       "physics": "Correlations between measurements that no local instruction set explains",
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "unstated",
       "reason": "Each particle's detector click is local Actualization, while reversible two-particle entanglement is not a Vortex. Bell and CHSH numbers stay physical",
       "keys": [
@@ -416,6 +448,7 @@
       "physical": "Doppler shift",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -433,6 +466,7 @@
       "physical": "event horizons",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -450,6 +484,7 @@
       "physical": "escape velocity",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -467,6 +502,7 @@
       "physical": "heat",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -484,6 +520,7 @@
       "physical": "temperature",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -501,6 +538,7 @@
       "physical": "viscosity",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -518,6 +556,7 @@
       "physical": "molar amount",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -535,6 +574,7 @@
       "physical": "electrical circuits",
       "physics": null,
       "partner": null,
+      "co_created": "not_printed",
       "verdict": "stops",
       "reason": "Some equations have no partner. Several famous equations near `c` have no partner in TSR's table: Doppler shift, event horizons, and escape velocity, along with heat, temperature, viscosity, molar amount, and electrical circuits. Where the table stops, the book stops.",
       "keys": [
@@ -552,6 +592,7 @@
       "physical": "Space",
       "physics": null,
       "partner": "Vibration",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -570,6 +611,7 @@
       "physical": "Time",
       "physics": null,
       "partner": "Expansion",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -588,6 +630,7 @@
       "physical": "Velocity (Space over Time)",
       "physics": null,
       "partner": "Vibration over Expansion",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -606,6 +649,7 @@
       "physical": "Density",
       "physics": null,
       "partner": "Desire",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -624,6 +668,7 @@
       "physical": "Volume",
       "physics": null,
       "partner": "Vibrance",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -642,6 +687,12 @@
       "physical": "Focus",
       "physics": null,
       "partner": "Tune",
+      "co_created": {
+        "printed": {
+          "result": "Attraction",
+          "page": 172
+        }
+      },
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -660,6 +711,7 @@
       "physical": "Acceleration",
       "physics": null,
       "partner": "Appreciation",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -678,6 +730,7 @@
       "physical": "Manifestation",
       "physics": null,
       "partner": "Imagination",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -696,6 +749,7 @@
       "physical": "Force",
       "physics": null,
       "partner": "Frequency",
+      "co_created": "not_printed",
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -714,6 +768,12 @@
       "physical": "Strong force (Expectation)",
       "physics": null,
       "partner": "Strong frequency (Desire)",
+      "co_created": {
+        "printed": {
+          "result": "Permanent expansion vs. hardened past",
+          "page": 171
+        }
+      },
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -732,6 +792,12 @@
       "physical": "Weak force (Belief)",
       "physics": null,
       "partner": "Weak frequency (Intuition / Imagination)",
+      "co_created": {
+        "printed": {
+          "result": "Transmutation at the Point of Reflection",
+          "page": 171
+        }
+      },
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -750,6 +816,12 @@
       "physical": "Electro-Magnetic",
       "physics": null,
       "partner": "Idle-Reflected",
+      "co_created": {
+        "printed": {
+          "result": "Momentum",
+          "page": 172
+        }
+      },
       "verdict": "crosses",
       "reason": null,
       "keys": [
@@ -761,6 +833,438 @@
         "title": "The Sovereign Mirror (v58)",
         "chapter": "The Map, Reflected partnerships",
         "location": "p. 173 (printed over two lines as 'Idle / Reflected' and 'Electro / Magnetic'; hyphenated as on p. 172)"
+      }
+    },
+    {
+      "id": "b1-p170-01",
+      "physical": "Limited",
+      "physics": null,
+      "partner": "Limitless",
+      "co_created": {
+        "printed": {
+          "result": "Awareness",
+          "page": 170
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Limited",
+        "Limited → Limitless"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 170"
+      }
+    },
+    {
+      "id": "b1-p170-02",
+      "physical": "Resistant",
+      "physics": null,
+      "partner": "Receptive",
+      "co_created": {
+        "printed": {
+          "result": "Attraction",
+          "page": 170
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Resistant",
+        "Resistant → Receptive"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 170"
+      }
+    },
+    {
+      "id": "b1-p170-03",
+      "physical": "Radiation",
+      "physics": null,
+      "partner": "Collection",
+      "co_created": {
+        "printed": {
+          "result": "Momentum",
+          "page": 170
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Radiation",
+        "Radiation → Collection"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 170"
+      }
+    },
+    {
+      "id": "b1-p171-01",
+      "physical": "Subjective Reality",
+      "physics": null,
+      "partner": "Vibrational Reality",
+      "co_created": {
+        "printed": {
+          "result": "The entity: where Vibrational and Subjective overlap",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Subjective Reality",
+        "Subjective Reality → Vibrational Reality"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-02",
+      "physical": "Objective Reality",
+      "physics": null,
+      "partner": "Collective Reality",
+      "co_created": {
+        "printed": {
+          "result": "The wholes, lived individually, as Vibrational and Subjective Realities",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Objective Reality",
+        "Objective Reality → Collective Reality"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-03",
+      "physical": "Space-Time",
+      "physics": null,
+      "partner": "Vibration-Expansion",
+      "co_created": {
+        "printed": {
+          "result": "Eternal-Energetic-Entity",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Space-Time",
+        "Space-Time → Vibration-Expansion"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-04",
+      "physical": "Empirical",
+      "physics": null,
+      "partner": "Emotional",
+      "co_created": {
+        "printed": {
+          "result": "Blend of emotional and empirical",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Empirical",
+        "Empirical → Emotional"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-05",
+      "physical": "Now: active resistance",
+      "physics": null,
+      "partner": "Future: active expansion",
+      "co_created": {
+        "printed": {
+          "result": "The Present",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Now: active resistance",
+        "Now: active resistance → Future: active expansion"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-06",
+      "physical": "Past: most resistant",
+      "physics": null,
+      "partner": "Current: most receptive",
+      "co_created": {
+        "printed": {
+          "result": "The Present",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Past: most resistant",
+        "Past: most resistant → Current: most receptive"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-07",
+      "physical": "Belief: what is true",
+      "physics": null,
+      "partner": "Desire: what is wanted",
+      "co_created": {
+        "printed": {
+          "result": "Balance of desire and belief",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Belief: what is true",
+        "Belief: what is true → Desire: what is wanted"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-08",
+      "physical": "Expectation: what was true",
+      "physics": null,
+      "partner": "Intuition: what is received",
+      "co_created": {
+        "printed": {
+          "result": "Balance of intuition and expectation",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Expectation: what was true",
+        "Expectation: what was true → Intuition: what is received"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p171-09",
+      "physical": "c: the speed of light",
+      "physics": null,
+      "partner": "C: the Current of Consciousness",
+      "co_created": {
+        "printed": {
+          "result": "Conscious-physical energy (E)",
+          "page": 171
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "c: the speed of light",
+        "c: the speed of light → C: the Current of Consciousness"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 171"
+      }
+    },
+    {
+      "id": "b1-p172-01",
+      "physical": "m: mass",
+      "physics": null,
+      "partner": "M: Nonphysical Movement",
+      "co_created": {
+        "printed": {
+          "result": "Energetic entity",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "m: mass",
+        "m: mass → M: Nonphysical Movement"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
+      }
+    },
+    {
+      "id": "b1-p172-02",
+      "physical": "Density × Volume",
+      "physics": null,
+      "partner": "Desire × Vibrance",
+      "co_created": {
+        "printed": {
+          "result": "A particular: Movement and mass",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Density × Volume",
+        "Density × Volume → Desire × Vibrance"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
+      }
+    },
+    {
+      "id": "b1-p172-03",
+      "physical": "Physical energy (rest and kinetic)",
+      "physics": null,
+      "partner": "Conscious energy",
+      "co_created": {
+        "printed": {
+          "result": "Conscious-physical energy",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Physical energy (rest and kinetic)",
+        "Physical energy (rest and kinetic) → Conscious energy"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
+      }
+    },
+    {
+      "id": "b1-p172-04",
+      "physical": "Actualization",
+      "physics": null,
+      "partner": "Realization",
+      "co_created": {
+        "printed": {
+          "result": "Absorption and reflection",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Actualization",
+        "Actualization → Realization"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
+      }
+    },
+    {
+      "id": "b1-p172-05",
+      "physical": "Out Through",
+      "physics": null,
+      "partner": "Out For",
+      "co_created": {
+        "printed": {
+          "result": "The outward crossing: desire and belief",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "Out Through",
+        "Out Through → Out For"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
+      }
+    },
+    {
+      "id": "b1-p172-06",
+      "physical": "In From",
+      "physics": null,
+      "partner": "In To",
+      "co_created": {
+        "printed": {
+          "result": "The inward crossing: intuition and expectation",
+          "page": 172
+        }
+      },
+      "verdict": "unstated",
+      "reason": null,
+      "keys": [
+        "In From",
+        "In From → In To"
+      ],
+      "source": {
+        "book": 1,
+        "title": "The Sovereign Mirror (v58)",
+        "chapter": "The Map, The reference table",
+        "location": "p. 172"
       }
     }
   ]

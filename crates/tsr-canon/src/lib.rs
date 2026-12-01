@@ -11,6 +11,11 @@
 //! ([`Outcome::NotCovered`]). A subject matches a row only when it equals one of the row's `keys`
 //! exactly (after trimming spaces and backticks); there is no partial or fuzzy match, so an
 //! unknown subject is never guessed.
+//!
+//! Every row also carries the co-created result Book 1 prints for it (the third column of the
+//! reference table, pp. 170-172, or gravity's Attraction, p. 117), or says it is not printed.
+//! [`Canon::check_co_created`] compares a named co-created result with that field in the same
+//! way: it agrees, clashes, or Book 1 prints none. The checker does not run the rule.
 
 #![forbid(unsafe_code)]
 
@@ -54,6 +59,16 @@ impl Claim {
     }
 }
 
+/// The co-created result Book 1 prints for a row: what the two sides make together.
+#[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum CoCreated {
+    /// Book 1 prints no co-created result for this row.
+    NotPrinted,
+    /// The result word for word, and the Book 1 (v58) page it is printed on.
+    Printed { result: String, page: u16 },
+}
+
 /// Where a row is printed.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 pub struct Source {
@@ -75,6 +90,7 @@ pub struct Row {
     pub physics: Option<String>,
     /// The nonphysical partner, only where the printed text names one.
     pub partner: Option<String>,
+    pub co_created: CoCreated,
     pub verdict: Verdict,
     /// The printed reason, verbatim.
     pub reason: Option<String>,
@@ -115,6 +131,17 @@ pub enum Outcome<'a> {
     Contradict(Vec<&'a Row>),
     /// No row gives the subject a verdict. `unstated` lists rows that print the subject without one.
     NotCovered { unstated: Vec<&'a Row> },
+}
+
+/// The result of comparing a named co-created result with the printed rows.
+#[derive(Debug, PartialEq, Eq)]
+pub enum CoCreatedOutcome<'a> {
+    /// Every row that prints a co-created result for the subject prints the named one.
+    Agrees(Vec<&'a Row>),
+    /// These rows print a different co-created result.
+    Clashes(Vec<&'a Row>),
+    /// No row prints a co-created result for the subject. `rows` lists rows that match it.
+    NotPrinted { rows: Vec<&'a Row> },
 }
 
 /// Parse and validate canon data.
@@ -169,6 +196,11 @@ impl Canon {
                     book: row.source.book,
                 });
             }
+            if let CoCreated::Printed { result, .. } = &row.co_created {
+                if result.trim().is_empty() {
+                    return Err(empty("co_created.result"));
+                }
+            }
             if row.verdict == Verdict::Stops && row.partner.is_some() {
                 return Err(CanonError::StopWithPartner(row.id.clone()));
             }
@@ -196,14 +228,17 @@ impl Canon {
         Ok(())
     }
 
-    /// Check a claim about `subject` against the printed rows.
-    pub fn check(&self, subject: &str, claim: Claim) -> Outcome<'_> {
+    fn matching(&self, subject: &str) -> Vec<&Row> {
         let subject = normalize(subject);
-        let matched: Vec<&Row> = self
-            .rows
+        self.rows
             .iter()
             .filter(|r| r.keys.iter().any(|k| normalize(k) == subject))
-            .collect();
+            .collect()
+    }
+
+    /// Check a claim about `subject` against the printed rows.
+    pub fn check(&self, subject: &str, claim: Claim) -> Outcome<'_> {
+        let matched = self.matching(subject);
         let (unstated, judged): (Vec<&Row>, Vec<&Row>) = matched
             .into_iter()
             .partition(|r| r.verdict == Verdict::Unstated);
@@ -220,6 +255,30 @@ impl Canon {
             Outcome::NotCovered { unstated }
         }
     }
+
+    /// Compare a co-created result named for `subject` with the one Book 1 prints.
+    pub fn check_co_created(&self, subject: &str, result: &str) -> CoCreatedOutcome<'_> {
+        let named = normalize(result);
+        let (printed, rows): (Vec<&Row>, Vec<&Row>) = self
+            .matching(subject)
+            .into_iter()
+            .partition(|r| matches!(r.co_created, CoCreated::Printed { .. }));
+        let clashing: Vec<&Row> = printed
+            .iter()
+            .copied()
+            .filter(|r| match &r.co_created {
+                CoCreated::Printed { result, .. } => normalize(result) != named,
+                CoCreated::NotPrinted => false,
+            })
+            .collect();
+        if !clashing.is_empty() {
+            CoCreatedOutcome::Clashes(clashing)
+        } else if !printed.is_empty() {
+            CoCreatedOutcome::Agrees(printed)
+        } else {
+            CoCreatedOutcome::NotPrinted { rows }
+        }
+    }
 }
 
 fn describe(row: &Row) -> String {
@@ -234,6 +293,12 @@ fn describe(row: &Row) -> String {
     );
     if let Some(partner) = &row.partner {
         line.push_str(&format!("\n    partner: {partner}"));
+    }
+    match &row.co_created {
+        CoCreated::Printed { result, page } => line.push_str(&format!(
+            "\n    co-created result: {result} (Book 1 p. {page})"
+        )),
+        CoCreated::NotPrinted => line.push_str("\n    co-created result: not printed"),
     }
     if let Some(reason) = &row.reason {
         line.push_str(&format!("\n    printed: {reason}"));
@@ -266,6 +331,34 @@ impl Outcome<'_> {
                     "not covered: no printed row gives \"{subject}\" a crosses or stops verdict"
                 ),
                 unstated,
+            ),
+        };
+        let mut out = head;
+        out.push('\n');
+        for row in rows {
+            out.push_str(&describe(row));
+        }
+        out
+    }
+}
+
+impl CoCreatedOutcome<'_> {
+    /// Plain-text report of this outcome for `result` named as `subject`'s co-created result.
+    pub fn render(&self, subject: &str, result: &str) -> String {
+        let subject = normalize(subject);
+        let result = normalize(result);
+        let (head, rows) = match self {
+            CoCreatedOutcome::Agrees(rows) => (
+                format!("co-created agrees: Book 1 prints \"{result}\" as what \"{subject}\" co-creates"),
+                rows,
+            ),
+            CoCreatedOutcome::Clashes(rows) => (
+                format!("co-created clashes: Book 1 prints a co-created result for \"{subject}\" other than \"{result}\""),
+                rows,
+            ),
+            CoCreatedOutcome::NotPrinted { rows } => (
+                format!("co-created not printed: Book 1 prints no co-created result for \"{subject}\""),
+                rows,
             ),
         };
         let mut out = head;

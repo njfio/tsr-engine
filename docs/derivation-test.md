@@ -253,11 +253,22 @@ The row tables are cut from this version. They are in the note at commit 0ee4c18
 
 ## 5. The checker
 
-`crates/tsr-canon` holds 42 rows taken from the books. Each row carries the physical form, the
-nonphysical partner where one is printed, a printed verdict (crosses, stops or unstated), the
-printed reason and its source. Given a claim that a relationship crosses or stops, it reports
-whether the claim agrees with the printed row. It checks consistency with print. It does not run
-the rule.
+`crates/tsr-canon` holds 60 rows taken from the books. Each row carries the physical form, the
+nonphysical partner where one is printed, the co-created result, a printed verdict (crosses, stops
+or unstated), the printed reason and its source. Given a claim that a relationship crosses or
+stops, it reports whether the claim agrees with the printed row. A claim may also name a co-created
+result; the checker reports whether it agrees with print, clashes with it, or Book 1 prints none.
+The partner is printed but not compared. It checks consistency with print. It does not run the
+rule.
+
+The co-created field holds the third column of Book 1's reference table (pp. 170–172), word for
+word with its page, or, for gravity, Attraction (p. 117: "Gravity reflects as Attraction"). It is
+"not printed" where Book 1 prints none for the row. 24 rows have a printed co-created result and 36
+do not. Of the 24, 18 are reference-table rows that no earlier row matched, added with an unstated
+verdict because the table prints no crosses or stops (the three property rows among them). Five are
+earlier rows whose physical form and partner are a table row's two sides, and one is gravity. One
+table row is not in the checker: the Relational formula row (`C² × M = E`, `E = m × c²`,
+co-created `C² × M = E = m × c²`), because `E = m × c²` already names another row.
 
 ## 6. Limits
 
@@ -268,5 +279,10 @@ the rule.
   readers' own.
 - Round 8 hands readers the printed reason. It shows the reason is enough once stated, not that a
   reader finds it alone.
-- The checker carries only two sides. Its rows have a physical form and a nonphysical partner, and
-  no field for the co-created result.
+- The checker's co-created field is "not printed" on 36 of its 60 rows; 28 of them are Book 3
+  physics statements. Book 1 prints a co-created result for the table's rows and for gravity, not
+  for the rest.
+- On every blind sheet the gravity statement read "Mass and energy warp space-time; that warping is
+  gravity.", so it named mass. The only round in which readers kept gravity's shape was round 8
+  (4 of 5), and round 8's sheet is the one that carried Book 1's p. 117 sentence that energy is
+  what curves space and time.
