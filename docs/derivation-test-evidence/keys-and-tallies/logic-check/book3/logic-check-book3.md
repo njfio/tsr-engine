@@ -11,7 +11,7 @@
 - **Reader A's list** (34 verdicts once repeated lines are merged): **it contradicts itself.** 5 loops come out odd, and every one of them runs through a single line: the ceiling. Reader A filed "Unreachable `c` for anything with mass ... flips upside down" as *the tie between a body's speed and the speed of light* turning. With only that line taken out, reader A's list holds (9 loops, all even). Filed the way reader B and I filed the same sentence, as the holding back itself turning, it also holds.
 - **Neither reader gave a different verdict from mine on any pair we both listed.** Reader A: 35 lines the same, 0 different. Reader B: 29 the same, 0 different.
 
-**How much this really tested.** A loop check can only catch a turn that sits in a loop. In Book 3 those turns are all about one thing: the cost of pushing mass toward `c`. The cost turns against speed, against mass, against the nearness factor `γ` and against `c`, and those four ties agree with everything else the book prints in every list that tests them (reader A's four, my two). Three turns sit in no loop in any list, so this check says nothing for or against them: not sharing a now, where strength sits, and spreading. Most of what the check confirms is keeps agreeing with keeps, which is the easy part.
+**How much this really tested.** A loop check can only catch a turn that sits in a loop. In Book 3 those turns are all about one thing: the cost of pushing mass toward `c`. The cost turns against speed, against mass, against the nearness factor `γ` and against `c`, and those four ties agree with everything else the book prints in every list that tests them (reader A's four once its ceiling line is taken out, my two). Three turns sit in no loop in any list, so this check says nothing for or against them: not sharing a now, where strength sits, and spreading. Most of what the check confirms is keeps agreeing with keeps, which is the easy part.
 
 ## What the check is
 
@@ -23,7 +23,7 @@ The check never produces a verdict from nothing. It only ties verdicts to each o
 
 1. **A frozen copy of Book 3's text**: the sixteen manuscript files, copied at 15:10 with a checksum for each. All sixteen still match. Edits made by the book thread after that time are not covered.
 2. **My list, locked first.** Every place where Book 3 says which way a physical relationship goes: 30 things, 40 verdicts (34 keeps, 6 turns). Its checksum was recorded at 15:32, before either reader was started. One of the 40 is my own inference and is marked as such (the ceiling and the rising cost are one story, from Chapter 2: "every extra slice of speed costs more energy than the last. Nothing carrying resistance ever reaches `c`."). Every run is shown with and without it.
-3. **The checker is the one used on Book 1, unchanged** (same checksum).
+3. **The checker is the one used on Book 1.** After this run its leave-one-out count was corrected: it had counted a verdict as pinned down, and as given, even when the other verdicts contradict each other and so pin down nothing. The results below were rerun with the corrected checker on the same inputs. No Result changed; only the pinned-down counts for reader A's lists and the pooled list did.
 4. **Two fresh readers**, each given only the sixteen files and the same written instructions. They did not see my list, the Book 1 results, the checker, or what the list was for. Their files were checksummed as they arrived and were not edited.
 5. **Every quote was checked against the frozen text.** Reader A: 49 of 49 found word for word on the line cited. Reader B: 35 of 35.
 6. **An independent recount.** A second script that shares no graph code with the checker recounted loops, consistency and tested turns for all seventeen runs. It matches the checker on every one.
@@ -49,10 +49,10 @@ The check never produces a verdict from nothing. It only ties verdicts to each o
 | **My list**, as locked | 34 keeps, 6 turns | 14 | Consistent | 30 of 40, all as given | 3 of 6 |
 | My list, with formula arithmetic | 38 keeps, 6 turns | 18 | Consistent | 35 of 44, all as given | 3 of 6 |
 | My list, without my one inference | 33 keeps, 6 turns | 13 | Consistent | 28 of 39, all as given | 2 of 6 |
-| **Reader A**, as written (with repeats) | 36 keeps, 13 turns | 25 | **Contradiction**, 8 odd loops | 46 of 49 | inflated by repeats |
-| Reader A, one line per pair | 27 keeps, 7 turns | 10 | **Contradiction**, 5 odd loops | 25 of 34; 24 as given, the ceiling line not | 5 of 7 |
-| Reader A, with formula arithmetic | 34 keeps, 7 turns | 17 | **Contradiction**, 6 odd loops | 34 of 41; 33 as given, the ceiling line not | 5 of 7 |
-| Reader A, on my things | 25 keeps, 7 turns | 11 | **Contradiction**, 1 odd loop | 24 of 32; 23 as given, the ceiling line not | 5 of 7 |
+| **Reader A**, as written (with repeats) | 36 keeps, 13 turns | 25 | **Contradiction**, 8 odd loops | 0 of 49; 46 cannot be tested, because the others contradict each other | inflated by repeats |
+| Reader A, one line per pair | 27 keeps, 7 turns | 10 | **Contradiction**, 5 odd loops | 1 of 34, the ceiling line, which the others require to keep; 24 cannot be tested | 5 of 7 |
+| Reader A, with formula arithmetic | 34 keeps, 7 turns | 17 | **Contradiction**, 6 odd loops | 1 of 41, the ceiling line, which the others require to keep; 33 cannot be tested | 5 of 7 |
+| Reader A, on my things | 25 keeps, 7 turns | 11 | **Contradiction**, 1 odd loop | 1 of 32, the ceiling line, which the others require to keep; 23 cannot be tested | 5 of 7 |
 | *What-if:* reader A, only the ceiling line removed | 27 keeps, 6 turns | 9 | Consistent | 24 of 33, all as given | 4 of 6 |
 | *What-if:* same, with formula arithmetic | 34 keeps, 6 turns | 16 | Consistent | 33 of 40, all as given | 4 of 6 |
 | *What-if:* reader A, the ceiling filed as the holding back | 27 keeps, 7 turns | 9 | Consistent | 24 of 34, all as given | 4 of 7 |
@@ -60,7 +60,7 @@ The check never produces a verdict from nothing. It only ties verdicts to each o
 | Reader B, one line per pair | 22 keeps, 6 turns | 4 | Consistent | 11 of 28, all as given | 0 of 6 |
 | Reader B, with formula arithmetic | 28 keeps, 6 turns | 10 | Consistent | 21 of 34, all as given | 0 of 6 |
 | Reader B, on my things | 20 keeps, 6 turns | 4 | Consistent | 10 of 26, all as given | 0 of 6 |
-| **All three pooled** on my things | 42 keeps, 11 turns | 19 | **Contradiction**, 1 odd loop (reader A's ceiling line) | 35 of 53; 34 as given | 6 of 11 |
+| **All three pooled** on my things | 42 keeps, 11 turns | 19 | **Contradiction**, 1 odd loop (reader A's ceiling line) | 1 of 53, reader A's ceiling line, which the others require to keep; 34 cannot be tested | 6 of 11 |
 | *What-if:* pooled, reader A's ceiling line removed | 42 keeps, 10 turns | 18 | Consistent | 34 of 52, all as given | 5 of 10 |
 | **Book 1 and Book 3 joined** (my lists) | 46 keeps, 8 turns | 21 | Consistent | 41 of 54, all as given | 3 of 8 |
 
@@ -97,7 +97,7 @@ Reader A's list, with the ceiling line out, gives the same picture where it over
 
 ## Where the check has force
 
-- **The cost.** In reader A's list the cost turns against speed, against `γ`, against mass and against `c`. Those four turns sit in loops with the keeps that tie speed, `γ`, mass and `c` to each other, and all four come out as given. In my list the cost turns against speed and against mass; both sit in loops and come out as given. Reader B listed the cost on one line only, against speed, so no loop passes through it there.
+- **The cost.** In reader A's list the cost turns against speed, against `γ`, against mass and against `c`. With reader A's ceiling line taken out, those four turns sit in loops with the keeps that tie speed, `γ`, mass and `c` to each other, and all four come out as given. With the ceiling line in, the rest of reader A's list contradicts itself, so the check cannot test them there. In my list the cost turns against speed and against mass; both sit in loops and come out as given. Reader B listed the cost on one line only, against speed, so no loop passes through it there.
 - **The ceiling.** In my list it sits in a loop only through my own inference. Without the inference it sits in no loop. In reader A's reading it sits in loops and fails.
 - **Not tested by any list:** not sharing a now, where strength sits, spreading. Each joins the rest of the record by one line only, so no loop passes through it. Spreading was listed by me alone.
 - **Can the check fail on this record?** Yes. Eight altered copies of my list were run at 15:35, before either reader's list came back (15:37 and 15:39), one of them a plain control with a single verdict reversed. All eight come out as contradictions. And one of the two independent lists failed for real.
@@ -137,7 +137,7 @@ All in `docs/derivation-test-evidence/keys-and-tallies/logic-check/`
 
 | File | What it is |
 |---|---|
-| `balance_check.py` | The checker, unchanged since the Book 1 run. Checksum `f853cc22…bfb5` |
+| `balance_check.py` | The checker. Its leave-one-out count was corrected after the Book 3 run, and the results here were regenerated with it. Checksum `6a1dc856…7447` (before the correction, and in the Book 1 run, `f853cc22…bfb5`) |
 | `book3/sources/` and `book3/sources.sha256` | The frozen copy of the sixteen manuscript files |
 | `book3/printed-verdicts-book3-director.json` | My list, locked 15:32. Checksum `184fdb63…3c46` |
 | `book3/reader-brief.md` | The instructions both readers got |
