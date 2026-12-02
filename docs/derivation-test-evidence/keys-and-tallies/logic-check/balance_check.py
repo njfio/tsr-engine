@@ -145,7 +145,7 @@ def report(name, things, relations, detail=True):
             print(f"  group {c}: mark A = {', '.join(g[0])}")
             print(f"  {' ' * len(f'group {c}:')} mark B = {', '.join(g[1]) if g[1] else '(none)'}")
     # leave-one-out: which verdicts can be worked out from the others?
-    bridges, derivable, mismatched = [], [], []
+    bridges, derivable, mismatched, unresolved = [], [], [], []
     for k, r in enumerate(relations):
         if not connected_without(things, relations, k):
             bridges.append(k)
@@ -153,7 +153,8 @@ def report(name, things, relations, detail=True):
         rest = relations[:k] + relations[k + 1:]
         rr = analyse(things, rest)
         if not rr["balanced"]:
-            derivable.append(k)
+            # the others contradict each other, so they fix nothing for this verdict
+            unresolved.append(k)
             continue
         want = "keeps" if rr["mark"][r["a"]] == rr["mark"][r["b"]] else "turns"
         derivable.append(k)
@@ -163,6 +164,9 @@ def report(name, things, relations, detail=True):
     print(f"               {len(derivable) - len(mismatched)} of those {len(derivable)} come out as given.")
     for k, want in mismatched:
         print(f"  the others require {want} for:", tag(relations[k]))
+    if unresolved:
+        print(f"               {len(unresolved)} verdicts sit in a loop, but the others contradict each other"
+              " without them, so this check cannot test them.")
     print(f"               {len(bridges)} verdicts sit in no loop, so this check cannot test them:")
     for k in bridges:
         print("     ", tag(relations[k]))

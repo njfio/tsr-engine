@@ -35,8 +35,9 @@ RESULT: CONTRADICTION (7 loop(s) with an odd number of turns)
       with: R17 momentum - light_speed [keeps]
       with: R18 speed - space [keeps]
       with: R4 light_speed - space [keeps]
-leave-one-out: 38 of 48 verdicts sit in a loop, so the others fix what they must be;
-               38 of those 38 come out as given.
+leave-one-out: 0 of 48 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               38 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -76,8 +77,9 @@ RESULT: CONTRADICTION (4 loop(s) with an odd number of turns)
   odd loop closed by: Ra5 moving_energy - mass [turns]
       with: R12 energy - moving_energy [keeps]
       with: R9 energy - mass [keeps]
-leave-one-out: 34 of 44 verdicts sit in a loop, so the others fix what they must be;
-               34 of those 34 come out as given.
+leave-one-out: 0 of 44 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               34 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -111,8 +113,9 @@ RESULT: CONTRADICTION (4 loop(s) with an odd number of turns)
       with: R17 momentum - light_speed [keeps]
       with: R7 energy - mass [turns]
       with: R10 energy - light_speed [keeps]
-leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
-               30 of those 30 come out as given.
+leave-one-out: 0 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -144,8 +147,9 @@ RESULT: CONTRADICTION (3 loop(s) with an odd number of turns)
       with: R2 held_short - mass [turns]
       with: R9 energy - mass [keeps]
       with: R12 energy - moving_energy [keeps]
-leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
-               30 of those 30 come out as given.
+leave-one-out: 0 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -170,9 +174,10 @@ RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
       with: R4 light_speed - space [keeps]
       with: R9 energy - mass [keeps]
       with: R10 energy - light_speed [keeps]
-leave-one-out: 29 of 39 verdicts sit in a loop, so the others fix what they must be;
-               28 of those 29 come out as given.
+leave-one-out: 1 of 39 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: Rc1 speed - mass [turns]
+               28 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -205,9 +210,10 @@ RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
       with: R6 cost_next - speed [turns]
       with: R18 speed - space [keeps]
       with: R4 light_speed - space [keeps]
-leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
-               29 of those 30 come out as given.
+leave-one-out: 1 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: R6 cost_next - speed [turns]
+               29 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -231,10 +237,11 @@ RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
       with: R38 dispersal - space [turns]
       with: R4 light_speed - space [keeps]
       with: R5 light_speed - time [keeps]
-leave-one-out: 32 of 40 verdicts sit in a loop, so the others fix what they must be;
-               30 of those 32 come out as given.
+leave-one-out: 2 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 2 come out as given.
   the others require keeps for: R38 dispersal - space [turns]
   the others require turns for: R39 dispersal - time [keeps]
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                8 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]
@@ -258,9 +265,10 @@ RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
   odd loop closed by: R23 length - gamma [keeps]
       with: R24 length - speed [keeps]
       with: R20 gamma - speed [turns]
-leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
-               29 of those 30 come out as given.
+leave-one-out: 1 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: R20 gamma - speed [turns]
+               29 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                10 verdicts sit in no loop, so this check cannot test them:
       R3 no_shared_now - space [turns]
       R30 force - acceleration [keeps]

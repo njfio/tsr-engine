@@ -87,7 +87,7 @@ These are readings I took from the print. Each was tested the other way.
 All in `docs/derivation-test-evidence/keys-and-tallies/logic-check/`
 
 - `printed-verdicts-director.json` my 31 verdicts with page and quote. Checksum `9169a6c64e8f1b493d03811fe2e38d1dc10f9243539bde34677b019cd711b292`
-- `balance_check.py` the checker. Checksum `f853cc22506e904879abecaf5fc2cf209c4275dc0eab64e2ca45a5fb7ec0bfb5`
+- `balance_check.py` the checker. Checksum `6a1dc8568980c7bcdb586118f76b32ef46753ffd570ccac2c0aa8ce153fb7447`
 - `result-director.txt` my reading and every what-if
 - `extract-A.json`, `extract-B.json` the two independent readings, with what each left out as unsure
 - `result-extract-A.txt`, `result-extract-B.txt` the checker's output on them

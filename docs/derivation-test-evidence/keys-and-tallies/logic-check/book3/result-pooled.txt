@@ -8,9 +8,10 @@ RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
       with: RD18 speed - space [keeps]
       with: RD25 interval - space [keeps]
       with: RD27 interval - light_speed [keeps]
-leave-one-out: 35 of 53 verdicts sit in a loop, so the others fix what they must be;
-               34 of those 35 come out as given.
+leave-one-out: 1 of 53 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: RA3 speed - light_speed [turns]
+               34 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                18 verdicts sit in no loop, so this check cannot test them:
       RD3 no_shared_now - space [turns]
       RD30 force - acceleration [keeps]

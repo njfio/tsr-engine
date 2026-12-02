@@ -34,8 +34,9 @@ RESULT: CONTRADICTION (8 loop(s) with an odd number of turns)
       with: spacetime_interval - light_speed_c [keeps]
       with: massive_body_speed - time_elapsed [keeps]
       with: massive_body_speed - light_speed_c [turns]
-leave-one-out: 46 of 49 verdicts sit in a loop, so the others fix what they must be;
-               46 of those 46 come out as given.
+leave-one-out: 0 of 49 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               46 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                3 verdicts sit in no loop, so this check cannot test them:
       total_energy - momentum_term_pc [keeps]
       force - acceleration [keeps]
@@ -68,9 +69,10 @@ RESULT: CONTRADICTION (5 loop(s) with an odd number of turns)
       with: RA34 spacetime_interval - light_speed_c [keeps]
       with: RA29 massive_body_speed - time_elapsed [keeps]
       with: RA3 massive_body_speed - light_speed_c [turns]
-leave-one-out: 25 of 34 verdicts sit in a loop, so the others fix what they must be;
-               24 of those 25 come out as given.
+leave-one-out: 1 of 34 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: RA3 massive_body_speed - light_speed_c [turns]
+               24 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                9 verdicts sit in no loop, so this check cannot test them:
       RA1 light_speed_c - observer_motion [keeps]
       RA12 spatial_distance_dx - simultaneity_disagreement [turns]
@@ -106,9 +108,10 @@ RESULT: CONTRADICTION (6 loop(s) with an odd number of turns)
   odd loop closed by: rest_mass - massive_body_speed [keeps]
       with: rest_mass - light_speed_c [keeps]
       with: RA3 massive_body_speed - light_speed_c [turns]
-leave-one-out: 34 of 41 verdicts sit in a loop, so the others fix what they must be;
-               33 of those 34 come out as given.
+leave-one-out: 1 of 41 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: RA3 massive_body_speed - light_speed_c [turns]
+               33 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                7 verdicts sit in no loop, so this check cannot test them:
       RA1 light_speed_c - observer_motion [keeps]
       RA12 spatial_distance_dx - simultaneity_disagreement [turns]
@@ -129,9 +132,10 @@ RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
       with: RA28 speed - space [keeps]
       with: RA32 interval - space [keeps]
       with: RA34 interval - light_speed [keeps]
-leave-one-out: 24 of 32 verdicts sit in a loop, so the others fix what they must be;
-               23 of those 24 come out as given.
+leave-one-out: 1 of 32 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
   the others require keeps for: RA3 speed - light_speed [turns]
+               23 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
                8 verdicts sit in no loop, so this check cannot test them:
       RA1 light_speed - observer [keeps]
       RA12 space - no_shared_now [turns]
