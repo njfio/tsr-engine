@@ -1,0 +1,145 @@
+extract-B.json: 31 things, 35 relations (25 keeps, 10 turns; 21 stated, 14 implied), 6 formulas, 2 conflicts, 6 unsure
+
+THINGS
+  light_speed: speed of light c [Current of Consciousness C]   -> light_speed
+  observer_motion: how the observer or the source is moving (which inertial observer measures) [every Movement]   -> observer
+  mass: mass [Movement]   -> mass
+  rest_energy: rest energy E = mc² [conscious energy C² × M]   -> energy
+  light_speed_ceiling: c as the unreachable ceiling for anything with mass [nothing a Movement expands into falls short of the Current]   -> held_short
+  speed_of_massive_object_toward_c: how near a massive object's speed gets to c [how closely aligned with the Current]   -> speed
+  energy_cost_of_pushing_mass: rising energy cost of pushing a massive object closer to c [alignment getting easier, each step costing less]   -> cost_next
+  spatial_distance: spatial distance dx between observers [no distance on the nonphysical side]   -> space
+  disagreement_on_now: moving observers disagreeing on simultaneity, no shared now [every Movement shares the Current's present]   -> no_shared_now
+  total_energy: total energy E in the energy-momentum relation [C² × M plus a Movement shifting in Vibration]   -> energy
+  momentum: momentum term pc in the energy-momentum relation   -> momentum
+  space_time_interval: space-time interval ds², null along light [null interval, zero gap]   -> interval
+  space: space [Vibration]   -> space
+  time: time [Expansion]   -> time
+  force: Newtonian force F [Frequency]   -> force
+  acceleration: acceleration [Appreciation]   -> acceleration
+  relative_speed: speed v as space over time [Vibration over Expansion]   -> speed
+  proper_time_per_journey: one moving clock's elapsed proper time along a fixed journey [Expansion Dilation, less lived time]   -> clock
+  moving_object_length: length of a fast-moving object along its line of motion [Vibrational Contraction, narrowed felt separation]   -> length
+  incoming_causes: incoming flow of past causes around an event [In From / In To]   -> None
+  outgoing_effects: outgoing flow of future effects around an event [Out Through / Out For]   -> None
+  flow_direction: direction of a flow, out or in   -> None
+  resistance: resistance [receptivity]   -> None
+  binding_strength: which flow binds strongly and which weakly [strong force and weak force / strong frequency and weak frequency]   -> binding
+  past_hardened_history: the past, hardened history that binds hardest physically [Expectation / the Future binding hardest]   -> past_future
+  momentum_at_rest_along_time: momentum of a resting body along the time direction, mc [M × C]   -> momentum
+  observer_frame: any one observer's frame or perspective [a single entity's perspective]   -> None
+  privileged_view_of_whole: a frame or perspective that is the true clock or view of the whole [Sovereignty denies it]   -> None
+  remote_action: one party's local action on a distant party's side, e.g. Bob's measurement choice [another entity's Tune or Focus]   -> far_action
+  distant_local_statistics: the other party's local results or crossing, e.g. Alice's odds [another entity's Tune or Focus]   -> local_outcome
+  holding_position_vs_free_fall: holding a position against the pull (hovering) versus falling freely [holding on versus free fall]   -> None
+
+RELATIONS
+   1 light_speed - observer_motion [keeps, stated] 01-one-speed-every-observer.md:90 quote ok | SAME as director R1
+       "One `c` for everybody keeps its shape"
+   2 light_speed - observer_motion [keeps, implied] 14-every-equation-for-the-record.md:7 quote ok | SAME as director R1
+       "Crosses. `c → C`: the Current of Consciousness is the invariant reference for every Movement"
+   3 rest_energy - mass [keeps, stated] 03-the-exchange-rate.md:61 quote ok | SAME as director R9
+       "Here, `E = mc²` is an identity: two names for one conserved energy."
+   4 rest_energy - light_speed [keeps, stated] 03-the-exchange-rate.md:61 quote ok | SAME as director R10
+       "Here, `E = mc²` is an identity: two names for one conserved energy."
+   5 total_energy - momentum [keeps, stated] 02-the-limit-that-isnt-a-wall.md:73 quote ok | SAME as director R11
+       "is an identity, so it keeps its shape once `mass` flips to `Movement`"
+   6 total_energy - mass [keeps, stated] 02-the-limit-that-isnt-a-wall.md:73 quote ok | SAME as director R9
+       "is an identity, so it keeps its shape once `mass` flips to `Movement`"
+   7 total_energy - light_speed [keeps, stated] 02-the-limit-that-isnt-a-wall.md:73 quote ok | SAME as director R10
+       "is an identity, so it keeps its shape once `mass` flips to `Movement`"
+   8 space_time_interval - time [keeps, stated] 04-light-takes-no-time.md:81 quote ok | SAME as director R26
+       "The null interval keeps its shape across the glass."
+   9 space_time_interval - space [keeps, stated] 04-light-takes-no-time.md:81 quote ok | SAME as director R25
+       "The null interval keeps its shape across the glass."
+  10 space_time_interval - light_speed [keeps, stated] 04-light-takes-no-time.md:81 quote ok | SAME as director R27
+       "The null interval keeps its shape across the glass."
+  11 space - time [keeps, implied] 04-light-takes-no-time.md:93 quote ok | pair not in director's list (space - time)
+       "at the Current's front edge every Expansion becomes Vibration with nothing in the way"
+  12 force - mass [keeps, implied] 14-every-equation-for-the-record.md:16 quote ok | SAME as director R29
+       "Crosses. `Frequency = Movement × Appreciation`"
+  13 force - acceleration [keeps, implied] 14-every-equation-for-the-record.md:16 quote ok | SAME as director R30
+       "Crosses. `Frequency = Movement × Appreciation`"
+  14 relative_speed - space [keeps, stated] 08-expansion-dilation-vibrational-contraction.md:84 quote ok | SAME as director R18
+       "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion"
+  15 relative_speed - time [keeps, stated] 08-expansion-dilation-vibrational-contraction.md:84 quote ok | SAME as director R19
+       "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion"
+  16 proper_time_per_journey - relative_speed [keeps, implied] 08-expansion-dilation-vibrational-contraction.md:74 quote ok | SAME as director R22
+       "closer to `C` (lower physical resistance), *less* lived time and narrowed felt separation stand between wanting and the next visible step"
+  17 proper_time_per_journey - relative_speed [keeps, implied] 14-every-equation-for-the-record.md:18 quote ok | SAME as director R22
+       "Crosses as Expansion Dilation, the relationship without the number"
+  18 moving_object_length - relative_speed [keeps, implied] 08-expansion-dilation-vibrational-contraction.md:103 quote ok | SAME as director R24
+       "As alignment deepens and physical resistance eases, the felt separation between what is wanted and its showing up in your life narrows."
+  19 moving_object_length - relative_speed [keeps, implied] 14-every-equation-for-the-record.md:19 quote ok | SAME as director R24
+       "Crosses as Vibrational Contraction, the relationship without the number"
+  20 incoming_causes - outgoing_effects [keeps, stated] 05-the-cone-of-the-possible.md:75 quote ok | thing not in director's list
+       "keeps the organization of incoming and outgoing flows while dropping every spatial wall"
+  21 flow_direction - resistance [keeps, stated] 05-the-cone-of-the-possible.md:95 quote ok | thing not in director's list
+       "Direction reflects across because *out* and *in* don't depend on resistance"
+  22 binding_strength - resistance [turns, stated] 05-the-cone-of-the-possible.md:99 quote ok | thing not in director's list
+       "Flip resistance to receptivity across the mirror, and strength lands on the opposite corner."
+  23 past_hardened_history - binding_strength [turns, stated] 05-the-cone-of-the-possible.md:62 quote ok | SAME as director R37
+       "Where strength sits flips too. Instead of the Past binding hardest, what binds hardest is the Future."
+  24 spatial_distance - disagreement_on_now [turns, stated] 14-every-equation-for-the-record.md:8 quote ok | SAME as director R3
+       "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present"
+  25 spatial_distance - disagreement_on_now [turns, implied] 01-one-speed-every-observer.md:92 quote ok | SAME as director R3
+       "Drop distance on the nonphysical side, and that split folds right back into a shared present."
+  26 mass - light_speed_ceiling [turns, stated] 01-one-speed-every-observer.md:91 quote ok | SAME as director R2
+       "so that one flips upside down"
+  27 mass - light_speed_ceiling [turns, stated] 02-the-limit-that-isnt-a-wall.md:91 quote ok | SAME as director R2
+       "Inverted, nothing a Movement expands into can ever fall short of the Current."
+  28 speed_of_massive_object_toward_c - energy_cost_of_pushing_mass [turns, stated] 02-the-limit-that-isnt-a-wall.md:83 quote ok | SAME as director R6
+       "Flipped across the mirror, the closer you align with the Current, the more receptive you become"
+  29 speed_of_massive_object_toward_c - energy_cost_of_pushing_mass [turns, stated] 02-the-limit-that-isnt-a-wall.md:71 quote ok | SAME as director R6
+       "What flips first is the rising energy cost of pushing mass closer to `c`"
+  30 speed_of_massive_object_toward_c - energy_cost_of_pushing_mass [turns, stated] 14-every-equation-for-the-record.md:9 quote ok | SAME as director R6
+       "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops"
+  31 momentum_at_rest_along_time - mass [keeps, implied] 03-the-exchange-rate.md:105 quote ok | SAME as director R15
+       "the reflection of `mc` from above, a resting body's momentum along the time direction"
+  32 momentum_at_rest_along_time - light_speed [keeps, implied] 03-the-exchange-rate.md:105 quote ok | SAME as director R17
+       "the reflection of `mc` from above, a resting body's momentum along the time direction"
+  33 observer_frame - privileged_view_of_whole [keeps, implied] 08-expansion-dilation-vibrational-contraction.md:109 quote ok | thing not in director's list
+       "across the mirror, no single entity's perspective is the view of the whole"
+  34 remote_action - distant_local_statistics [keeps, implied] 11-entanglement-sends-no-signal.md:72 quote ok | SAME as director R40
+       "Both sides refuse remote control on their own grounds."
+  35 acceleration - holding_position_vs_free_fall [turns, implied] 09-the-horizon.md:91 quote ok | thing not in director's list
+       "across the mirror, Appreciation runs low while you hold on and full in free fall"
+
+quotes not found verbatim: 0 of 35
+pair by pair against the director's list: same 29, different 0, pair not in director's list 1, thing not in director's list 5
+director verdicts this reader also listed: 20 of 40: [1, 2, 3, 6, 9, 10, 11, 15, 17, 18, 19, 22, 24, 25, 26, 27, 29, 30, 37, 40]
+director verdicts this reader did not list: [4, 5, 7, 8, 12, 13, 14, 16, 20, 21, 23, 28, 31, 32, 33, 34, 35, 36, 38, 39]
+
+FORMULAS
+  rest_energy <- ['mass', 'light_speed'] [keeps] 03-the-exchange-rate.md:61
+  total_energy <- ['momentum', 'mass', 'light_speed'] [keeps] 02-the-limit-that-isnt-a-wall.md:73
+  space_time_interval <- ['time', 'space', 'light_speed'] [keeps] 04-light-takes-no-time.md:81
+  force <- ['mass', 'acceleration'] [keeps] 14-every-equation-for-the-record.md:16
+  relative_speed <- ['space', 'time'] [keeps] 08-expansion-dilation-vibrational-contraction.md:84
+  momentum_at_rest_along_time <- ['mass', 'light_speed'] [keeps] 03-the-exchange-rate.md:105
+
+CONFLICTS
+  WHAT: Physical entropy (one-way spreading of correlations, dispersal) versus its nonphysical partner, culmination (gathering): same relationship or inverse?
+  WHY: Dispersing versus gathering and 'the inverse' read as a turn, while 'one relationship seen from both sides' and 'face of' read as keeping one thing. The book does not say which one entropy-to-culmination is.
+     11-entanglement-sends-no-signal.md:64 [ok] "Flip resistant, limited, and radiating across `E` to receptive, limitless, and collecting, and the inverse is already on the table: Realization"
+     11-entanglement-sends-no-signal.md:68 [ok] "Across the mirror there is no distance, so that accumulating relation cannot disperse. It gathers."
+     11-entanglement-sends-no-signal.md:68 [ok] "Time's one direction and expansion's one direction are one relationship seen from both sides"
+     14-every-equation-for-the-record.md:27 [ok] "culmination is the nonphysical face of thermodynamic entropy"
+  WHAT: Momentum as a function of speed: p = mv reflects as Movement times (Vibration over Expansion), but p = γmv is listed in the rising cost that crosses as the inverse
+  WHY: Both are momentum depending on speed. File 14 puts p = γ m v in the inverse family (row lists E = γ m c², K, and p = γ m v), while Chapter 3 gives p = m v a shape-keeping reflection. It is not stated that the γ makes them different relationships.
+     03-the-exchange-rate.md:108 [ok] "Everyday momentum through space (`p = m × v`) reflects as what a Movement carries through its own continuum:"
+     14-every-equation-for-the-record.md:9 [ok] "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops"
+
+UNSURE
+  08-expansion-dilation-vibrational-contraction.md:84 [ok] "`γ` by itself never flips."
+     WHY: Says the Lorentz factor does not flip by itself, but it is not clear which two things this is a verdict about; the sentence goes on to say what changes is what sets the nearness.
+  06-slow-light-same-c.md:61 [ok] "Opposition flips to receptivity, while the lag stays physical as Expansion Dilation"
+     WHY: Flips is said of opposition becoming receptivity (a term-level flip), not of a relationship between two named physical things; the lag stays physical.
+  14-every-equation-for-the-record.md:14 [ok] "The broad relationship reaches the mirror."
+     WHY: Relation v_p = c/n: says the relationship reaches the mirror but not whether it keeps or turns; n has no partner and 'c invariant, only receptivity differs' is not a verdict on two things.
+  11-entanglement-sends-no-signal.md:64 [ok] "Flip resistant, limited, and radiating across `E` to receptive, limitless, and collecting, and the inverse is already on the table: Realization"
+     WHY: Says Realization is the inverse of Actualization, but as a flip of the two sides' conditions, not of a stated relationship between two physical things.
+  01-one-speed-every-observer.md:80 [ok] "Flip that across the mirror, and the nonphysical side is limitless, receptive, and collecting."
+     WHY: Term-level flip of limited/resistant/radiating to limitless/receptive/collecting, not a relationship between two things.
+  14-every-equation-for-the-record.md:10 [ok] "A Movement shifting in Vibration reflects kinetic energy"
+     WHY: Crosses as a relationship, but it maps kinetic energy to a term and does not say whether the direction of a relationship keeps or turns.

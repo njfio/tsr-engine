@@ -1,0 +1,55 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+Below is one rule, quoted exactly from a book. ('Movement' is the author's word for the nonphysical reflection of mass.)
+
+RULE
+The main difference between the physical and the nonphysical is resistance. That's the rule, or the start of it. Physics already measures resistance to a change in motion. It calls it mass. So you take the world Einstein described and reflect it: keep each relationship, and flip the condition. Resistant becomes receptive, limited becomes limitless, radiating becomes collecting. What comes out the other side is the nonphysical version. Every term reflects; that part always happens. What you have to know is whether the relationship keeps its shape or turns around. If it depends on resistance, or on the distance resistance makes, so that more mass or more separation means more of something, flipping resistant to receptive turns it around: more Movement means less of that thing, or it gets easier instead of harder. If it's an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape. That's the one rule.
+
+TASK
+For each physical statement below, apply the rule exactly as it is written and decide what happens to the relationship when it is reflected to the nonphysical side:
+- KEEPS: the rule says the relationship keeps its shape.
+- TURNS: the rule says the relationship turns around.
+
+Do not guess what the author would like. Use your own knowledge of the physics and the words of the rule, nothing else. You must choose KEEPS or TURNS for every statement, whichever the words of the rule support better. If the rule leaves you in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+23. For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a greater orbital speed.
+31. For a light body in a circular orbit around a heavy body, with both masses held fixed, a weaker gravitational force between them goes with a longer orbital period.
+15. For a fixed amount of work done, a larger steady net force goes with a shorter distance moved along its direction.
+22. For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a lower orbital speed.
+13. For a fixed distance moved along the direction of a steady net force, a larger net force goes with more work done on the body.
+4. For a fixed speed, a larger mass goes with more kinetic energy.
+14. For a fixed steady net force, a greater distance moved along its direction goes with more work done on the body.
+7. For a fixed volume, a larger mass goes with a greater density.
+25. At a fixed distance from an attracting body, a larger mass of that body goes with a stronger gravitational field strength.
+12. For a fixed steady speed, a longer time of travel goes with a greater distance covered.
+28. For any body, with the speed of light taken as the same throughout, more mass goes with more rest energy.
+6. For a fixed kinetic energy, a larger mass goes with a lower speed.
+19. For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a longer orbital period.
+33. For bodies of the same volume given the same acceleration, a greater density goes with a larger net force.
+9. For a fixed density, a larger volume goes with a larger mass.
+3. For a fixed acceleration, a larger mass goes with a larger net force.
+21. For a light body in a circular orbit around a heavy body, with the orbital period held fixed, a larger mass of the heavy body goes with a larger orbit radius.
+30. At a fixed distance from the centre of an attracting body, a stronger gravitational field strength there goes with a greater circular orbital speed at that distance.
+34. For a body of fixed mass moved through a fixed distance along the direction of a steady net force, a larger acceleration goes with more work done on it.
+2. For a fixed net force, a larger mass goes with a smaller acceleration.
+26. For an attracting body of fixed mass, a greater distance from it goes with a weaker gravitational field strength.
+16. With the other body's mass held fixed, and the separation held fixed, a larger mass of one body goes with a stronger gravitational force between the two bodies.
+10. For a fixed time of travel, a greater distance covered goes with a greater steady speed.
+32. For a body of fixed mass moving at steady speed for a fixed time, a greater distance covered goes with more kinetic energy.
+27. For a fixed gravitational field strength, a larger mass of the attracting body goes with a greater distance from it.
+18. With the other body's mass held fixed, and the gravitational force held fixed, a larger mass of one body goes with a larger separation between the bodies.
+8. For a fixed mass, a larger volume goes with a lower density.
+17. With both bodies' masses held fixed, a larger separation between the bodies goes with a weaker gravitational force between them.
+5. For a fixed mass, a greater speed goes with more kinetic energy.
+29. For a light body in a circular orbit around a heavy body of fixed mass, a longer orbital period goes with a lower orbital speed.
+24. For a light body in a circular orbit around a heavy body, with the orbital speed held fixed, a larger mass of the heavy body goes with a larger orbit radius.
+1. For a fixed mass, a larger net force on a body goes with a larger acceleration of that body.
+20. For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a shorter orbital period.
+11. For a fixed distance covered, a longer time of travel goes with a lower steady speed.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+NUMBER | KEEPS or TURNS | SURE or UNSURE | your reason in under 20 words

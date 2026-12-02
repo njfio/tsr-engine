@@ -1,0 +1,11 @@
+{
+ "note": "Ids whose relation in blind.json is a reading of mass = density x volume or force = mass x acceleration (Book 1 p. 20, named in print). Selected by program: the final equation of the marker's relation field (after the last \", so \" when the marker combined relations, else after the last \" — \") is one of: F = ma, V = m/ρ, a = F/m, m = F/a, m = ρV, ρ = m/V. A statement whose relation combines one of these with another relation into a different equation is not a reading of either alone and is not listed.",
+ "ids": [
+  "c14-01",
+  "c14-02",
+  "c14-03",
+  "c14-07",
+  "c14-08",
+  "c14-09"
+ ]
+}

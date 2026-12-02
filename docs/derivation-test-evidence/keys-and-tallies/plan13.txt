@@ -1,0 +1,93 @@
+BLIND ROUND 13: THE 24 CHAIN-BUILT STATEMENTS, WITH NO ANSWER KEY
+Written 2026-12-01, before any reader has seen a round 13 sheet. Nothing here is changed after the readers run.
+
+WHY THIS ROUND
+The owner said the 30 statements of round 12 were loaded with body geometry and that the test needs
+statements that cross the mirror and form tight logical loops. He also said he cannot mark physics
+statements: his part is the equation and the rule. So this round has no author key and asks nothing of him.
+
+THE STATEMENTS
+The 24 statements in the checker's file data/chain13/statements.json (tsr-engine, commit 332414a),
+ids c13-01 to c13-24, text copied by program. On the sheets they are numbered 1 to 24, number n being c13-n.
+Their physics-only columns (two quantities, direct or inverse, chain links) are in data/chain13/blind.json
+(commit ed717c0), written by a reader of physics who had neither the book nor the rule.
+
+THE READERS
+Three groups of five, 15 readers, each a fresh Sonnet run that reads one sheet and nothing else,
+with the same briefing as round 12.
+  N  no rule. The round 12 no-rule sheet, word for word, with only the statements block replaced.
+  R  the rule paragraph (Book 1 p. 20). The round 12 rule sheet, word for word, same replacement.
+  T  the rule paragraph plus the six passages on the three parts. The round 12 three-parts sheet, same replacement.
+Statement order is shuffled per reader with seed 20261201 + reader number, the same order across the three groups.
+N is the control for R and T. No count from R or T is reported without the count from N beside it.
+
+WHAT IS COUNTED
+A. Statement by statement (as in round 12)
+ A1. Each group's split on each statement. "Settled" means at least 4 of 5 give the same answer.
+ A2. R against N, T against N, T against R: statements settled in one and open in the other (gains, losses),
+     settled the same in both, settled opposite, open in both. A gain or loss count is "clear" only when
+     the chance of that many or more out of gains plus losses by coin is 0.05 or less.
+ A3. Pairs of readers agreeing, per group, beside 1,000 shuffles of each reader's own answers (seed 20261201).
+ A4. Each group's settled answers against five plain patterns, all worked out from the blind file alone:
+       P1 keeps for everything
+       P2 turns for everything
+       P3 direct keeps, inverse turns
+       P4 mass turns, no mass keeps (statements 1, 2, 6, 7, 22 turn)
+       P5 mass or separation turns (statements 1, 2, 6, 7, 22 and 8 turn)
+     If a rule group's settled answers match a plain pattern on all but three or fewer statements,
+     the report's first line says the round cannot tell the rule from that pattern.
+ A5. Group T: the first-step answer (RESISTANCE, IDENTITY, ENERGY, NONE) beside the verdict.
+
+B. The loops (new in this round)
+ Each reader's answers are saved as one answer file (c13-nn to keeps or turns) and run through
+ tsr-canon chain --answers. So are each group's settled answers as one file (open statements marked none),
+ and each of the five plain patterns as one file. From the checker's printout, for both name versions
+ (names as given; distance and energy split by sense):
+ B1. Does the file fit one sign per term: yes or no. (A statement between two quantities turns exactly when
+     the two quantities sit on different sides. That is what makes every loop hold an even number of turns.)
+ B2. The fewest answers that would have to change for it to fit.
+ B3. How many of the 8 chain triples compose.
+ B4. The three pairs of quantities joined by two statements (17 and 18; 8 and 15; 14 and 16):
+     does the reader give both statements of a pair the same answer.
+ B5. Each of B1 to B3 beside the checker's 1,000 shuffles of that file's own answers, and beside the exact
+     share of markings that fit: 512 of 16,777,216 with names as given, 1,024 of 16,777,216 with names split.
+ B6. R against N and T against N on B2: the mean fewest-to-change of the five readers in each group.
+     The difference is "clear" only if, among all 252 ways of dealing the ten readers into two fives,
+     12 or fewer give a difference at least as large either way.
+ B7. For every file that fits: which quantities end up on the turned side.
+
+KNOWN BEFORE THE RUN, SO IT CANNOT BE CLAIMED AFTERWARDS
+ - P1 and P4 fit one sign per term by construction (P1: nothing is turned; P4: only mass is turned).
+   Any answer that depends only on which quantities a statement names, one side per quantity, fits by construction.
+   A reader file that fits and is within three statements of P1, P4 or P5 says no more than that pattern.
+ - The model as built has no identity-or-definition marks on these 24 (the blind file marks none). The printed
+   rule has an identity clause ("even with mass in it"). A reader who keeps a definition with mass in it and
+   turns another statement with mass in it gives mass two sides, which is a misfit in the model as built.
+   So a misfit is a mismatch between the answers and one sign per term as built. It does not say which is at fault.
+
+WHAT EACH OUTCOME WILL BE TAKEN TO MEAN (fixed now)
+ 1. R and N settle on the same answers nearly everywhere, and fit or misfit the loops alike:
+    "On these statements a reader of physics says the same thing with or without the rule, and their answers
+    hang together around the loops equally well. The set did not show the rule doing work."
+ 2. R settles on answers N does not give, and R's readers agree with each other:
+    "The printed rule changes what a stranger answers and strangers apply it alike", for the statements listed and no others.
+ 3. R's files fit the loops (or need clearly fewer changes than N's), and R's settled file is more than three
+    statements from every plain pattern:
+    "With the rule, strangers' answers hang together around every loop in this set, as if each quantity had one side,
+    and no plain pattern accounts for it." This is the model's one-sign-per-term law holding on readers' answers.
+    It shows the answers are consistent with each other. It does not show they are right.
+ 4. R's files do not fit, or need as many changes as N's or more:
+    "With the rule as printed, strangers' answers on these statements do not hang together around the loops as the
+    model is built." The statements that would have to change are listed with the readers' reasons. The count cannot
+    tell whether the rule's words pull two ways there or the model as built is not what the rule says.
+ 5. T against R is read the same way, as whether the three parts add anything to the rule paragraph.
+ Outcomes can mix; each is reported for the statements or files it applies to.
+
+WHAT THIS ROUND CANNOT SHOW
+ - That any answer is right. There is no key.
+ - Five readers in a group are five runs of one model and are close to copies of each other.
+ - The number of odd loops depends on the checker's choice of spanning tree; whether a file fits, and the fewest
+   answers to change, do not.
+ - 24 statements of school mechanics. Nothing here reaches quantum mechanics, gravity's shape, or the middle column.
+
+NO FORECAST IS RECORDED.

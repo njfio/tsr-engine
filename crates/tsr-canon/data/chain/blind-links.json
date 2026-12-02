@@ -1,0 +1,300 @@
+{
+ "rows": [
+  {
+   "id": "b3-table-01",
+   "kind": "relationship",
+   "terms": [
+    "speed of light (c)",
+    "relative velocity of observers (v)"
+   ],
+   "form": "invariance",
+   "form_note": "The measured speed of light is the same for every inertial observer, which forces the relativistic velocity-addition rule.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 1 and 3; Griffiths, Introduction to Electrodynamics, §12.1"
+  },
+  {
+   "id": "b3-table-02",
+   "kind": "relationship",
+   "terms": [
+    "time separation of events (Δt)",
+    "spatial separation of events (Δx)",
+    "relative velocity of observers (v)"
+   ],
+   "form": "other",
+   "form_note": "Simultaneity is frame dependent; the time difference between distant events changes with relative velocity.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 2 and 3; Griffiths, Introduction to Electrodynamics, §12.1.3"
+  },
+  {
+   "id": "b3-table-03",
+   "kind": "relationship",
+   "terms": [
+    "energy (E)",
+    "speed (v)",
+    "speed of light (c)"
+   ],
+   "form": "monotone",
+   "form_note": "More speed gives more energy, with E growing without bound as v approaches c.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7; Griffiths, Introduction to Electrodynamics, §12.3"
+  },
+  {
+   "id": "b3-table-04",
+   "kind": "relationship",
+   "terms": [
+    "energy (E)",
+    "momentum (p)",
+    "rest mass (m)"
+   ],
+   "form": "other",
+   "form_note": "Energy-momentum relation E^2 = (pc)^2 + (mc^2)^2, an equality among the three quantities.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7; Griffiths, Introduction to Electrodynamics, §12.3.1"
+  },
+  {
+   "id": "b3-table-05",
+   "kind": "relationship",
+   "terms": [
+    "rest energy (E0)",
+    "rest mass (m)",
+    "speed of light (c)"
+   ],
+   "form": "monotone",
+   "form_note": "More rest mass gives proportionally more rest energy, with factor c^2.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7; Griffiths, Introduction to Electrodynamics, §12.3.1"
+  },
+  {
+   "id": "b3-table-06",
+   "kind": "term",
+   "terms": [
+    "proper time (τ)"
+   ],
+   "form": "limit",
+   "form_note": "Proper time along a light ray (null interval) is zero; a limiting case of massive-particle worldlines as v approaches c.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 1 and 3"
+  },
+  {
+   "id": "b3-table-07",
+   "kind": "relationship",
+   "terms": [
+    "time separation of events (Δt)",
+    "spatial separation of events (Δx)",
+    "spacetime interval (s)"
+   ],
+   "form": "classification",
+   "form_note": "Classifies event pairs as timelike, lightlike or spacelike by the sign of the interval, which fixes causal order.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 1 and 2; Griffiths, Introduction to Electrodynamics, §12.1.4"
+  },
+  {
+   "id": "b3-table-08",
+   "kind": "relationship",
+   "terms": [
+    "refractive index (n)",
+    "phase speed of light in a medium (v)",
+    "speed of light in vacuum (c)"
+   ],
+   "form": "monotone",
+   "form_note": "Higher refractive index gives lower speed of light in the medium (v = c/n), while vacuum c is unchanged.",
+   "reference": "Griffiths, Introduction to Electrodynamics, §9.3; Hecht, Optics, ch. 3"
+  },
+  {
+   "id": "b3-table-09",
+   "kind": "relationship",
+   "terms": [
+    "wave amplitude (ψ)",
+    "wave speed (v)",
+    "frequency (ω)",
+    "wavenumber (k)"
+   ],
+   "form": "other",
+   "form_note": "The wave equation and dispersion relation describe propagation in a medium; the statement is very general.",
+   "reference": "Griffiths, Introduction to Electrodynamics, ch. 9"
+  },
+  {
+   "id": "b3-table-10",
+   "kind": "term",
+   "terms": [
+    "force (F)"
+   ],
+   "form": "other",
+   "form_note": "Names and measures a single quantity, force (F = dp/dt).",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7; Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5"
+  },
+  {
+   "id": "b3-table-11",
+   "kind": "relationship",
+   "terms": [
+    "frequency (f)",
+    "relative velocity of source and observer (v)"
+   ],
+   "form": "other",
+   "form_note": "The Doppler shift changes observed frequency with relative motion (approach raises it, recession lowers it); I class it as other since the statement is two-part.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 4; Griffiths, Introduction to Electrodynamics, §12.1"
+  },
+  {
+   "id": "b3-table-12",
+   "kind": "relationship",
+   "terms": [
+    "proper time (τ)",
+    "coordinate time (t)",
+    "relative velocity (v)"
+   ],
+   "form": "monotone",
+   "form_note": "More relative speed gives less proper time elapsed on the moving clock.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 1 and 3; Griffiths, Introduction to Electrodynamics, §12.1.3"
+  },
+  {
+   "id": "b3-table-13",
+   "kind": "relationship",
+   "terms": [
+    "length along motion (L)",
+    "proper length (L0)",
+    "relative velocity (v)"
+   ],
+   "form": "monotone",
+   "form_note": "More relative speed gives a shorter measured length along the line of motion.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 3; Griffiths, Introduction to Electrodynamics, §12.1.3"
+  },
+  {
+   "id": "b3-table-14",
+   "kind": "relationship",
+   "terms": [
+    "time interval on clock 1 (Δt1)",
+    "time interval on clock 2 (Δt2)",
+    "separation of the clocks (d)"
+   ],
+   "form": "other",
+   "form_note": "UNSURE: the statement is vague. I read it as the same physical law (time dilation or synchronization) applied to two separated clocks.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 2 and 3"
+  },
+  {
+   "id": "b3-table-15",
+   "kind": "relationship",
+   "terms": [
+    "gravitational acceleration (g)",
+    "apparent weight (W)"
+   ],
+   "form": "other",
+   "form_note": "Equivalence principle: free fall is locally weightless and a hovering body feels weight like an accelerated one.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 5; Hartle, Gravity, ch. 5 and 6"
+  },
+  {
+   "id": "b3-table-16",
+   "kind": "relationship",
+   "terms": [
+    "horizon radius (r_s)",
+    "mass (M)",
+    "escape velocity (v_esc)",
+    "gravitational redshift (z)",
+    "Hawking temperature (T_H)"
+   ],
+   "form": "other",
+   "form_note": "A bundle of black-hole properties, each depending on mass M; no single monotone claim is stated.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 6; Hartle, Gravity, ch. 12 and 26"
+  },
+  {
+   "id": "b3-table-17",
+   "kind": "term",
+   "terms": [
+    "vacuum state (|0>)"
+   ],
+   "form": "classification",
+   "form_note": "Names the vacuum: what remains with zero particles, with c and the ground state still defined.",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, ch. 2; Peskin & Schroeder, An Introduction to Quantum Field Theory, ch. 2"
+  },
+  {
+   "id": "b3-table-18",
+   "kind": "term",
+   "terms": [
+    "zero-point energy (E0)"
+   ],
+   "form": "other",
+   "form_note": "Names the ground-state energy of a field, E0 = (1/2)ħω per mode.",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, §2.3; Peskin & Schroeder, ch. 2"
+  },
+  {
+   "id": "b3-table-19",
+   "kind": "relationship",
+   "terms": [
+    "electric charge (q)",
+    "radiation of fields",
+    "Pauli exclusion (fermion statistics)"
+   ],
+   "form": "other",
+   "form_note": "A composite statement about neutral bound charges and exclusion building solid matter; the exact relation is unclear.",
+   "reference": "Griffiths, Introduction to Electrodynamics, ch. 10 and 11; Griffiths, Introduction to Quantum Mechanics, §5.1 and §5.3"
+  },
+  {
+   "id": "b3-table-20",
+   "kind": "relationship",
+   "terms": [
+    "measurement outcomes at lab A",
+    "operation on particle B"
+   ],
+   "form": "invariance",
+   "form_note": "No-signalling: local operations on one particle of an entangled pair leave the other lab's statistics unchanged.",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, §12.2 and ch. 12"
+  },
+  {
+   "id": "b3-table-21",
+   "kind": "relationship",
+   "terms": [
+    "quantum state (ψ)",
+    "time (t)",
+    "measurement outcome probability (P)"
+   ],
+   "form": "other",
+   "form_note": "Unitary evolution, Born-rule collapse and decoherence; a three-part statement of the quantum measurement picture.",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, §1.2, §3.4 and ch. 12"
+  },
+  {
+   "id": "b3-table-22",
+   "kind": "relationship",
+   "terms": [
+    "correlation between measurements (E(a,b))",
+    "measurement settings (a,b)"
+   ],
+   "form": "other",
+   "form_note": "Bell-inequality violations: correlations exceed any local hidden-variable bound.",
+   "reference": "Griffiths, Introduction to Quantum Mechanics, §12.2"
+  }
+ ],
+ "links": [
+  {
+   "kind": "adds",
+   "a": "b3-table-04",
+   "c": "b3-table-05",
+   "extra": "zero momentum (p = 0), i.e. the body's rest frame",
+   "why": "Setting p = 0 in E^2 = (pc)^2 + (mc^2)^2 gives E = mc^2. Needs the extra condition; it is not a mere rearrangement.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7"
+  },
+  {
+   "kind": "adds",
+   "a": "b3-table-04",
+   "c": "b3-table-03",
+   "extra": "a nonzero rest mass, and the relation between momentum and velocity (p = γmv)",
+   "why": "With p = γmv and nonzero m, E = γmc^2 diverges as v approaches c. Without the velocity-momentum relation, row 04 alone does not mention v.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 7"
+  },
+  {
+   "kind": "adds",
+   "a": "b3-table-01",
+   "c": "b3-table-12",
+   "extra": "the geometry of a light clock, with transverse lengths unchanged by relative motion",
+   "why": "Invariant c plus a light-clock geometry gives the moving clock's tick longer by gamma.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 3; Griffiths, Introduction to Electrodynamics, §12.1.3"
+  },
+  {
+   "kind": "adds",
+   "a": "b3-table-12",
+   "c": "b3-table-13",
+   "extra": "the definition of length as speed times elapsed time, and the relative speed (v)",
+   "why": "Length contraction follows from time dilation once a rod's length is defined by the time it takes to pass; this is the textbook derivation, though it also uses velocity in the two frames.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 3"
+  },
+  {
+   "kind": "adds",
+   "a": "b3-table-01",
+   "c": "b3-table-07",
+   "extra": "the spacetime interval between the two events, and causality (no signal faster than c)",
+   "why": "Invariant c makes the interval invariant, which fixes the light-cone sorting of event pairs.",
+   "reference": "Taylor & Wheeler, Spacetime Physics, ch. 1 and 2"
+  }
+ ]
+}

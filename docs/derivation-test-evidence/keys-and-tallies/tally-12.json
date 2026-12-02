@@ -1,0 +1,3221 @@
+{
+ "written_by": "tally12.py",
+ "plan": "plan12-addendum-3.txt",
+ "seed": 20261201,
+ "problems": [],
+ "readable_lines": {
+  "blind12n/reader1": 30,
+  "blind12n/reader2": 30,
+  "blind12n/reader3": 30,
+  "blind12n/reader4": 30,
+  "blind12n/reader5": 30,
+  "blind12r/reader1": 30,
+  "blind12r/reader2": 30,
+  "blind12r/reader3": 30,
+  "blind12r/reader4": 30,
+  "blind12r/reader5": 30,
+  "blind12t/reader1": 30,
+  "blind12t/reader2": 30,
+  "blind12t/reader3": 30,
+  "blind12t/reader4": 30,
+  "blind12t/reader5": 30,
+  "blind12g/reader1": 30,
+  "blind12g/reader2": 30,
+  "blind12g/reader3": 30,
+  "blind12g/reader4": 30,
+  "blind12g/reader5": 30,
+  "blind12h/reader1": 30,
+  "blind12h/reader2": 30,
+  "blind12h/reader3": 30,
+  "blind12h/reader4": 30,
+  "blind12h/reader5": 30
+ },
+ "splits": {
+  "blind12n": {
+   "1": {
+    "KEEPS": 1,
+    "TURNS": 4
+   },
+   "2": {
+    "TURNS": 5
+   },
+   "3": {
+    "KEEPS": 5
+   },
+   "4": {
+    "KEEPS": 5
+   },
+   "5": {
+    "KEEPS": 5
+   },
+   "6": {
+    "TURNS": 5
+   },
+   "7": {
+    "KEEPS": 5
+   },
+   "8": {
+    "TURNS": 5
+   },
+   "9": {
+    "TURNS": 4,
+    "KEEPS": 1
+   },
+   "10": {
+    "KEEPS": 5
+   },
+   "11": {
+    "KEEPS": 5
+   },
+   "12": {
+    "KEEPS": 5
+   },
+   "13": {
+    "TURNS": 5
+   },
+   "14": {
+    "KEEPS": 5
+   },
+   "15": {
+    "TURNS": 5
+   },
+   "16": {
+    "KEEPS": 5
+   },
+   "17": {
+    "KEEPS": 5
+   },
+   "18": {
+    "KEEPS": 5
+   },
+   "19": {
+    "KEEPS": 5
+   },
+   "20": {
+    "KEEPS": 5
+   },
+   "21": {
+    "TURNS": 5
+   },
+   "22": {
+    "KEEPS": 5
+   },
+   "23": {
+    "TURNS": 5
+   },
+   "24": {
+    "TURNS": 5
+   },
+   "25": {
+    "KEEPS": 5
+   },
+   "26": {
+    "KEEPS": 5
+   },
+   "27": {
+    "KEEPS": 5
+   },
+   "28": {
+    "KEEPS": 5
+   },
+   "29": {
+    "KEEPS": 5
+   },
+   "30": {
+    "KEEPS": 5
+   }
+  },
+  "blind12r": {
+   "1": {
+    "KEEPS": 4,
+    "TURNS": 1
+   },
+   "2": {
+    "TURNS": 5
+   },
+   "3": {
+    "KEEPS": 5
+   },
+   "4": {
+    "KEEPS": 5
+   },
+   "5": {
+    "KEEPS": 5
+   },
+   "6": {
+    "TURNS": 1,
+    "KEEPS": 4
+   },
+   "7": {
+    "KEEPS": 5
+   },
+   "8": {
+    "TURNS": 5
+   },
+   "9": {
+    "KEEPS": 5
+   },
+   "10": {
+    "KEEPS": 5
+   },
+   "11": {
+    "KEEPS": 5
+   },
+   "12": {
+    "KEEPS": 5
+   },
+   "13": {
+    "TURNS": 4,
+    "KEEPS": 1
+   },
+   "14": {
+    "KEEPS": 5
+   },
+   "15": {
+    "TURNS": 5
+   },
+   "16": {
+    "KEEPS": 5
+   },
+   "17": {
+    "KEEPS": 5
+   },
+   "18": {
+    "KEEPS": 5
+   },
+   "19": {
+    "KEEPS": 5
+   },
+   "20": {
+    "KEEPS": 5
+   },
+   "21": {
+    "TURNS": 5
+   },
+   "22": {
+    "KEEPS": 5
+   },
+   "23": {
+    "TURNS": 5
+   },
+   "24": {
+    "TURNS": 5
+   },
+   "25": {
+    "KEEPS": 5
+   },
+   "26": {
+    "KEEPS": 5
+   },
+   "27": {
+    "KEEPS": 5
+   },
+   "28": {
+    "KEEPS": 5
+   },
+   "29": {
+    "KEEPS": 5
+   },
+   "30": {
+    "KEEPS": 5
+   }
+  },
+  "blind12t": {
+   "1": {
+    "KEEPS": 5
+   },
+   "2": {
+    "TURNS": 5
+   },
+   "3": {
+    "KEEPS": 5
+   },
+   "4": {
+    "KEEPS": 4,
+    "TURNS": 1
+   },
+   "5": {
+    "KEEPS": 5
+   },
+   "6": {
+    "KEEPS": 5
+   },
+   "7": {
+    "KEEPS": 5
+   },
+   "8": {
+    "TURNS": 5
+   },
+   "9": {
+    "KEEPS": 5
+   },
+   "10": {
+    "KEEPS": 5
+   },
+   "11": {
+    "KEEPS": 5
+   },
+   "12": {
+    "KEEPS": 5
+   },
+   "13": {
+    "TURNS": 3,
+    "KEEPS": 2
+   },
+   "14": {
+    "KEEPS": 5
+   },
+   "15": {
+    "TURNS": 5
+   },
+   "16": {
+    "KEEPS": 5
+   },
+   "17": {
+    "KEEPS": 5
+   },
+   "18": {
+    "KEEPS": 5
+   },
+   "19": {
+    "KEEPS": 5
+   },
+   "20": {
+    "KEEPS": 5
+   },
+   "21": {
+    "TURNS": 5
+   },
+   "22": {
+    "KEEPS": 5
+   },
+   "23": {
+    "TURNS": 5
+   },
+   "24": {
+    "TURNS": 5
+   },
+   "25": {
+    "KEEPS": 5
+   },
+   "26": {
+    "KEEPS": 3,
+    "TURNS": 2
+   },
+   "27": {
+    "KEEPS": 5
+   },
+   "28": {
+    "KEEPS": 5
+   },
+   "29": {
+    "KEEPS": 5
+   },
+   "30": {
+    "KEEPS": 5
+   }
+  },
+  "blind12g": {
+   "1": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "2": {
+    "NO PARTNER": 4,
+    "CROSSES": 1
+   },
+   "3": {
+    "NO PARTNER": 5
+   },
+   "4": {
+    "NO PARTNER": 5
+   },
+   "5": {
+    "CROSSES": 5
+   },
+   "6": {
+    "NO PARTNER": 2,
+    "CROSSES": 3
+   },
+   "7": {
+    "NO PARTNER": 5
+   },
+   "8": {
+    "CROSSES": 5
+   },
+   "9": {
+    "CROSSES": 5
+   },
+   "10": {
+    "CROSSES": 5
+   },
+   "11": {
+    "NO PARTNER": 5
+   },
+   "12": {
+    "CROSSES": 5
+   },
+   "13": {
+    "CROSSES": 5
+   },
+   "14": {
+    "NO PARTNER": 5
+   },
+   "15": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "16": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "17": {
+    "NO PARTNER": 1,
+    "CROSSES": 4
+   },
+   "18": {
+    "CROSSES": 5
+   },
+   "19": {
+    "CROSSES": 5
+   },
+   "20": {
+    "CROSSES": 5
+   },
+   "21": {
+    "CROSSES": 5
+   },
+   "22": {
+    "CROSSES": 5
+   },
+   "23": {
+    "CROSSES": 5
+   },
+   "24": {
+    "CROSSES": 4,
+    "NO PARTNER": 1
+   },
+   "25": {
+    "NO PARTNER": 5
+   },
+   "26": {
+    "NO PARTNER": 5
+   },
+   "27": {
+    "NO PARTNER": 5
+   },
+   "28": {
+    "NO PARTNER": 5
+   },
+   "29": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "30": {
+    "NO PARTNER": 5
+   }
+  },
+  "blind12h": {
+   "1": {
+    "NO PARTNER": 5
+   },
+   "2": {
+    "NO PARTNER": 5
+   },
+   "3": {
+    "NO PARTNER": 5
+   },
+   "4": {
+    "NO PARTNER": 5
+   },
+   "5": {
+    "CROSSES": 5
+   },
+   "6": {
+    "CROSSES": 2,
+    "NO PARTNER": 3
+   },
+   "7": {
+    "CROSSES": 3,
+    "NO PARTNER": 2
+   },
+   "8": {
+    "CROSSES": 2,
+    "NO PARTNER": 3
+   },
+   "9": {
+    "CROSSES": 2,
+    "NO PARTNER": 3
+   },
+   "10": {
+    "NO PARTNER": 5
+   },
+   "11": {
+    "NO PARTNER": 5
+   },
+   "12": {
+    "NO PARTNER": 5
+   },
+   "13": {
+    "CROSSES": 3,
+    "NO PARTNER": 2
+   },
+   "14": {
+    "NO PARTNER": 5
+   },
+   "15": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "16": {
+    "CROSSES": 5
+   },
+   "17": {
+    "NO PARTNER": 5
+   },
+   "18": {
+    "NO PARTNER": 5
+   },
+   "19": {
+    "CROSSES": 5
+   },
+   "20": {
+    "CROSSES": 5
+   },
+   "21": {
+    "CROSSES": 3,
+    "NO PARTNER": 2
+   },
+   "22": {
+    "NO PARTNER": 5
+   },
+   "23": {
+    "NO PARTNER": 3,
+    "CROSSES": 2
+   },
+   "24": {
+    "NO PARTNER": 4,
+    "CROSSES": 1
+   },
+   "25": {
+    "NO PARTNER": 5
+   },
+   "26": {
+    "NO PARTNER": 5
+   },
+   "27": {
+    "NO PARTNER": 5
+   },
+   "28": {
+    "NO PARTNER": 5
+   },
+   "29": {
+    "CROSSES": 4,
+    "NO PARTNER": 1
+   },
+   "30": {
+    "CROSSES": 3,
+    "NO PARTNER": 2
+   }
+  }
+ },
+ "subsets": {
+  "all 30": {
+   "arms": {
+    "blind12n": {
+     "settled": 30,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       3,
+       4,
+       5,
+       7,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       1,
+       2,
+       6,
+       8,
+       9,
+       13,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 20,
+       "of": 30,
+       "differ_on": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        13,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 10,
+       "of": 30,
+       "differ_on": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 21,
+       "of": 30,
+       "differ_on": [
+        1,
+        4,
+        5,
+        9,
+        11,
+        12,
+        14,
+        26,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 25,
+       "of": 30,
+       "differ_on": [
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 292,
+      "of": 300,
+      "share": 0.9733,
+      "shuffle_mean": 169.4,
+      "shuffle_mean_share": 0.5647,
+      "shuffle_max": 198,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12r": {
+     "settled": 30,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       13,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 23,
+       "of": 30,
+       "differ_on": [
+        2,
+        8,
+        13,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 7,
+       "of": 30,
+       "differ_on": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 22,
+       "of": 30,
+       "differ_on": [
+        4,
+        5,
+        6,
+        11,
+        12,
+        14,
+        26,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 22,
+       "of": 30,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 288,
+      "of": 300,
+      "share": 0.96,
+      "shuffle_mean": 190.5,
+      "shuffle_mean_share": 0.6352,
+      "shuffle_max": 214,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12t": {
+     "settled": 28,
+     "open": [
+      13,
+      26
+     ],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 22,
+       "of": 28,
+       "differ_on": [
+        2,
+        8,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 6,
+       "of": 28,
+       "differ_on": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 21,
+       "of": 28,
+       "differ_on": [
+        4,
+        5,
+        6,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 20,
+       "of": 28,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 284,
+      "of": 300,
+      "share": 0.9467,
+      "shuffle_mean": 190.5,
+      "shuffle_mean_share": 0.6349,
+      "shuffle_max": 210,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12g": {
+     "settled": 25,
+     "open": [
+      1,
+      6,
+      15,
+      16,
+      29
+     ],
+     "settled_on": {
+      "CROSSES": [
+       5,
+       8,
+       9,
+       10,
+       12,
+       13,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "NO PARTNER": [
+       2,
+       3,
+       4,
+       7,
+       11,
+       14,
+       25,
+       26,
+       27,
+       28,
+       30
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 14,
+       "of": 25,
+       "differ_on": [
+        2,
+        3,
+        4,
+        7,
+        11,
+        14,
+        25,
+        26,
+        27,
+        28,
+        30
+       ]
+      },
+      "everything no partner": {
+       "match": 11,
+       "of": 25,
+       "differ_on": [
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+       ]
+      },
+      "the checker's version B": {
+       "match": 13,
+       "of": 25,
+       "differ_on": [
+        2,
+        3,
+        5,
+        9,
+        14,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        30
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 258,
+      "of": 300,
+      "share": 0.86,
+      "shuffle_mean": 149.4,
+      "shuffle_mean_share": 0.498,
+      "shuffle_max": 180,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12h": {
+     "settled": 21,
+     "open": [
+      6,
+      7,
+      8,
+      9,
+      13,
+      15,
+      21,
+      23,
+      30
+     ],
+     "settled_on": {
+      "CROSSES": [
+       5,
+       16,
+       19,
+       20,
+       29
+      ],
+      "NO PARTNER": [
+       1,
+       2,
+       3,
+       4,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       22,
+       24,
+       25,
+       26,
+       27,
+       28
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 5,
+       "of": 21,
+       "differ_on": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28
+       ]
+      },
+      "everything no partner": {
+       "match": 16,
+       "of": 21,
+       "differ_on": [
+        5,
+        16,
+        19,
+        20,
+        29
+       ]
+      },
+      "the checker's version B": {
+       "match": 8,
+       "of": 21,
+       "differ_on": [
+        2,
+        3,
+        5,
+        10,
+        12,
+        14,
+        17,
+        18,
+        24,
+        25,
+        26,
+        27,
+        28
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 238,
+      "of": 300,
+      "share": 0.7933,
+      "shuffle_mean": 170.4,
+      "shuffle_mean_share": 0.568,
+      "shuffle_max": 202,
+      "shuffles_at_or_above_real": 0
+     }
+    }
+   },
+   "compare": {
+    "blind12r vs blind12n": {
+     "first": "R (rule paragraph)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 1.0,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [],
+     "open_in_both": []
+    },
+    "blind12t vs blind12n": {
+     "first": "T (three parts)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [
+      13,
+      26
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.25,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [
+      13,
+      26
+     ],
+     "open_in_both": []
+    },
+    "blind12t vs blind12r": {
+     "first": "T (three parts)",
+     "second": "R (rule paragraph)",
+     "gains": [],
+     "losses": [
+      13,
+      26
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.25,
+     "clear_loss": false,
+     "both_same": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [],
+     "one_only": [
+      13,
+      26
+     ],
+     "open_in_both": []
+    },
+    "blind12g vs blind12h": {
+     "first": "G (ground rules and table)",
+     "second": "H (nothing given)",
+     "gains": [
+      7,
+      8,
+      9,
+      13,
+      21,
+      23,
+      30
+     ],
+     "losses": [
+      1,
+      16,
+      29
+     ],
+     "chance": 0.1719,
+     "clear_gain": false,
+     "chance_losses": 0.9453,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      11,
+      14,
+      19,
+      20,
+      25,
+      26,
+      27,
+      28
+     ],
+     "both_opposite": [
+      10,
+      12,
+      17,
+      18,
+      22,
+      24
+     ],
+     "one_only": [
+      1,
+      7,
+      8,
+      9,
+      13,
+      16,
+      21,
+      23,
+      29,
+      30
+     ],
+     "open_in_both": [
+      6,
+      15
+     ]
+    }
+   }
+  },
+  "leaving out 5 and 26": {
+   "arms": {
+    "blind12n": {
+     "settled": 28,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       3,
+       4,
+       7,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       1,
+       2,
+       6,
+       8,
+       9,
+       13,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 18,
+       "of": 28,
+       "differ_on": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        13,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 10,
+       "of": 28,
+       "differ_on": [
+        3,
+        4,
+        7,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 21,
+       "of": 28,
+       "differ_on": [
+        1,
+        4,
+        9,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 23,
+       "of": 28,
+       "differ_on": [
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 272,
+      "of": 280,
+      "share": 0.9714,
+      "shuffle_mean": 153.4,
+      "shuffle_mean_share": 0.5479,
+      "shuffle_max": 182,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12r": {
+     "settled": 28,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       13,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 21,
+       "of": 28,
+       "differ_on": [
+        2,
+        8,
+        13,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 7,
+       "of": 28,
+       "differ_on": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 22,
+       "of": 28,
+       "differ_on": [
+        4,
+        6,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 20,
+       "of": 28,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 268,
+      "of": 280,
+      "share": 0.9571,
+      "shuffle_mean": 172.6,
+      "shuffle_mean_share": 0.6164,
+      "shuffle_max": 194,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12t": {
+     "settled": 27,
+     "open": [
+      13
+     ],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       15,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 21,
+       "of": 27,
+       "differ_on": [
+        2,
+        8,
+        15,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 6,
+       "of": 27,
+       "differ_on": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 21,
+       "of": 27,
+       "differ_on": [
+        4,
+        6,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 19,
+       "of": 27,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        16,
+        19,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 270,
+      "of": 280,
+      "share": 0.9643,
+      "shuffle_mean": 176.6,
+      "shuffle_mean_share": 0.6308,
+      "shuffle_max": 198,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12g": {
+     "settled": 23,
+     "open": [
+      1,
+      6,
+      15,
+      16,
+      29
+     ],
+     "settled_on": {
+      "CROSSES": [
+       8,
+       9,
+       10,
+       12,
+       13,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "NO PARTNER": [
+       2,
+       3,
+       4,
+       7,
+       11,
+       14,
+       25,
+       27,
+       28,
+       30
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 13,
+       "of": 23,
+       "differ_on": [
+        2,
+        3,
+        4,
+        7,
+        11,
+        14,
+        25,
+        27,
+        28,
+        30
+       ]
+      },
+      "everything no partner": {
+       "match": 10,
+       "of": 23,
+       "differ_on": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+       ]
+      },
+      "the checker's version B": {
+       "match": 13,
+       "of": 23,
+       "differ_on": [
+        2,
+        3,
+        9,
+        14,
+        21,
+        22,
+        25,
+        27,
+        28,
+        30
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 238,
+      "of": 280,
+      "share": 0.85,
+      "shuffle_mean": 139.1,
+      "shuffle_mean_share": 0.4969,
+      "shuffle_max": 176,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12h": {
+     "settled": 19,
+     "open": [
+      6,
+      7,
+      8,
+      9,
+      13,
+      15,
+      21,
+      23,
+      30
+     ],
+     "settled_on": {
+      "CROSSES": [
+       16,
+       19,
+       20,
+       29
+      ],
+      "NO PARTNER": [
+       1,
+       2,
+       3,
+       4,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       22,
+       24,
+       25,
+       27,
+       28
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 4,
+       "of": 19,
+       "differ_on": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        22,
+        24,
+        25,
+        27,
+        28
+       ]
+      },
+      "everything no partner": {
+       "match": 15,
+       "of": 19,
+       "differ_on": [
+        16,
+        19,
+        20,
+        29
+       ]
+      },
+      "the checker's version B": {
+       "match": 8,
+       "of": 19,
+       "differ_on": [
+        2,
+        3,
+        10,
+        12,
+        14,
+        17,
+        18,
+        24,
+        25,
+        27,
+        28
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 218,
+      "of": 280,
+      "share": 0.7786,
+      "shuffle_mean": 161.4,
+      "shuffle_mean_share": 0.5765,
+      "shuffle_max": 186,
+      "shuffles_at_or_above_real": 0
+     }
+    }
+   },
+   "compare": {
+    "blind12r vs blind12n": {
+     "first": "R (rule paragraph)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 1.0,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [],
+     "open_in_both": []
+    },
+    "blind12t vs blind12n": {
+     "first": "T (three parts)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [
+      13
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.5,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [
+      13
+     ],
+     "open_in_both": []
+    },
+    "blind12t vs blind12r": {
+     "first": "T (three parts)",
+     "second": "R (rule paragraph)",
+     "gains": [],
+     "losses": [
+      13
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.5,
+     "clear_loss": false,
+     "both_same": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [],
+     "one_only": [
+      13
+     ],
+     "open_in_both": []
+    },
+    "blind12g vs blind12h": {
+     "first": "G (ground rules and table)",
+     "second": "H (nothing given)",
+     "gains": [
+      7,
+      8,
+      9,
+      13,
+      21,
+      23,
+      30
+     ],
+     "losses": [
+      1,
+      16,
+      29
+     ],
+     "chance": 0.1719,
+     "clear_gain": false,
+     "chance_losses": 0.9453,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      11,
+      14,
+      19,
+      20,
+      25,
+      27,
+      28
+     ],
+     "both_opposite": [
+      10,
+      12,
+      17,
+      18,
+      22,
+      24
+     ],
+     "one_only": [
+      1,
+      7,
+      8,
+      9,
+      13,
+      16,
+      21,
+      23,
+      29,
+      30
+     ],
+     "open_in_both": [
+      6,
+      15
+     ]
+    }
+   }
+  },
+  "leaving out 15, 16, 19 and 26": {
+   "arms": {
+    "blind12n": {
+     "settled": 26,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       3,
+       4,
+       5,
+       7,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       1,
+       2,
+       6,
+       8,
+       9,
+       13,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 17,
+       "of": 26,
+       "differ_on": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        13,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 9,
+       "of": 26,
+       "differ_on": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 18,
+       "of": 26,
+       "differ_on": [
+        1,
+        4,
+        5,
+        9,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 23,
+       "of": 26,
+       "differ_on": [
+        10,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 252,
+      "of": 260,
+      "share": 0.9692,
+      "shuffle_mean": 144.9,
+      "shuffle_mean_share": 0.5572,
+      "shuffle_max": 172,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12r": {
+     "settled": 26,
+     "open": [],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       13,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 20,
+       "of": 26,
+       "differ_on": [
+        2,
+        8,
+        13,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 6,
+       "of": 26,
+       "differ_on": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 19,
+       "of": 26,
+       "differ_on": [
+        4,
+        5,
+        6,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 20,
+       "of": 26,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 248,
+      "of": 260,
+      "share": 0.9538,
+      "shuffle_mean": 165.6,
+      "shuffle_mean_share": 0.6368,
+      "shuffle_max": 188,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12t": {
+     "settled": 25,
+     "open": [
+      13
+     ],
+     "settled_on": {
+      "KEEPS": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       20,
+       22,
+       25,
+       27,
+       28,
+       29,
+       30
+      ],
+      "TURNS": [
+       2,
+       8,
+       21,
+       23,
+       24
+      ]
+     },
+     "patterns": {
+      "KEEPS to everything": {
+       "match": 20,
+       "of": 25,
+       "differ_on": [
+        2,
+        8,
+        21,
+        23,
+        24
+       ]
+      },
+      "TURNS to everything": {
+       "match": 5,
+       "of": 25,
+       "differ_on": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        20,
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+       ]
+      },
+      "a direction turns, a symmetry keeps": {
+       "match": 18,
+       "of": 25,
+       "differ_on": [
+        4,
+        5,
+        6,
+        11,
+        12,
+        14,
+        28
+       ]
+      },
+      "mass turns, no mass keeps": {
+       "match": 19,
+       "of": 25,
+       "differ_on": [
+        1,
+        6,
+        9,
+        10,
+        20,
+        22
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 250,
+      "of": 260,
+      "share": 0.9615,
+      "shuffle_mean": 170.0,
+      "shuffle_mean_share": 0.654,
+      "shuffle_max": 194,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12g": {
+     "settled": 23,
+     "open": [
+      1,
+      6,
+      29
+     ],
+     "settled_on": {
+      "CROSSES": [
+       5,
+       8,
+       9,
+       10,
+       12,
+       13,
+       17,
+       18,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "NO PARTNER": [
+       2,
+       3,
+       4,
+       7,
+       11,
+       14,
+       25,
+       27,
+       28,
+       30
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 13,
+       "of": 23,
+       "differ_on": [
+        2,
+        3,
+        4,
+        7,
+        11,
+        14,
+        25,
+        27,
+        28,
+        30
+       ]
+      },
+      "everything no partner": {
+       "match": 10,
+       "of": 23,
+       "differ_on": [
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24
+       ]
+      },
+      "the checker's version B": {
+       "match": 12,
+       "of": 23,
+       "differ_on": [
+        2,
+        3,
+        5,
+        9,
+        14,
+        21,
+        22,
+        25,
+        27,
+        28,
+        30
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 230,
+      "of": 260,
+      "share": 0.8846,
+      "shuffle_mean": 130.4,
+      "shuffle_mean_share": 0.5016,
+      "shuffle_max": 164,
+      "shuffles_at_or_above_real": 0
+     }
+    },
+    "blind12h": {
+     "settled": 18,
+     "open": [
+      6,
+      7,
+      8,
+      9,
+      13,
+      21,
+      23,
+      30
+     ],
+     "settled_on": {
+      "CROSSES": [
+       5,
+       20,
+       29
+      ],
+      "NO PARTNER": [
+       1,
+       2,
+       3,
+       4,
+       10,
+       11,
+       12,
+       14,
+       17,
+       18,
+       22,
+       24,
+       25,
+       27,
+       28
+      ]
+     },
+     "patterns": {
+      "everything crosses (also the checker's version A)": {
+       "match": 3,
+       "of": 18,
+       "differ_on": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18,
+        22,
+        24,
+        25,
+        27,
+        28
+       ]
+      },
+      "everything no partner": {
+       "match": 15,
+       "of": 18,
+       "differ_on": [
+        5,
+        20,
+        29
+       ]
+      },
+      "the checker's version B": {
+       "match": 6,
+       "of": 18,
+       "differ_on": [
+        2,
+        3,
+        5,
+        10,
+        12,
+        14,
+        17,
+        18,
+        24,
+        25,
+        27,
+        28
+       ]
+      }
+     },
+     "pair_agreement": {
+      "real": 204,
+      "of": 260,
+      "share": 0.7846,
+      "shuffle_mean": 156.4,
+      "shuffle_mean_share": 0.6015,
+      "shuffle_max": 180,
+      "shuffles_at_or_above_real": 0
+     }
+    }
+   },
+   "compare": {
+    "blind12r vs blind12n": {
+     "first": "R (rule paragraph)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 1.0,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [],
+     "open_in_both": []
+    },
+    "blind12t vs blind12n": {
+     "first": "T (three parts)",
+     "second": "N (no rule)",
+     "gains": [],
+     "losses": [
+      13
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.5,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [
+      1,
+      6,
+      9
+     ],
+     "one_only": [
+      13
+     ],
+     "open_in_both": []
+    },
+    "blind12t vs blind12r": {
+     "first": "T (three parts)",
+     "second": "R (rule paragraph)",
+     "gains": [],
+     "losses": [
+      13
+     ],
+     "chance": 1.0,
+     "clear_gain": false,
+     "chance_losses": 0.5,
+     "clear_loss": false,
+     "both_same": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+     ],
+     "both_opposite": [],
+     "one_only": [
+      13
+     ],
+     "open_in_both": []
+    },
+    "blind12g vs blind12h": {
+     "first": "G (ground rules and table)",
+     "second": "H (nothing given)",
+     "gains": [
+      7,
+      8,
+      9,
+      13,
+      21,
+      23,
+      30
+     ],
+     "losses": [
+      1,
+      29
+     ],
+     "chance": 0.0898,
+     "clear_gain": false,
+     "chance_losses": 0.9805,
+     "clear_loss": false,
+     "both_same": [
+      2,
+      3,
+      4,
+      5,
+      11,
+      14,
+      20,
+      25,
+      27,
+      28
+     ],
+     "both_opposite": [
+      10,
+      12,
+      17,
+      18,
+      22,
+      24
+     ],
+     "one_only": [
+      1,
+      7,
+      8,
+      9,
+      13,
+      21,
+      23,
+      29,
+      30
+     ],
+     "open_in_both": [
+      6
+     ]
+    }
+   }
+  }
+ },
+ "A6_identity_keeps": {
+  "1": {
+   "blind12n": 1,
+   "blind12r": 4,
+   "blind12t": 5
+  },
+  "9": {
+   "blind12n": 1,
+   "blind12r": 5,
+   "blind12t": 5
+  },
+  "18": {
+   "blind12n": 5,
+   "blind12r": 5,
+   "blind12t": 5
+  },
+  "25": {
+   "blind12n": 5,
+   "blind12r": 5,
+   "blind12t": 5
+  }
+ },
+ "A7_first_step_by_verdict": {
+  "RESISTANCE": {
+   "KEEPS": 0,
+   "TURNS": 36
+  },
+  "IDENTITY": {
+   "KEEPS": 45,
+   "TURNS": 0
+  },
+  "ENERGY": {
+   "KEEPS": 24,
+   "TURNS": 0
+  },
+  "NONE": {
+   "KEEPS": 45,
+   "TURNS": 0
+  }
+ },
+ "A7_per_statement": {
+  "1": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "2": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "3": {
+   "first": {
+    "IDENTITY": 3,
+    "NONE": 2
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "4": {
+   "first": {
+    "NONE": 3,
+    "RESISTANCE": 1,
+    "ENERGY": 1
+   },
+   "verdict": {
+    "KEEPS": 4,
+    "TURNS": 1
+   }
+  },
+  "5": {
+   "first": {
+    "NONE": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "6": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "7": {
+   "first": {
+    "NONE": 4,
+    "ENERGY": 1
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "8": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "9": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "10": {
+   "first": {
+    "NONE": 4,
+    "IDENTITY": 1
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "11": {
+   "first": {
+    "IDENTITY": 4,
+    "ENERGY": 1
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "12": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "13": {
+   "first": {
+    "RESISTANCE": 3,
+    "ENERGY": 2
+   },
+   "verdict": {
+    "TURNS": 3,
+    "KEEPS": 2
+   }
+  },
+  "14": {
+   "first": {
+    "NONE": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "15": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "16": {
+   "first": {
+    "ENERGY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "17": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "18": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "19": {
+   "first": {
+    "ENERGY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "20": {
+   "first": {
+    "ENERGY": 4,
+    "IDENTITY": 1
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "21": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "22": {
+   "first": {
+    "NONE": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "23": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "24": {
+   "first": {
+    "RESISTANCE": 5
+   },
+   "verdict": {
+    "TURNS": 5
+   }
+  },
+  "25": {
+   "first": {
+    "IDENTITY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "26": {
+   "first": {
+    "NONE": 3,
+    "RESISTANCE": 2
+   },
+   "verdict": {
+    "KEEPS": 3,
+    "TURNS": 2
+   }
+  },
+  "27": {
+   "first": {
+    "NONE": 4,
+    "IDENTITY": 1
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "28": {
+   "first": {
+    "NONE": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "29": {
+   "first": {
+    "ENERGY": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  },
+  "30": {
+   "first": {
+    "NONE": 5
+   },
+   "verdict": {
+    "KEEPS": 5
+   }
+  }
+ },
+ "B6_no_partner_answers": {
+  "blind12g": {
+   "table_word_statements": "30 of 110",
+   "no_table_word_statements": "40 of 40"
+  },
+  "blind12h": {
+   "table_word_statements": "66 of 110",
+   "no_table_word_statements": "37 of 40"
+  }
+ },
+ "B7_T_none_beside_G": {
+  "1": {
+   "T_none": 0,
+   "G_no_partner": 3,
+   "H_no_partner": 5
+  },
+  "2": {
+   "T_none": 0,
+   "G_no_partner": 4,
+   "H_no_partner": 5
+  },
+  "3": {
+   "T_none": 2,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "4": {
+   "T_none": 3,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "5": {
+   "T_none": 5,
+   "G_no_partner": 0,
+   "H_no_partner": 0
+  },
+  "6": {
+   "T_none": 0,
+   "G_no_partner": 2,
+   "H_no_partner": 3
+  },
+  "7": {
+   "T_none": 4,
+   "G_no_partner": 5,
+   "H_no_partner": 2
+  },
+  "8": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 3
+  },
+  "9": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 3
+  },
+  "10": {
+   "T_none": 4,
+   "G_no_partner": 0,
+   "H_no_partner": 5
+  },
+  "11": {
+   "T_none": 0,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "12": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 5
+  },
+  "13": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 2
+  },
+  "14": {
+   "T_none": 5,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "15": {
+   "T_none": 0,
+   "G_no_partner": 3,
+   "H_no_partner": 3
+  },
+  "16": {
+   "T_none": 0,
+   "G_no_partner": 3,
+   "H_no_partner": 0
+  },
+  "17": {
+   "T_none": 0,
+   "G_no_partner": 1,
+   "H_no_partner": 5
+  },
+  "18": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 5
+  },
+  "19": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 0
+  },
+  "20": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 0
+  },
+  "21": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 2
+  },
+  "22": {
+   "T_none": 5,
+   "G_no_partner": 0,
+   "H_no_partner": 5
+  },
+  "23": {
+   "T_none": 0,
+   "G_no_partner": 0,
+   "H_no_partner": 3
+  },
+  "24": {
+   "T_none": 0,
+   "G_no_partner": 1,
+   "H_no_partner": 4
+  },
+  "25": {
+   "T_none": 0,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "26": {
+   "T_none": 3,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "27": {
+   "T_none": 4,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "28": {
+   "T_none": 5,
+   "G_no_partner": 5,
+   "H_no_partner": 5
+  },
+  "29": {
+   "T_none": 0,
+   "G_no_partner": 3,
+   "H_no_partner": 1
+  },
+  "30": {
+   "T_none": 5,
+   "G_no_partner": 5,
+   "H_no_partner": 2
+  }
+ }
+}

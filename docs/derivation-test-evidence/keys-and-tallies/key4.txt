@@ -1,0 +1,20 @@
+ROUNDS 4 AND 5 PRE-REGISTRATION, written before any round-4 or round-5 reader was started: 2026-12-01T07:59:59
+Round 3 result (5 readers, paragraph + three printed sentences, may decline): reproduced (>=4/5 printed answer) A B D G H I J L M O P = 11 of 16. Not reproduced: C simultaneity 3/5 turns (2 keeps, both citing 'nobody pays'), E dilation 2/5 keeps (1 turns, 2 cant), F contraction 2/5 keeps (1 turns, 2 cant), N interference 0/5 turns (2 keeps, 3 cant), K gravity 0/5 keeps (5 turns). Probes: Q two clocks 2 keeps 1 turns 2 cant; R escape velocity 5 turns.
+My round 3 predictions that were wrong: E >=4/5 keeps (got 2/5), F >=4/5 keeps (got 2/5), C stays >=4/5 turns (got 3/5; the risk I named happened).
+
+Why two more rounds: every round so far told readers to answer CANT_SAY if they needed an extra assumption. Book 1 p. 117 describes blind runs given 'the physics list and the rule'; nothing there says the models could decline. So the one thing changed now is the instruction: readers must choose KEEPS or TURNS.
+  Round 4 = round 1 sheets (p. 20 paragraph only), must choose. Same shuffles as round 1, fresh readers.
+  Round 5 = round 3 sheets (paragraph + three printed sentences), must choose. Same shuffles as round 3, fresh readers.
+Scoring rule unchanged: reproduced = at least 4 of 5 give the printed answer.
+
+Round 4 predictions (paragraph only, must choose):
+  A B D J M O P G -> KEEPS (>=4/5), by the default 'no mass in it, nothing to turn'.
+  E -> KEEPS (>=4/5). F -> KEEPS but shaky (I expect 3/5 or more; not confident of 4).
+  C -> TURNS (>=4/5). H I L -> TURNS 5/5.
+  K -> TURNS 5/5 (not the printed keeps). N -> KEEPS (not the printed turns).
+  Probes: R TURNS 5/5; Q split.
+  Expected reproduced: 13 or 14 of 16.
+Round 5 predictions (paragraph + three sentences, must choose):
+  Same as round 4, except C may drop to 3/5 again because of 'nobody pays'.
+  Expected reproduced: 12 to 14 of 16.
+My record on these predictions has been poor (rounds 1 to 3), so these are stated to be checked, not trusted.

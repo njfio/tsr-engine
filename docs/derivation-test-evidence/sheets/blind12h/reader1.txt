@@ -1,0 +1,48 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+A book describes a mirror between the physical world and a nonphysical side. Its table pairs physical terms with nonphysical terms. A physical relationship either crosses the mirror, meaning the book gives it a partner on the nonphysical side, or it has no partner and stays physical. The book has ground rules and a table of terms for deciding which. You have not been given them.
+
+TASK
+For each physical statement below, decide:
+- CROSSES: the relationship in the statement has a partner across the mirror.
+- NO PARTNER: it has no partner and stays physical.
+
+You have no rules and no table to apply. Use your own knowledge of the physics and your own judgement, nothing else. You must choose CROSSES or NO PARTNER for every statement. If you are in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+21. Under isolated Newtonian gravity, two point masses in a bound orbit of fixed semimajor axis complete each revolution in less time when their combined mass is larger.
+29. Whenever a moving point's acceleration always points along the line joining it to one fixed center, the radius line sweeps out equal areas in equal times.
+19. Under equal and opposite internal forces and zero net external force, a Newtonian system of point masses maintains constant total linear momentum.
+4. Around a steady nonzero isotropic point sound source in an unbounded uniform lossless stationary medium, sound intensity drops inversely with squared distance from the source.
+13. Moving straight in force-free space at fixed nonzero relative exhaust speed, a rocket gains more speed when it expels a larger fraction of its initial mass.
+7. In a stationary lossless fluid around fixed rigid obstacles of any shape, swapping an isotropic point sound source and a point listener leaves the received sound unchanged.
+15. Under a fixed nonzero net torque around a fixed rotation axis, shifting a rigid body's mass farther radially from that axis produces a smaller angular acceleration.
+25. When a circular wheel rolls in one plane without slipping along a flat straight track, its center's displacement equals the arc length traced along its rim.
+30. Whenever acceleration depends smoothly on position alone, reversing the velocity vector at the end of any trajectory retraces the exact same spatial path backward.
+12. Moving at constant nonzero speed along a circle, a point experiences a larger inward radial acceleration when the circle has a smaller radius.
+9. In an isolated Newtonian system of two point masses under mutual central force, their relative motion matches one reduced mass moving around a fixed force center.
+26. When a plane sound wave passes obliquely between two uniform stationary fluids into the fluid with slower sound speed, the transmitted wave bends toward the normal.
+14. Neglecting surface tension under uniform gravity, small-amplitude waves much longer than a frictionless liquid's uniform depth travel slower when that uniform depth is smaller.
+3. Any three-dimensional rigid orientation change of a body with one point held fixed equals a single rotation around some axis passing through that fixed point.
+22. Under Newtonian gravity, a uniform hollow spherical shell of mass exerts zero net gravitational force on a point mass anywhere inside its hollow cavity.
+11. In steady nonzero flow of an incompressible fluid through a rigid pipe without leaks, the section-averaged speed increases wherever the pipe's transverse area narrows.
+2. Along a perfectly flexible uniform string held at fixed nonzero tension, small transverse waves travel more slowly when the string has more mass per unit length.
+16. Under central equal-and-opposite internal forces and zero net external torque about an inertial origin, a system of point masses maintains constant total angular momentum.
+28. When a small acoustic disturbance source moves steadily faster than sound along a straight line in a uniform stationary medium, its Mach cone narrows at higher speed.
+27. When a plane sound wave reflects off an unbounded flat rigid wall in a uniform stationary lossless medium, the angle of reflection equals the angle of incidence.
+23. Under Newtonian gravity, dispersing a uniform solid sphere of fixed radius completely to infinity requires more work when the sphere has greater mass.
+18. Under constant straight-line acceleration over any time interval, the displacement equals that of uniform motion at the average of the initial and final velocities.
+8. In an isolated head-on elastic collision of a moving point mass with a stationary target mass, the incoming particle rebounds backward whenever its mass is smaller.
+17. Under constant nonzero downward acceleration over a flat horizontal plane, trajectories launched from that plane at equal nonzero speed with complementary elevation angles reach equal horizontal range.
+5. Between two timelike-separated events in flat spacetime, an inertial clock moving straight between them records more elapsed time than a clock on any other timelike worldline.
+24. When a block oscillates without friction on an ideal linear spring of negligible mass and fixed stiffness, a larger block mass gives a longer oscillation period.
+1. A rigid body's moment of inertia about any axis equals that about a parallel axis through its center of mass plus mass times squared axis separation.
+10. In general relativity, the exterior vacuum spacetime geometry around a radially pulsating spherical mass matches that around a static spherical mass of equal total mass.
+20. Under equal and opposite internal forces and zero net external force, the center of mass of a Newtonian system of masses moves at constant velocity.
+6. For two point masses at a fixed nonzero separation, increasing one mass while holding the other fixed moves their center of mass closer to the increased mass.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+NUMBER | CROSSES or NO PARTNER | SURE or UNSURE | your reason in under 20 words

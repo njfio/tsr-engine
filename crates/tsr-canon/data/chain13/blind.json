@@ -1,0 +1,635 @@
+{
+ "note": "Written from textbook knowledge using only the two statement files. Each statement was read for the two quantities it joins, its held-fixed set and the direction of the relationship. Chains were accepted only when the three statements share compatible held-fixed sets and the result follows algebraically; pairs such as c13-01/02/11 (density fixed vs mass fixed) and c13-06/07 or c13-13/22 (fixed v vs fixed p, fixed mass vs fixed force) were rejected as incompatible. Doubts: I left 'force' unlabelled for gravitational force (c13-08) versus net force; 'distance_travelled' versus 'separation' and 'kinetic_energy' are the only senses I split. c13-21 and c13-23 both express impulse = momentum change and I did not call them 'same'. Cross links are sparse because most b3-table entries are relativistic, quantum or too vague to follow from these.",
+ "vocabulary": [
+  "mass",
+  "density",
+  "volume",
+  "distance",
+  "time",
+  "velocity",
+  "acceleration",
+  "force",
+  "energy",
+  "momentum"
+ ],
+ "sense_labels": [
+  {
+   "name": "distance",
+   "sense": "separation",
+   "meaning": "Distance between two bodies (centre to centre), not travelled by either."
+  },
+  {
+   "name": "distance",
+   "sense": "distance_travelled",
+   "meaning": "Distance covered along a straight line by one moving body in a given time."
+  },
+  {
+   "name": "energy",
+   "sense": "kinetic_energy",
+   "meaning": "Energy of motion of a particle or body, narrower than energy in general."
+  }
+ ],
+ "statements": [
+  {
+   "id": "c13-01",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": null
+    },
+    {
+     "name": "volume",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "Mass = density x volume, so at fixed density mass rises with volume.",
+   "two_more_or_less": true,
+   "held_fixed": "uniform density",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 14 (density)"
+  },
+  {
+   "id": "c13-02",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": null
+    },
+    {
+     "name": "density",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "Mass = density x volume, so at fixed volume mass rises with density.",
+   "two_more_or_less": true,
+   "held_fixed": "volume",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 14 (density)"
+  },
+  {
+   "id": "c13-03",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "volume",
+     "sense": null
+    },
+    {
+     "name": "velocity",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "p = rho V v at fixed rho and p gives v inversely with V.",
+   "two_more_or_less": true,
+   "held_fixed": "density and momentum",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (momentum), ch. 14"
+  },
+  {
+   "id": "c13-04",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "density",
+     "sense": null
+    },
+    {
+     "name": "energy",
+     "sense": "kinetic_energy"
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "KE = p^2/(2 rho V), so at fixed V and p, KE falls as rho rises.",
+   "two_more_or_less": true,
+   "held_fixed": "volume and momentum",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9, ch. 7 (kinetic energy)"
+  },
+  {
+   "id": "c13-05",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "density",
+     "sense": null
+    },
+    {
+     "name": "momentum",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "p = rho V v, so at fixed V and v momentum rises with density.",
+   "two_more_or_less": true,
+   "held_fixed": "volume and velocity",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (momentum)"
+  },
+  {
+   "id": "c13-06",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": null
+    },
+    {
+     "name": "momentum",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "p = m v, so at fixed v momentum rises with mass.",
+   "two_more_or_less": true,
+   "held_fixed": "velocity",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (momentum)"
+  },
+  {
+   "id": "c13-07",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": null
+    },
+    {
+     "name": "velocity",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "v = p/m, so at fixed p velocity falls as mass rises.",
+   "two_more_or_less": true,
+   "held_fixed": "momentum",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (momentum)"
+  },
+  {
+   "id": "c13-08",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "distance",
+     "sense": "separation"
+    },
+    {
+     "name": "force",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "Newton's law of gravitation F = G m1 m2 / r^2.",
+   "two_more_or_less": true,
+   "held_fixed": "the two masses",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 13 (gravitation)"
+  },
+  {
+   "id": "c13-09",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "volume",
+     "sense": null
+    },
+    {
+     "name": "acceleration",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "a = F/(rho V), so at fixed F and rho acceleration falls as V rises.",
+   "two_more_or_less": true,
+   "held_fixed": "density and net force",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5 (Newton's second law), ch. 14"
+  },
+  {
+   "id": "c13-10",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "density",
+     "sense": null
+    },
+    {
+     "name": "acceleration",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "a = F/(rho V), so at fixed F and V acceleration falls as rho rises.",
+   "two_more_or_less": true,
+   "held_fixed": "volume and net force",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5 (Newton's second law), ch. 14"
+  },
+  {
+   "id": "c13-11",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "volume",
+     "sense": null
+    },
+    {
+     "name": "density",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "rho = m/V, so at fixed mass density falls as volume rises.",
+   "two_more_or_less": true,
+   "held_fixed": "mass",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 14 (density)"
+  },
+  {
+   "id": "c13-12",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "momentum",
+     "sense": null
+    },
+    {
+     "name": "energy",
+     "sense": "kinetic_energy"
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "KE = p^2/(2m), so at fixed mass KE rises with p.",
+   "two_more_or_less": true,
+   "held_fixed": "mass",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 7 and ch. 9"
+  },
+  {
+   "id": "c13-13",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "acceleration",
+     "sense": null
+    },
+    {
+     "name": "force",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "F = m a, so at fixed mass force rises with acceleration.",
+   "two_more_or_less": true,
+   "held_fixed": "mass",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5 (Newton's second law)"
+  },
+  {
+   "id": "c13-14",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "time",
+     "sense": null
+    },
+    {
+     "name": "velocity",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "v = d/t, so at fixed distance velocity falls as time rises.",
+   "two_more_or_less": true,
+   "held_fixed": "distance covered",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (motion along a straight line)"
+  },
+  {
+   "id": "c13-15",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "distance",
+     "sense": "distance_travelled"
+    },
+    {
+     "name": "force",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "d = a t^2/2 and F = m a, so at fixed m and t distance rises with force.",
+   "two_more_or_less": true,
+   "held_fixed": "mass and elapsed time (start from rest)",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 and ch. 5"
+  },
+  {
+   "id": "c13-16",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "time",
+     "sense": null
+    },
+    {
+     "name": "velocity",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "v = a t from rest.",
+   "two_more_or_less": true,
+   "held_fixed": "constant acceleration",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (constant acceleration)"
+  },
+  {
+   "id": "c13-17",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "distance",
+     "sense": "distance_travelled"
+    },
+    {
+     "name": "acceleration",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "d = a t^2/2 from rest.",
+   "two_more_or_less": true,
+   "held_fixed": "elapsed time",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (constant acceleration)"
+  },
+  {
+   "id": "c13-18",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "distance",
+     "sense": "distance_travelled"
+    },
+    {
+     "name": "acceleration",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "v^2 = 2 a d from rest, so at fixed v distance falls as a rises.",
+   "two_more_or_less": true,
+   "held_fixed": "final velocity",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (constant acceleration)"
+  },
+  {
+   "id": "c13-19",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "acceleration",
+     "sense": null
+    },
+    {
+     "name": "time",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "t = v/a from rest.",
+   "two_more_or_less": true,
+   "held_fixed": "final velocity",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (constant acceleration)"
+  },
+  {
+   "id": "c13-20",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "distance",
+     "sense": "distance_travelled"
+    },
+    {
+     "name": "time",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "d = v t/2 from rest at constant a, so at fixed v distance rises with time.",
+   "two_more_or_less": true,
+   "held_fixed": "final velocity",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2 (constant acceleration)"
+  },
+  {
+   "id": "c13-21",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "time",
+     "sense": null
+    },
+    {
+     "name": "force",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "Impulse-momentum: F t = p, so at fixed p time falls as F rises.",
+   "two_more_or_less": true,
+   "held_fixed": "final momentum",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (impulse and momentum)"
+  },
+  {
+   "id": "c13-22",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "mass",
+     "sense": null
+    },
+    {
+     "name": "acceleration",
+     "sense": null
+    }
+   ],
+   "kind": "inverse",
+   "kind_note": "a = F/m, so at fixed F acceleration falls as mass rises.",
+   "two_more_or_less": true,
+   "held_fixed": "net force",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5 (Newton's second law)"
+  },
+  {
+   "id": "c13-23",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "time",
+     "sense": null
+    },
+    {
+     "name": "momentum",
+     "sense": null
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "p = F t from rest.",
+   "two_more_or_less": true,
+   "held_fixed": "net force",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9 (impulse and momentum)"
+  },
+  {
+   "id": "c13-24",
+   "relationship": true,
+   "quantities": [
+    {
+     "name": "time",
+     "sense": null
+    },
+    {
+     "name": "energy",
+     "sense": "kinetic_energy"
+    }
+   ],
+   "kind": "direct",
+   "kind_note": "KE = (F t)^2/(2m) from rest, so at fixed F and m KE rises with t.",
+   "two_more_or_less": true,
+   "held_fixed": "net force and mass",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 7 and ch. 9"
+  }
+ ],
+ "links": [
+  {
+   "kind": "chain",
+   "a": "c13-18",
+   "b": "c13-19",
+   "c": "c13-20",
+   "x": "distance",
+   "y": "acceleration",
+   "z": "time",
+   "shared": "acceleration",
+   "held_fixed": "final velocity",
+   "why": "Inverse then inverse gives direct: from rest at fixed final v, larger a means shorter distance and shorter time, so distance and time rise together (d = v t/2).",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-01",
+   "b": "c13-07",
+   "c": "c13-03",
+   "x": "volume",
+   "y": "mass",
+   "z": "velocity",
+   "shared": "mass",
+   "held_fixed": "density and momentum",
+   "why": "At fixed density volume raises mass (direct); at fixed momentum mass lowers velocity (inverse); so volume lowers velocity (inverse).",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9, ch. 14"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-01",
+   "b": "c13-22",
+   "c": "c13-09",
+   "x": "volume",
+   "y": "mass",
+   "z": "acceleration",
+   "shared": "mass",
+   "held_fixed": "density and net force",
+   "why": "Volume raises mass at fixed density; mass lowers acceleration at fixed force; so volume lowers acceleration.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5, ch. 14"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-02",
+   "b": "c13-22",
+   "c": "c13-10",
+   "x": "density",
+   "y": "mass",
+   "z": "acceleration",
+   "shared": "mass",
+   "held_fixed": "volume and net force",
+   "why": "Density raises mass at fixed volume; mass lowers acceleration at fixed force; so density lowers acceleration.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5, ch. 14"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-02",
+   "b": "c13-06",
+   "c": "c13-05",
+   "x": "density",
+   "y": "mass",
+   "z": "momentum",
+   "shared": "mass",
+   "held_fixed": "volume and velocity",
+   "why": "Density raises mass at fixed volume; mass raises momentum at fixed velocity; so density raises momentum.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 9, ch. 14"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-23",
+   "b": "c13-12",
+   "c": "c13-24",
+   "x": "time",
+   "y": "momentum",
+   "z": "energy",
+   "shared": "momentum",
+   "held_fixed": "net force and particle mass",
+   "why": "Time raises momentum (p = F t); momentum raises kinetic energy at fixed mass; so time raises kinetic energy.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 7, ch. 9"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-17",
+   "b": "c13-13",
+   "c": "c13-15",
+   "x": "distance",
+   "y": "acceleration",
+   "z": "force",
+   "shared": "acceleration",
+   "held_fixed": "elapsed time and particle mass",
+   "why": "Distance raises with acceleration at fixed time; force raises with acceleration at fixed mass; so distance rises with force at fixed time and mass.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2, ch. 5"
+  },
+  {
+   "kind": "chain",
+   "a": "c13-19",
+   "b": "c13-13",
+   "c": "c13-21",
+   "x": "time",
+   "y": "acceleration",
+   "z": "force",
+   "shared": "acceleration",
+   "held_fixed": "final velocity (hence final momentum) and particle mass",
+   "why": "Time falls as acceleration rises at fixed final v; force rises with acceleration at fixed mass; so time falls as force rises, at fixed momentum.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2, ch. 5, ch. 9"
+  },
+  {
+   "kind": "adds",
+   "a": "c13-13",
+   "c": "c13-22",
+   "extra": "mass as a second varying quantity (a = F/m)",
+   "extra_sort": "mass",
+   "why": "c13-13 holds mass fixed; c13-22 lets mass vary at fixed force. Both are F = m a, but c13-22 needs mass as an extra variable.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 5"
+  },
+  {
+   "kind": "adds",
+   "a": "c13-16",
+   "c": "c13-23",
+   "extra": "particle mass (p = m v)",
+   "extra_sort": "mass",
+   "why": "v = a t gives velocity growth with time; momentum needs the mass: p = m a t = F t.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 2, ch. 9"
+  },
+  {
+   "kind": "adds",
+   "a": "c13-12",
+   "c": "c13-04",
+   "extra": "mass as density times volume (KE = p^2/(2 rho V))",
+   "extra_sort": "mass",
+   "why": "c13-12 fixes mass; c13-04 varies density at fixed volume, so mass m = rho V enters.",
+   "reference": "Halliday, Resnick & Walker, Fundamentals of Physics, ch. 7, ch. 9, ch. 14"
+  }
+ ],
+ "cross_links": [
+  {
+   "kind": "adds",
+   "a": "b3-table-04",
+   "c": "c13-12",
+   "extra": "low-speed limit v << c with kinetic energy taken as E - m c^2",
+   "extra_sort": "neither",
+   "why": "Relativistic E^2 = (pc)^2 + (mc^2)^2 reduces to KE = p^2/(2m) at low speed.",
+   "reference": "Taylor, Classical Mechanics; Halliday, Resnick & Walker, ch. 37-38"
+  }
+ ],
+ "withdrawn": []
+}

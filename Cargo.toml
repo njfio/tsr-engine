@@ -11,6 +11,7 @@ members = [
     "crates/tsr-corpus",
     "crates/tsr-batch",
     "crates/tsr-eval",
+    "crates/tsr-canon",
 ]
 
 [workspace.package]

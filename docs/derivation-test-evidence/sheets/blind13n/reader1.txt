@@ -1,0 +1,42 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+A book describes a mirror between the physical world and a nonphysical side. Reflected across it, each physical relationship either keeps its shape or turns around. The book gives a rule for deciding which. You have not been given the rule. ('Movement' is the author's word for the nonphysical reflection of mass.)
+
+TASK
+For each physical statement below, decide what happens to the relationship when it is reflected to the nonphysical side:
+- KEEPS: the relationship keeps its shape.
+- TURNS: the relationship turns around.
+
+You have no rule to apply. Use your own knowledge of the physics and your own judgement, nothing else. You must choose KEEPS or TURNS for every statement. If you are in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+11. For a homogeneous sample of fixed mass, expanding or compressing it to a larger volume goes with lower uniform density.
+14. In uniform straight-line motion covering a fixed nonvanishing distance, a longer elapsed time goes with a smaller velocity.
+4. Among homogeneous bodies of fixed volume moving in a straight line at fixed nonvanishing momentum, greater uniform density goes with smaller kinetic energy.
+7. Among Newtonian particles moving along a straight line with the same fixed nonvanishing momentum, a larger mass goes with a smaller velocity.
+13. For a particle of fixed mass moving along a straight line in Newtonian mechanics, producing a larger acceleration requires a larger net force.
+12. For a Newtonian particle of fixed mass moving along a straight line, greater linear momentum goes with greater kinetic energy.
+15. Starting from rest along a straight line at fixed particle mass and fixed nonvanishing elapsed time, covering a greater distance requires a larger constant net force.
+2. Among homogeneous bodies occupying the same fixed volume, greater uniform density goes with greater mass.
+22. Under a fixed nonvanishing straight-line net force in Newtonian mechanics, a particle of larger mass undergoes a smaller acceleration.
+3. Among homogeneous bodies of fixed uniform density moving in a straight line at fixed nonvanishing momentum, a larger volume goes with smaller velocity.
+24. When a constant nonvanishing net force accelerates a particle of fixed mass from rest along a straight line, a longer elapsed time produces greater kinetic energy.
+16. Starting from rest under a fixed nonvanishing constant straight-line acceleration, a longer elapsed time produces a greater velocity.
+9. For a homogeneous body of fixed uniform density acted on by a fixed nonvanishing straight-line net force, a larger volume goes with smaller acceleration.
+19. Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, a larger acceleration takes a shorter elapsed time.
+23. When a constant nonvanishing net force accelerates a particle from rest along a straight line, a longer elapsed time produces greater momentum.
+21. To bring a particle from rest to a fixed nonvanishing straight-line momentum under a constant push, a longer elapsed time requires a smaller net force.
+18. Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, a greater distance traveled goes with a smaller acceleration.
+8. Between an isolated pair of point particles of fixed masses in Newtonian gravitation, a greater separation distance goes with a smaller mutual gravitational force.
+17. Starting from rest under constant straight-line acceleration over a fixed nonvanishing elapsed time, covering a greater distance requires a larger acceleration.
+5. Among homogeneous bodies of fixed volume moving in a straight line at fixed nonvanishing velocity, greater uniform density goes with greater momentum.
+1. Among homogeneous bodies made of material at the same fixed uniform density, a larger volume goes with greater mass.
+10. For a homogeneous body of fixed volume acted on by a fixed nonvanishing straight-line net force, greater uniform density goes with smaller acceleration.
+20. Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, covering a greater distance takes a longer elapsed time.
+6. Among Newtonian particles moving along a straight line at the same fixed nonvanishing velocity, a larger mass goes with greater momentum.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+NUMBER | KEEPS or TURNS | SURE or UNSURE | your reason in under 20 words

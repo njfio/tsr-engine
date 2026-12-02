@@ -1,0 +1,162 @@
+DIRECTOR as given
+   verdicts 40 (34 keeps, 6 turns)  loops 14  CONSISTENT  verdicts in a loop 30 of 40  turns in a loop 3 of 6
+      in a loop   2  held_short - mass
+      in no loop  3  no_shared_now - space
+      in a loop   6  cost_next - speed
+      in a loop   7  cost_next - mass
+      in no loop  37  binding - past_future
+      in no loop  38  dispersal - space
+DIRECTOR with arithmetic [+4 arithmetic]
+   verdicts 44 (38 keeps, 6 turns)  loops 18  CONSISTENT  verdicts in a loop 35 of 44  turns in a loop 3 of 6
+      in a loop   2  held_short - mass
+      in no loop  3  no_shared_now - space
+      in a loop   6  cost_next - speed
+      in a loop   7  cost_next - mass
+      in no loop  37  binding - past_future
+      in no loop  38  dispersal - space
+DIRECTOR without the director's inference
+   verdicts 39 (33 keeps, 6 turns)  loops 13  CONSISTENT  verdicts in a loop 28 of 39  turns in a loop 2 of 6
+      in no loop  2  held_short - mass
+      in no loop  3  no_shared_now - space
+      in a loop   6  cost_next - speed
+      in a loop   7  cost_next - mass
+      in no loop  37  binding - past_future
+      in no loop  38  dispersal - space
+READER A as written
+   verdicts 49 (36 keeps, 13 turns)  loops 25  CONTRADICTION  verdicts in a loop 46 of 49  turns in a loop 13 of 13
+      in a loop     massive_body_speed - light_speed_c
+      in a loop     massive_body_speed - light_speed_c
+      in a loop     massive_body_speed - energy_cost_of_speed
+      in a loop     massive_body_speed - energy_cost_of_speed
+      in a loop     massive_body_speed - energy_cost_of_speed
+      in a loop     massive_body_speed - energy_cost_of_speed
+      in a loop     energy_cost_of_speed - lorentz_factor_gamma
+      in a loop     energy_cost_of_speed - rest_mass
+      in a loop     energy_cost_of_speed - light_speed_c
+      in a loop     spatial_distance_dx - simultaneity_disagreement
+      in a loop     spatial_distance_dx - simultaneity_disagreement
+      in a loop     binding_strength - hardened_past
+      in a loop     binding_strength - hardened_past
+READER A one line per pair
+   verdicts 34 (27 keeps, 7 turns)  loops 10  CONTRADICTION  verdicts in a loop 25 of 34  turns in a loop 5 of 7
+      in a loop   A3  massive_body_speed - light_speed_c
+      in a loop   A5  massive_body_speed - energy_cost_of_speed
+      in a loop   A9  energy_cost_of_speed - lorentz_factor_gamma
+      in a loop   A10  energy_cost_of_speed - rest_mass
+      in a loop   A11  energy_cost_of_speed - light_speed_c
+      in no loop  A12  spatial_distance_dx - simultaneity_disagreement
+      in no loop  A43  binding_strength - hardened_past
+READER A one line per pair, with arithmetic [+7 arithmetic]
+   verdicts 41 (34 keeps, 7 turns)  loops 17  CONTRADICTION  verdicts in a loop 34 of 41  turns in a loop 5 of 7
+      in a loop   A3  massive_body_speed - light_speed_c
+      in a loop   A5  massive_body_speed - energy_cost_of_speed
+      in a loop   A9  energy_cost_of_speed - lorentz_factor_gamma
+      in a loop   A10  energy_cost_of_speed - rest_mass
+      in a loop   A11  energy_cost_of_speed - light_speed_c
+      in no loop  A12  spatial_distance_dx - simultaneity_disagreement
+      in no loop  A43  binding_strength - hardened_past
+READER A on the director's things
+   verdicts 32 (25 keeps, 7 turns)  loops 11  CONTRADICTION  verdicts in a loop 24 of 32  turns in a loop 5 of 7
+      in a loop   A3  speed - light_speed
+      in a loop   A5  speed - cost_next
+      in a loop   A9  cost_next - gamma
+      in a loop   A10  cost_next - mass
+      in a loop   A11  cost_next - light_speed
+      in no loop  A12  space - no_shared_now
+      in no loop  A43  binding - past_future
+READER A what-if: ceiling line removed
+   verdicts 33 (27 keeps, 6 turns)  loops 9  CONSISTENT  verdicts in a loop 24 of 33  turns in a loop 4 of 6
+      in a loop   A5  massive_body_speed - energy_cost_of_speed
+      in a loop   A9  energy_cost_of_speed - lorentz_factor_gamma
+      in a loop   A10  energy_cost_of_speed - rest_mass
+      in a loop   A11  energy_cost_of_speed - light_speed_c
+      in no loop  A12  spatial_distance_dx - simultaneity_disagreement
+      in no loop  A43  binding_strength - hardened_past
+READER A what-if: ceiling line removed, with arithmetic [+7 arithmetic]
+   verdicts 40 (34 keeps, 6 turns)  loops 16  CONSISTENT  verdicts in a loop 33 of 40  turns in a loop 4 of 6
+      in a loop   A5  massive_body_speed - energy_cost_of_speed
+      in a loop   A9  energy_cost_of_speed - lorentz_factor_gamma
+      in a loop   A10  energy_cost_of_speed - rest_mass
+      in a loop   A11  energy_cost_of_speed - light_speed_c
+      in no loop  A12  spatial_distance_dx - simultaneity_disagreement
+      in no loop  A43  binding_strength - hardened_past
+READER A what-if: ceiling re-filed as held short
+   verdicts 34 (27 keeps, 7 turns)  loops 9  CONSISTENT  verdicts in a loop 24 of 34  turns in a loop 4 of 7
+      in no loop  A3  WHATIF_held_short_of_c - rest_mass
+      in a loop   A5  massive_body_speed - energy_cost_of_speed
+      in a loop   A9  energy_cost_of_speed - lorentz_factor_gamma
+      in a loop   A10  energy_cost_of_speed - rest_mass
+      in a loop   A11  energy_cost_of_speed - light_speed_c
+      in no loop  A12  spatial_distance_dx - simultaneity_disagreement
+      in no loop  A43  binding_strength - hardened_past
+READER B as written
+   verdicts 35 (25 keeps, 10 turns)  loops 11  CONSISTENT  verdicts in a loop 24 of 35  turns in a loop 7 of 10
+      in no loop    binding_strength - resistance
+      in no loop    past_hardened_history - binding_strength
+      in a loop     spatial_distance - disagreement_on_now
+      in a loop     spatial_distance - disagreement_on_now
+      in a loop     mass - light_speed_ceiling
+      in a loop     mass - light_speed_ceiling
+      in a loop     speed_of_massive_object_toward_c - energy_cost_of_pushing_mass
+      in a loop     speed_of_massive_object_toward_c - energy_cost_of_pushing_mass
+      in a loop     speed_of_massive_object_toward_c - energy_cost_of_pushing_mass
+      in no loop    acceleration - holding_position_vs_free_fall
+READER B one line per pair
+   verdicts 28 (22 keeps, 6 turns)  loops 4  CONSISTENT  verdicts in a loop 11 of 28  turns in a loop 0 of 6
+      in no loop  B22  binding_strength - resistance
+      in no loop  B23  past_hardened_history - binding_strength
+      in no loop  B24  spatial_distance - disagreement_on_now
+      in no loop  B26  mass - light_speed_ceiling
+      in no loop  B28  speed_of_massive_object_toward_c - energy_cost_of_pushing_mass
+      in no loop  B35  acceleration - holding_position_vs_free_fall
+READER B one line per pair, with arithmetic [+6 arithmetic]
+   verdicts 34 (28 keeps, 6 turns)  loops 10  CONSISTENT  verdicts in a loop 21 of 34  turns in a loop 0 of 6
+      in no loop  B22  binding_strength - resistance
+      in no loop  B23  past_hardened_history - binding_strength
+      in no loop  B24  spatial_distance - disagreement_on_now
+      in no loop  B26  mass - light_speed_ceiling
+      in no loop  B28  speed_of_massive_object_toward_c - energy_cost_of_pushing_mass
+      in no loop  B35  acceleration - holding_position_vs_free_fall
+READER B on the director's things
+   verdicts 26 (20 keeps, 6 turns)  loops 4  CONSISTENT  verdicts in a loop 10 of 26  turns in a loop 0 of 6
+      in no loop  B22  binding - B:resistance
+      in no loop  B23  past_future - binding
+      in no loop  B24  space - no_shared_now
+      in no loop  B26  mass - held_short
+      in no loop  B28  speed - cost_next
+      in no loop  B35  acceleration - B:holding_position_vs_free_fall
+POOLED all three
+   verdicts 53 (42 keeps, 11 turns)  loops 19  CONTRADICTION  verdicts in a loop 35 of 53  turns in a loop 6 of 11
+      in a loop   D2  held_short - mass
+      in no loop  D3  no_shared_now - space
+      in a loop   D6  cost_next - speed
+      in a loop   D7  cost_next - mass
+      in no loop  D37  binding - past_future
+      in no loop  D38  dispersal - space
+      in a loop   A3  speed - light_speed
+      in a loop   A9  cost_next - gamma
+      in a loop   A11  cost_next - light_speed
+      in no loop  B22  binding - B:resistance
+      in no loop  B35  acceleration - B:holding_position_vs_free_fall
+POOLED what-if: reader A's ceiling line removed
+   verdicts 52 (42 keeps, 10 turns)  loops 18  CONSISTENT  verdicts in a loop 34 of 52  turns in a loop 5 of 10
+      in a loop   D2  held_short - mass
+      in no loop  D3  no_shared_now - space
+      in a loop   D6  cost_next - speed
+      in a loop   D7  cost_next - mass
+      in no loop  D37  binding - past_future
+      in no loop  D38  dispersal - space
+      in a loop   A9  cost_next - gamma
+      in a loop   A11  cost_next - light_speed
+      in no loop  B22  binding - B:resistance
+      in no loop  B35  acceleration - B:holding_position_vs_free_fall
+JOINED Book 1 + Book 3 (director)
+   verdicts 54 (46 keeps, 8 turns)  loops 21  CONSISTENT  verdicts in a loop 41 of 54  turns in a loop 3 of 8
+      in a loop   3.2  held_short - mass
+      in no loop  3.3  no_shared_now - space
+      in a loop   3.6  cost_next - speed
+      in a loop   3.7  cost_next - mass
+      in no loop  3.37  binding - past_future
+      in no loop  3.38  dispersal - space
+      in no loop  1.25  loss - contact
+      in no loop  1.26  cancellation - space

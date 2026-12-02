@@ -1,0 +1,45 @@
+ROUND 12, ADDENDUM 1
+Written 2026-12-01, about 11:10 EST, before any answer of the author's exists.
+
+plan12.txt is not changed. Its sha256 is still
+5850236b583aa8ea9b3b42964fedd44896633c564ff7f30af5dd8c3b7bbae409
+
+WHAT THIS ADDENDUM CHANGES
+Only the section "A SECOND USE OF HIS ANSWERS, PLANNED APART". Nothing about the reader test
+changes: the sheets, the order, the three arms, the measures and the outcome meanings stand as
+written.
+
+WHY
+That section said his 30 answers would also be given to the category-theory model, to see whether
+the answers chain, whether identities keep, and whether one sign per term fits.
+
+The links between the 30 statements were then written from physics alone and committed in the
+tsr-engine checker before any answer existed (commits 3e20dbc, f45a763, 439e418), and the checker
+printed what can be tested with no answers (commits 90128e7, 66c5f7e). It shows:
+
+- The 30 statements use 40 different quantities.
+- 4 links were found (3 among the thirty, 1 to the printed tables). None can be counted, because
+  each has an end that does not join exactly two quantities in a more-or-less way. This holds
+  under any answers.
+- The one-sign-per-term test has 0 independent loops: 13 two-quantity relationships over 20 terms
+  in 7 separate pieces for the thirty alone, 15 over 22 terms in 7 pieces with the printed tables
+  added. With no loop, signs always exist, so nothing is tested, under any answers.
+
+WHAT THE SECOND USE IS NOW
+His answers on the 30 can feed the model in two ways only:
+1. Identity or definition. Four statements are marked that way from physics alone (1, 9, 18, 25).
+   A functor keeps these. The report will give how many of the four he marks keeps, beside the
+   same count on 1,000 shuffles of his keeps-and-turns answers among the statements he answered.
+2. No partner. What the two versions of the forgetting step say for each of the 30 is already
+   stored in the checker (version A: all 30 cross; version B: stops for 1, 4, 5, 6, 7, 9, 11, 21,
+   22, crosses for the rest). His no partner marks will be set beside them and the differences
+   listed. No agreement count was declared for this and none will be reported as a score.
+
+The chain check and the one-sign-per-term check will NOT be run on these 30, and no report will
+say or imply that they were.
+
+WHAT IS PLANNED APART
+A separate, smaller set of statements that share quantities, so that chains and loops exist, with
+its own plan file written before the author is asked to mark it.
+
+NO FORECAST IS RECORDED.

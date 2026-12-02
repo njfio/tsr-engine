@@ -1,0 +1,283 @@
+##### book3/whatif-a1-cost-row-every-formula-turns.json
+file: book3/whatif-a1-cost-row-every-formula-turns.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 48 (34 keeps, 14 turns)
+separate groups: 4   independent loops: 22
+RESULT: CONTRADICTION (7 loop(s) with an odd number of turns)
+  odd loop closed by: R20 gamma - speed [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+  odd loop closed by: R21 clock - gamma [keeps]
+      with: R22 clock - speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: R23 length - gamma [keeps]
+      with: R24 length - speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: Ra2 energy - mass [turns]
+      with: R9 energy - mass [keeps]
+  odd loop closed by: Ra5 moving_energy - mass [turns]
+      with: R12 energy - moving_energy [keeps]
+      with: R9 energy - mass [keeps]
+  odd loop closed by: Ra6 momentum - mass [turns]
+      with: R17 momentum - light_speed [keeps]
+      with: R9 energy - mass [keeps]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: Ra7 momentum - speed [turns]
+      with: R17 momentum - light_speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+leave-one-out: 0 of 48 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               38 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-a2-cost-row-new-pairs-turn.json
+file: book3/whatif-a2-cost-row-new-pairs-turn.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 44 (34 keeps, 10 turns)
+separate groups: 4   independent loops: 18
+RESULT: CONTRADICTION (4 loop(s) with an odd number of turns)
+  odd loop closed by: R20 gamma - speed [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+  odd loop closed by: R21 clock - gamma [keeps]
+      with: R22 clock - speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: R23 length - gamma [keeps]
+      with: R24 length - speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: Ra3 energy - gamma [turns]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: Ra5 moving_energy - mass [turns]
+      with: R12 energy - moving_energy [keeps]
+      with: R9 energy - mass [keeps]
+leave-one-out: 0 of 44 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               34 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-b1-cost-is-energy.json
+file: book3/whatif-b1-cost-is-energy.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 15
+RESULT: CONTRADICTION (4 loop(s) with an odd number of turns)
+  odd loop closed by: R6 energy - speed [turns]
+      with: R10 energy - light_speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+  odd loop closed by: R9 energy - mass [keeps]
+      with: R7 energy - mass [turns]
+  odd loop closed by: R14 moving_energy - force [keeps]
+      with: R12 energy - moving_energy [keeps]
+      with: R29 force - mass [keeps]
+      with: R7 energy - mass [turns]
+  odd loop closed by: R15 momentum - mass [keeps]
+      with: R17 momentum - light_speed [keeps]
+      with: R7 energy - mass [turns]
+      with: R10 energy - light_speed [keeps]
+leave-one-out: 0 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-b2-cost-is-kinetic-energy.json
+file: book3/whatif-b2-cost-is-kinetic-energy.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 15
+RESULT: CONTRADICTION (3 loop(s) with an odd number of turns)
+  odd loop closed by: R6 moving_energy - speed [turns]
+      with: R12 energy - moving_energy [keeps]
+      with: R10 energy - light_speed [keeps]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+  odd loop closed by: R7 moving_energy - mass [turns]
+      with: R12 energy - moving_energy [keeps]
+      with: R9 energy - mass [keeps]
+  odd loop closed by: R8 held_short - moving_energy [keeps]
+      with: R2 held_short - mass [turns]
+      with: R9 energy - mass [keeps]
+      with: R12 energy - moving_energy [keeps]
+leave-one-out: 0 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 0 come out as given.
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-c-ceiling-as-mass-speed.json
+file: book3/whatif-c-ceiling-as-mass-speed.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 39 (33 keeps, 6 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: Rc1 speed - mass [turns]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: R9 energy - mass [keeps]
+      with: R10 energy - light_speed [keeps]
+leave-one-out: 1 of 39 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
+  the others require keeps for: Rc1 speed - mass [turns]
+               28 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-d-anything-with-mass-turns.json
+file: book3/whatif-d-anything-with-mass-turns.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 40 (31 keeps, 9 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
+  odd loop closed by: R7 cost_next - mass [turns]
+      with: R6 cost_next - speed [turns]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+      with: R9 energy - mass [turns]
+      with: R10 energy - light_speed [keeps]
+  odd loop closed by: R8 held_short - cost_next [keeps]
+      with: R2 held_short - mass [turns]
+      with: R9 energy - mass [turns]
+      with: R10 energy - light_speed [keeps]
+      with: R6 cost_next - speed [turns]
+      with: R18 speed - space [keeps]
+      with: R4 light_speed - space [keeps]
+leave-one-out: 1 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
+  the others require keeps for: R6 cost_next - speed [turns]
+               29 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-e-entropy-one-thing.json
+file: book3/whatif-e-entropy-one-thing.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 15
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: R39 dispersal - time [keeps]
+      with: R38 dispersal - space [turns]
+      with: R4 light_speed - space [keeps]
+      with: R5 light_speed - time [keeps]
+leave-one-out: 2 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 2 come out as given.
+  the others require keeps for: R38 dispersal - space [turns]
+  the others require turns for: R39 dispersal - time [keeps]
+               30 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               8 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R40 far_action - local_outcome [keeps]
+
+##### book3/whatif-f-control-gamma-reversed.json
+file: book3/whatif-f-control-gamma-reversed.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 40 (33 keeps, 7 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
+  odd loop closed by: R21 clock - gamma [keeps]
+      with: R22 clock - speed [keeps]
+      with: R20 gamma - speed [turns]
+  odd loop closed by: R23 length - gamma [keeps]
+      with: R24 length - speed [keeps]
+      with: R20 gamma - speed [turns]
+leave-one-out: 1 of 40 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
+  the others require keeps for: R20 gamma - speed [turns]
+               29 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+

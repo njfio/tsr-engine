@@ -1,0 +1,9 @@
+ROUND 2 PRE-REGISTRATION, written before any round-2 reader was started: 2026-12-01T07:52:26
+Only change from round 1: two printed sentences added (Book 1 p. 119 'Distance is what resistance makes, and there is none on the nonphysical side'; p. 116 'there's no resistance in them to flip, and they keep their shape', said of relationships that are the same for every mass). Same instructions, same 18 statements, fresh readers, new shuffles.
+Round 1 result (5 readers, p. 20 paragraph only): unanimous on G keeps, H turns, I turns, L turns, O keeps (match print); K turns 5/5 (print keeps, author's declared call); R turns 5/5 (print stops); CANT_SAY 5/5 on A B C D E F M N Q; J 3 keeps / 2 cant; P 1 keeps / 4 cant.
+Round 2 predictions:
+  E, F -> KEEPS (>=4/5).  A, B, D, M, J, P -> KEEPS (>=4/5).  C -> TURNS (>=4/5).
+  N (interference): readers will NOT give the printed TURNS; they will say KEEPS or CANT_SAY.
+  Q (two clocks): split between TURNS and KEEPS; nobody can give the printed 'stops' because the sheet has no such option except CANT_SAY.
+  G, H, I, L, O unchanged. K still TURNS. R still TURNS.
+Scoring rule unchanged: reproduced = at least 4 of 5 give the printed answer.

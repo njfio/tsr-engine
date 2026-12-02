@@ -1,0 +1,138 @@
+[
+ {
+  "id": "c14-01",
+  "statement": "For a fixed mass, a larger net force on a body goes with a larger acceleration of that body."
+ },
+ {
+  "id": "c14-02",
+  "statement": "For a fixed net force, a larger mass goes with a smaller acceleration."
+ },
+ {
+  "id": "c14-03",
+  "statement": "For a fixed acceleration, a larger mass goes with a larger net force."
+ },
+ {
+  "id": "c14-04",
+  "statement": "For a fixed speed, a larger mass goes with more kinetic energy."
+ },
+ {
+  "id": "c14-05",
+  "statement": "For a fixed mass, a greater speed goes with more kinetic energy."
+ },
+ {
+  "id": "c14-06",
+  "statement": "For a fixed kinetic energy, a larger mass goes with a lower speed."
+ },
+ {
+  "id": "c14-07",
+  "statement": "For a fixed volume, a larger mass goes with a greater density."
+ },
+ {
+  "id": "c14-08",
+  "statement": "For a fixed mass, a larger volume goes with a lower density."
+ },
+ {
+  "id": "c14-09",
+  "statement": "For a fixed density, a larger volume goes with a larger mass."
+ },
+ {
+  "id": "c14-10",
+  "statement": "For a fixed time of travel, a greater distance covered goes with a greater steady speed."
+ },
+ {
+  "id": "c14-11",
+  "statement": "For a fixed distance covered, a longer time of travel goes with a lower steady speed."
+ },
+ {
+  "id": "c14-12",
+  "statement": "For a fixed steady speed, a longer time of travel goes with a greater distance covered."
+ },
+ {
+  "id": "c14-13",
+  "statement": "For a fixed distance moved along the direction of a steady net force, a larger net force goes with more work done on the body."
+ },
+ {
+  "id": "c14-14",
+  "statement": "For a fixed steady net force, a greater distance moved along its direction goes with more work done on the body."
+ },
+ {
+  "id": "c14-15",
+  "statement": "For a fixed amount of work done, a larger steady net force goes with a shorter distance moved along its direction."
+ },
+ {
+  "id": "c14-16",
+  "statement": "With the other body's mass held fixed, and the separation held fixed, a larger mass of one body goes with a stronger gravitational force between the two bodies."
+ },
+ {
+  "id": "c14-17",
+  "statement": "With both bodies' masses held fixed, a larger separation between the bodies goes with a weaker gravitational force between them."
+ },
+ {
+  "id": "c14-18",
+  "statement": "With the other body's mass held fixed, and the gravitational force held fixed, a larger mass of one body goes with a larger separation between the bodies."
+ },
+ {
+  "id": "c14-19",
+  "statement": "For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a longer orbital period."
+ },
+ {
+  "id": "c14-20",
+  "statement": "For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a shorter orbital period."
+ },
+ {
+  "id": "c14-21",
+  "statement": "For a light body in a circular orbit around a heavy body, with the orbital period held fixed, a larger mass of the heavy body goes with a larger orbit radius."
+ },
+ {
+  "id": "c14-22",
+  "statement": "For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a lower orbital speed."
+ },
+ {
+  "id": "c14-23",
+  "statement": "For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a greater orbital speed."
+ },
+ {
+  "id": "c14-24",
+  "statement": "For a light body in a circular orbit around a heavy body, with the orbital speed held fixed, a larger mass of the heavy body goes with a larger orbit radius."
+ },
+ {
+  "id": "c14-25",
+  "statement": "At a fixed distance from an attracting body, a larger mass of that body goes with a stronger gravitational field strength."
+ },
+ {
+  "id": "c14-26",
+  "statement": "For an attracting body of fixed mass, a greater distance from it goes with a weaker gravitational field strength."
+ },
+ {
+  "id": "c14-27",
+  "statement": "For a fixed gravitational field strength, a larger mass of the attracting body goes with a greater distance from it."
+ },
+ {
+  "id": "c14-28",
+  "statement": "For any body, with the speed of light taken as the same throughout, more mass goes with more rest energy."
+ },
+ {
+  "id": "c14-29",
+  "statement": "For a light body in a circular orbit around a heavy body of fixed mass, a longer orbital period goes with a lower orbital speed."
+ },
+ {
+  "id": "c14-30",
+  "statement": "At a fixed distance from the centre of an attracting body, a stronger gravitational field strength there goes with a greater circular orbital speed at that distance."
+ },
+ {
+  "id": "c14-31",
+  "statement": "For a light body in a circular orbit around a heavy body, with both masses held fixed, a weaker gravitational force between them goes with a longer orbital period."
+ },
+ {
+  "id": "c14-32",
+  "statement": "For a body of fixed mass moving at steady speed for a fixed time, a greater distance covered goes with more kinetic energy."
+ },
+ {
+  "id": "c14-33",
+  "statement": "For bodies of the same volume given the same acceleration, a greater density goes with a larger net force."
+ },
+ {
+  "id": "c14-34",
+  "statement": "For a body of fixed mass moved through a fixed distance along the direction of a steady net force, a larger acceleration goes with more work done on it."
+ }
+]

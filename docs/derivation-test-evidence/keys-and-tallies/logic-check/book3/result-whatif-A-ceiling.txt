@@ -1,0 +1,115 @@
+##### WHAT-IF ON READER A'S LIST: ONLY THE CEILING LINE (A3) REMOVED #####
+file: book3/whatif-A-without-ceiling-line.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 33 (27 keeps, 6 turns)
+separate groups: 5   independent loops: 9
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed_c, observer_motion, rest_energy, rest_momentum_along_time, spacetime_interval, matter_resistance_in_medium, massive_body_speed, lorentz_factor_gamma, rest_mass, total_energy, space_distance, time_elapsed, proper_time_along_light_ray, momentum_through_space, proper_time_journey, moving_object_length, force, momentum_term_pc, kinetic_energy, acceleration
+           mark B = energy_cost_of_speed
+  group 2: mark A = spatial_distance_dx
+           mark B = simultaneity_disagreement
+  group 3: mark A = binding_strength
+           mark B = hardened_past
+  group 4: mark A = incoming_causal_flow, outgoing_causal_flow
+           mark B = (none)
+  group 5: mark A = small_gravity_well, large_gravity_well
+           mark B = (none)
+leave-one-out: 24 of 33 verdicts sit in a loop, so the others fix what they must be;
+               24 of those 24 come out as given.
+               9 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA18 total_energy - momentum_term_pc [keeps]
+      RA23 force - acceleration [keeps]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+single-change test: reversing any one verdict breaks consistency in 24 of 33 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (7 verdicts added) ===
+things in use: 29   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 5   independent loops: 16
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed_c, observer_motion, rest_energy, rest_momentum_along_time, spacetime_interval, matter_resistance_in_medium, rest_mass, space_distance, time_elapsed, massive_body_speed, lorentz_factor_gamma, total_energy, momentum_term_pc, kinetic_energy, proper_time_along_light_ray, force, momentum_through_space, acceleration, proper_time_journey, moving_object_length
+           mark B = energy_cost_of_speed
+  group 2: mark A = spatial_distance_dx
+           mark B = simultaneity_disagreement
+  group 3: mark A = binding_strength
+           mark B = hardened_past
+  group 4: mark A = incoming_causal_flow, outgoing_causal_flow
+           mark B = (none)
+  group 5: mark A = small_gravity_well, large_gravity_well
+           mark B = (none)
+leave-one-out: 33 of 40 verdicts sit in a loop, so the others fix what they must be;
+               33 of those 33 come out as given.
+               7 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+single-change test: reversing any one verdict breaks consistency in 33 of 40 cases.
+
+##### WHAT-IF ON READER A'S LIST: THE CEILING LINE RE-FILED AS BEING HELD SHORT, TURNING AGAINST MASS #####
+file: book3/whatif-A-ceiling-read-as-held-short.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 34 (27 keeps, 7 turns)
+separate groups: 5   independent loops: 9
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed_c, observer_motion, rest_energy, rest_momentum_along_time, spacetime_interval, matter_resistance_in_medium, massive_body_speed, lorentz_factor_gamma, rest_mass, total_energy, space_distance, time_elapsed, proper_time_along_light_ray, momentum_through_space, proper_time_journey, moving_object_length, force, momentum_term_pc, kinetic_energy, acceleration
+           mark B = energy_cost_of_speed, WHATIF_held_short_of_c
+  group 2: mark A = spatial_distance_dx
+           mark B = simultaneity_disagreement
+  group 3: mark A = binding_strength
+           mark B = hardened_past
+  group 4: mark A = incoming_causal_flow, outgoing_causal_flow
+           mark B = (none)
+  group 5: mark A = small_gravity_well, large_gravity_well
+           mark B = (none)
+leave-one-out: 24 of 34 verdicts sit in a loop, so the others fix what they must be;
+               24 of those 24 come out as given.
+               10 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA3 WHATIF_held_short_of_c - rest_mass [turns]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA18 total_energy - momentum_term_pc [keeps]
+      RA23 force - acceleration [keeps]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+single-change test: reversing any one verdict breaks consistency in 24 of 34 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (7 verdicts added) ===
+things in use: 30   verdicts: 41 (34 keeps, 7 turns)
+separate groups: 5   independent loops: 16
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed_c, observer_motion, rest_energy, rest_momentum_along_time, spacetime_interval, matter_resistance_in_medium, rest_mass, space_distance, time_elapsed, massive_body_speed, lorentz_factor_gamma, total_energy, momentum_term_pc, kinetic_energy, proper_time_along_light_ray, force, momentum_through_space, acceleration, proper_time_journey, moving_object_length
+           mark B = energy_cost_of_speed, WHATIF_held_short_of_c
+  group 2: mark A = spatial_distance_dx
+           mark B = simultaneity_disagreement
+  group 3: mark A = binding_strength
+           mark B = hardened_past
+  group 4: mark A = incoming_causal_flow, outgoing_causal_flow
+           mark B = (none)
+  group 5: mark A = small_gravity_well, large_gravity_well
+           mark B = (none)
+leave-one-out: 33 of 41 verdicts sit in a loop, so the others fix what they must be;
+               33 of those 33 come out as given.
+               8 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA3 WHATIF_held_short_of_c - rest_mass [turns]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+single-change test: reversing any one verdict breaks consistency in 33 of 41 cases.

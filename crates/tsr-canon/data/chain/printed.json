@@ -1,0 +1,70 @@
+{
+  "note": "Links the books print, kept apart from the blind set and never added to its counts, and the printed reasons the report quotes for each blind adds link and each fork. Quotes are verbatim; 'where' is a Book 1 v58 page or a Book 3 chapter file and line.",
+  "links": [
+    {
+      "kind": "same",
+      "a": "b3-table-12",
+      "b": "b3-table-13",
+      "book": 1,
+      "where": "p. 114",
+      "quote": "Expansion Dilation and Vibrational Contraction are that one relationship, seen from its two ends."
+    },
+    {
+      "kind": "adds",
+      "a": "b3-table-05",
+      "c": "b3-table-15",
+      "extra": "energy",
+      "book": 1,
+      "where": "p. 117",
+      "quote": "Rows eleven and twelve follow from it, and the structure makes that call for me. What curves space and time is energy, and on this diagram there’s one energy, at the center, shared by both sides. Gravity reflects as Attraction, and Attraction isn’t on either side of the mirror; it’s what receptive and resistant make together. So if seven keeps its shape, gravity does too."
+    },
+    {
+      "kind": "adds",
+      "a": "b3-table-12",
+      "c": "b3-table-03",
+      "extra": "a mass",
+      "book": 1,
+      "where": "p. 116",
+      "quote": "Number eight comes out of the same geometry, but it’s a different kind of statement. It’s what it costs to push a mass through it, and a cost is resistance at work."
+    },
+    {
+      "kind": "adds",
+      "a": "b3-table-01",
+      "c": "b3-table-02",
+      "extra": "the distance between them",
+      "book": 1,
+      "where": "p. 119",
+      "quote": "Physically, because light’s speed is the same for everyone, two observers moving relative to each other don’t share a now; whether two things happen at once depends on the distance between them."
+    }
+  ],
+  "reasons": [
+    {
+      "a": "b3-table-12",
+      "c": "b3-table-13",
+      "book": 1,
+      "where": "p. 116",
+      "quote": "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+    },
+    {
+      "a": "b3-table-04",
+      "c": "b3-table-03",
+      "book": 3,
+      "where": "chapters/02-the-limit-that-isnt-a-wall.md line 71",
+      "quote": "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`). Mass is in that cost, and mass is resistance."
+    },
+    {
+      "a": "b3-table-04",
+      "c": "b3-table-05",
+      "book": 3,
+      "where": "chapters/03-the-exchange-rate.md line 61",
+      "quote": "Here, `E = mc²` is an identity: two names for one conserved energy."
+    },
+    {
+      "a": "b3-table-01",
+      "c": "b3-table-12",
+      "book": 1,
+      "where": "p. 116",
+      "quote": "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+    }
+  ]
+}

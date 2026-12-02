@@ -1,0 +1,98 @@
+[
+ {
+  "id": "c13-01",
+  "statement": "Among homogeneous bodies made of material at the same fixed uniform density, a larger volume goes with greater mass."
+ },
+ {
+  "id": "c13-02",
+  "statement": "Among homogeneous bodies occupying the same fixed volume, greater uniform density goes with greater mass."
+ },
+ {
+  "id": "c13-03",
+  "statement": "Among homogeneous bodies of fixed uniform density moving in a straight line at fixed nonvanishing momentum, a larger volume goes with smaller velocity."
+ },
+ {
+  "id": "c13-04",
+  "statement": "Among homogeneous bodies of fixed volume moving in a straight line at fixed nonvanishing momentum, greater uniform density goes with smaller kinetic energy."
+ },
+ {
+  "id": "c13-05",
+  "statement": "Among homogeneous bodies of fixed volume moving in a straight line at fixed nonvanishing velocity, greater uniform density goes with greater momentum."
+ },
+ {
+  "id": "c13-06",
+  "statement": "Among Newtonian particles moving along a straight line at the same fixed nonvanishing velocity, a larger mass goes with greater momentum."
+ },
+ {
+  "id": "c13-07",
+  "statement": "Among Newtonian particles moving along a straight line with the same fixed nonvanishing momentum, a larger mass goes with a smaller velocity."
+ },
+ {
+  "id": "c13-08",
+  "statement": "Between an isolated pair of point particles of fixed masses in Newtonian gravitation, a greater separation distance goes with a smaller mutual gravitational force."
+ },
+ {
+  "id": "c13-09",
+  "statement": "For a homogeneous body of fixed uniform density acted on by a fixed nonvanishing straight-line net force, a larger volume goes with smaller acceleration."
+ },
+ {
+  "id": "c13-10",
+  "statement": "For a homogeneous body of fixed volume acted on by a fixed nonvanishing straight-line net force, greater uniform density goes with smaller acceleration."
+ },
+ {
+  "id": "c13-11",
+  "statement": "For a homogeneous sample of fixed mass, expanding or compressing it to a larger volume goes with lower uniform density."
+ },
+ {
+  "id": "c13-12",
+  "statement": "For a Newtonian particle of fixed mass moving along a straight line, greater linear momentum goes with greater kinetic energy."
+ },
+ {
+  "id": "c13-13",
+  "statement": "For a particle of fixed mass moving along a straight line in Newtonian mechanics, producing a larger acceleration requires a larger net force."
+ },
+ {
+  "id": "c13-14",
+  "statement": "In uniform straight-line motion covering a fixed nonvanishing distance, a longer elapsed time goes with a smaller velocity."
+ },
+ {
+  "id": "c13-15",
+  "statement": "Starting from rest along a straight line at fixed particle mass and fixed nonvanishing elapsed time, covering a greater distance requires a larger constant net force."
+ },
+ {
+  "id": "c13-16",
+  "statement": "Starting from rest under a fixed nonvanishing constant straight-line acceleration, a longer elapsed time produces a greater velocity."
+ },
+ {
+  "id": "c13-17",
+  "statement": "Starting from rest under constant straight-line acceleration over a fixed nonvanishing elapsed time, covering a greater distance requires a larger acceleration."
+ },
+ {
+  "id": "c13-18",
+  "statement": "Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, a greater distance traveled goes with a smaller acceleration."
+ },
+ {
+  "id": "c13-19",
+  "statement": "Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, a larger acceleration takes a shorter elapsed time."
+ },
+ {
+  "id": "c13-20",
+  "statement": "Starting from rest under constant straight-line acceleration to reach a fixed nonvanishing final velocity, covering a greater distance takes a longer elapsed time."
+ },
+ {
+  "id": "c13-21",
+  "statement": "To bring a particle from rest to a fixed nonvanishing straight-line momentum under a constant push, a longer elapsed time requires a smaller net force."
+ },
+ {
+  "id": "c13-22",
+  "statement": "Under a fixed nonvanishing straight-line net force in Newtonian mechanics, a particle of larger mass undergoes a smaller acceleration."
+ },
+ {
+  "id": "c13-23",
+  "statement": "When a constant nonvanishing net force accelerates a particle from rest along a straight line, a longer elapsed time produces greater momentum."
+ },
+ {
+  "id": "c13-24",
+  "statement": "When a constant nonvanishing net force accelerates a particle of fixed mass from rest along a straight line, a longer elapsed time produces greater kinetic energy."
+ }
+]

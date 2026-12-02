@@ -1,0 +1,1222 @@
+Chain check: one law (printed keeps and turns respect composition) over a small set of links.
+
+Coverage
+  canon rows: 60
+  rows with a physics statement (given to the blind sub-agent): 22
+  of those, "more of this gives more or less of that": 5 (b3-table-03, b3-table-05, b3-table-08, b3-table-12, b3-table-13)
+  rows with a printed keeps or turns: 11 (9 keeps, 2 turns)
+  same links: 0 written, 0 counted
+  chain links: 0 written, 0 counted
+  adds links: 5 written, 1 counted
+  rows touched by a link: 7 (b3-table-01, b3-table-03, b3-table-04, b3-table-05, b3-table-07, b3-table-12, b3-table-13); by a counted link: 2 (b3-table-12, b3-table-13)
+
+Blind links, one by one
+- adds b3-table-04 -> b3-table-05
+    b3-table-04: keeps
+    b3-table-05: keeps
+    terms: energy (E) [centre]; momentum (p) [not placed in print]; rest mass (m) [physical side]; rest energy (E0) [centre]; speed of light (c) [physical side]
+    extra: zero momentum (p = 0), i.e. the body's rest frame [none of these]
+    through the centre: no
+    not counted (printed answers would give: stayed, extra none of these):
+      not chainable as stated: b3-table-04 is other (Energy-momentum relation E^2 = (pc)^2 + (mc^2)^2, an equality among the three quantities.)
+      momentum (p): not placed in print
+    printed reason (Book 3, chapters/03-the-exchange-rate.md line 61): "Here, `E = mc²` is an identity: two names for one conserved energy."
+- adds b3-table-04 -> b3-table-03
+    b3-table-04: keeps
+    b3-table-03: turns
+    terms: energy (E) [centre]; momentum (p) [not placed in print]; rest mass (m) [physical side]; speed (v) [physical side]; speed of light (c) [physical side]
+    extra: a nonzero rest mass, and the relation between momentum and velocity (p = γmv) [mass]
+    through the centre: no
+    not counted (printed answers would give: changed, extra mass):
+      not chainable as stated: b3-table-04 is other (Energy-momentum relation E^2 = (pc)^2 + (mc^2)^2, an equality among the three quantities.)
+      momentum (p): not placed in print
+    printed reason (Book 3, chapters/02-the-limit-that-isnt-a-wall.md line 71): "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`). Mass is in that cost, and mass is resistance."
+- adds b3-table-01 -> b3-table-12
+    b3-table-01: keeps
+    b3-table-12: keeps
+    terms: speed of light (c) [physical side]; relative velocity of observers (v) [physical side]; proper time (τ) [physical side]; coordinate time (t) [physical side]; relative velocity (v) [physical side]
+    extra: the geometry of a light clock, with transverse lengths unchanged by relative motion [distance or separation]
+    through the centre: no
+    not counted (printed answers would give: stayed, extra distance or separation):
+      not chainable as stated: b3-table-01 is invariance (The measured speed of light is the same for every inertial observer, which forces the relativistic velocity-addition rule.)
+    printed reason (Book 1, p. 116): "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+- adds b3-table-12 -> b3-table-13
+    b3-table-12: keeps
+    b3-table-13: keeps
+    terms: proper time (τ) [physical side]; coordinate time (t) [physical side]; relative velocity (v) [physical side]; length along motion (L) [physical side]; proper length (L0) [physical side]
+    extra: the definition of length as speed times elapsed time, and the relative speed (v) [distance or separation]
+    through the centre: no
+    counted: stayed, extra distance or separation
+    printed reason (Book 1, p. 116): "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+- adds b3-table-01 -> b3-table-07
+    b3-table-01: keeps
+    b3-table-07: no printed answer
+    terms: speed of light (c) [physical side]; relative velocity of observers (v) [physical side]; time separation of events (Δt) [physical side]; spatial separation of events (Δx) [physical side]; spacetime interval (s) [not placed in print]
+    extra: the spacetime interval between the two events, and causality (no signal faster than c) [none of these]
+    through the centre: no
+    not counted (printed answers would give: no printed answer):
+      not chainable as stated: b3-table-01 is invariance (The measured speed of light is the same for every inertial observer, which forces the relativistic velocity-addition rule.)
+      not chainable as stated: b3-table-07 is classification (Classifies event pairs as timelike, lightlike or spacelike by the sign of the interval, which fixes causal order.)
+      spacetime interval (s): not placed in print
+      b3-table-07: no printed answer
+    printed reason: none found
+
+Longer routes (every same and chain link, mod 2)
+  no set of same and chain links that cannot all hold
+
+Counts, real beside 1000 shuffles (seed 20261201; 11 rows with an answer, 55 distinct assignments)
+  Only 1 link(s) counted: a control on so few links cannot separate the table from chance.
+  same links that hold: real 0; shuffles average 0.000, lowest 0, highest 0
+  same links that fork: real 0; shuffles average 0.000, lowest 0, highest 0
+  chain links that hold: real 0; shuffles average 0.000, lowest 0, highest 0
+  chain links that fork: real 0; shuffles average 0.000, lowest 0, highest 0
+  adds: changed, extra mass or distance: real 0; shuffles average 0.352, lowest 0, highest 1
+  adds: changed, extra not: real 0; shuffles average 0.000, lowest 0, highest 0
+  adds: stayed, extra mass or distance: real 1; shuffles average 0.648, lowest 0, highest 1
+  adds: stayed, extra not: real 0; shuffles average 0.000, lowest 0, highest 0
+  holds (the control's comparison): real 0; shuffles average 0.352, lowest 0, highest 1
+  real holds above the shuffle's in 0 of 1000, below in 352, equal in 648
+  On these links, the printed answers respect composition about as often as shuffled answers do. The law does not separate the printed table from a shuffle here, so the check gives no support either way beyond the list of forks.
+
+Forks among counted links: 0
+
+Printed links (a separate set, not added to the counts above)
+- same b3-table-12 (keeps) and b3-table-13 (keeps): holds
+    Book 1, p. 114: "Expansion Dilation and Vibrational Contraction are that one relationship, seen from its two ends."
+- adds b3-table-05 (keeps) and b3-table-15 (keeps), extra "energy": stayed, extra at the centre
+    Book 1, p. 117: "Rows eleven and twelve follow from it, and the structure makes that call for me. What curves space and time is energy, and on this diagram there’s one energy, at the center, shared by both sides. Gravity reflects as Attraction, and Attraction isn’t on either side of the mirror; it’s what receptive and resistant make together. So if seven keeps its shape, gravity does too."
+- adds b3-table-12 (keeps) and b3-table-03 (turns), extra "a mass": changed, extra mass
+    Book 1, p. 116: "Number eight comes out of the same geometry, but it’s a different kind of statement. It’s what it costs to push a mass through it, and a cost is resistance at work."
+- adds b3-table-01 (keeps) and b3-table-02 (turns), extra "the distance between them": changed, extra distance or separation
+    Book 1, p. 119: "Physically, because light’s speed is the same for everyone, two observers moving relative to each other don’t share a now; whether two things happen at once depends on the distance between them."
+
+The mirror as a functor: checks b, c, d and the centre (declared after the first run)
+Every count is beside 1000 shuffles of the printed answers (seed 20261201).
+
+b. Identities and definitions keep (declared after the first run)
+  rows the blind file marks identity or definition, with a printed answer: 1 (b3-table-05)
+  of those, printing keeps: real 1; shuffles average 0.823, lowest 0, highest 1
+  of those, printing turns (forks): real 0; shuffles average 0.177, lowest 0, highest 1
+  rows not so marked, with a printed answer: 9 (b3-table-01, b3-table-02, b3-table-03, b3-table-04, b3-table-06, b3-table-10, b3-table-12, b3-table-13, b3-table-15)
+  of those, printing keeps: real 7; shuffles average 7.365, lowest 7, highest 9
+  rows with a printed answer but no physics statement, not in this check: b1-p172-02
+
+c. One sign for each term (declared after the first run)
+  relationships used (two quantities, more or less, printed answer): 2
+    b3-table-03: velocity and energy, prints turns
+    b3-table-05: mass and energy, prints keeps
+  not used in the sign test: 20
+    b3-table-01: not a relationship
+    b3-table-02: joins 3 quantities (time, position, velocity)
+    b3-table-04: joins 3 quantities (energy, momentum, mass)
+    b3-table-06: joins 3 quantities (proper time, time, length)
+    b3-table-07: joins 3 quantities (time, position, length)
+    b3-table-08: no printed answer
+    b3-table-09: not a relationship
+    b3-table-10: not a relationship
+    b3-table-11: joins 3 quantities (frequency, velocity, wavelength)
+    b3-table-12: joins 3 quantities (proper time, time, velocity)
+    b3-table-13: joins 3 quantities (length, proper length, velocity)
+    b3-table-14: not a relationship
+    b3-table-15: joins 3 quantities (acceleration, force, mass)
+    b3-table-16: not a relationship
+    b3-table-17: not a relationship
+    b3-table-18: not a relationship
+    b3-table-19: not a relationship
+    b3-table-20: not a relationship
+    b3-table-21: not a relationship
+    b3-table-22: not a relationship
+  terms: 3; connected pieces: 1; independent loops: 0
+  With no loops, signs always exist: the test had nothing to test on these relationships.
+  signs exist that fit every printed answer used
+    piece: one group {energy [at the centre], mass [mass]}, other group {velocity [none of these]}; smaller group: second
+      mass or distance terms in the first group: yes; in the second: no
+    signs are fixed only up to swapping a whole piece.
+  smallest number of relationships to leave out: real 0; shuffles average 0.000, lowest 0, highest 0
+
+d. Two composition laws (declared after the first run)
+  parity: two turns make a keep. sticky: a route through mass or separation turns, however many times.
+  counted blind chain and adds links: 1
+    hold under parity: real 0; shuffles average 0.352, lowest 0, highest 1
+    hold under sticky: real 0; shuffles average 0.194, lowest 0, highest 1
+    links where the two laws predict differently: 0
+  printed adds links (separate set): 3
+    hold under parity: real 3; shuffles average 1.363, lowest 0, highest 3
+    hold under sticky: real 3; shuffles average 1.074, lowest 0, highest 3
+    links where the two laws predict differently: 0
+
+The centre (declared after the first run)
+  Awareness: Limitless and Limited into it; the mirror gives Limited and Limitless, centre Awareness. p. 55: "Limitless and limited together make Awareness."; p. 170: "Properties Limitless Limited Awareness"
+  Attraction: Receptive and Resistant into it; the mirror gives Resistant and Receptive, centre Attraction. p. 56: "Receptive and resistant together make Attraction."; p. 170: "Properties Receptive Resistant Attraction"
+  Momentum: Collection and Radiation into it; the mirror gives Radiation and Collection, centre Momentum. p. 56: "Collection and radiation together make Momentum."; p. 170: "Properties Collection Radiation Momentum"
+  E: C² × M and m × c² into it; the mirror gives m × c² and C² × M, centre E. p. 169: "The equation runs across the middle: C² × M = E = m × c²."; p. 117: "there’s one energy, at the center, shared by both sides"
+  rows with a printed answer and a term at the centre: 3 (b3-table-03, b3-table-04, b3-table-05)
+  of those, printing keeps: real 2; shuffles average 2.466, lowest 1, highest 3
+  p. 117: "there’s one energy, at the center, shared by both sides". The p. 172 Physical column prints "Physical energy (rest and kinetic)"; that tension stays recorded and unresolved.
+
+== Round 12: thirty new statements ==
+30 statements; 40 quantities in the blind file; 0 withdrawn entries.
+Quantities with no printed place in places.json, matched by exact name; the place requirement is not used (40): mass; moment of inertia; axis separation; mass per unit length; wave speed; sound intensity; distance from source; elapsed proper time; center of mass position; received sound pressure; separation; rebound velocity; exterior spacetime geometry; flow speed; cross-sectional area; centripetal acceleration; radius; rocket speed gain; expelled mass fraction; liquid depth; angular acceleration; angular momentum; range; launch elevation angle; displacement; velocity; time interval; linear momentum; orbital period; gravitational force; gravitational binding energy; oscillation period; arc length; refraction angle; incidence angle; reflection angle; cone half-angle; source speed; areal velocity; acceleration
+
+The owner's key, data/chain12/author-key.json, is not there. Only what needs no key follows: no check is run and no count of answers is given.
+
+a and d. Links
+Among the thirty: 3 links
+  same: 0
+  chain: 0
+  adds: 3
+  adds n12-19 -> n12-20, extra sorted mass: cannot be counted: n12-19 does not join exactly two quantities in a more-or-less way; n12-20 does not join exactly two quantities in a more-or-less way
+  adds n12-16 -> n12-29, extra sorted mass: cannot be counted: n12-16 does not join exactly two quantities in a more-or-less way; n12-29 does not join exactly two quantities in a more-or-less way
+  adds n12-09 -> n12-21, extra sorted neither: cannot be counted: n12-09 does not join exactly two quantities in a more-or-less way
+Between the thirty and the 22: 1 links
+  same: 0
+  chain: 0
+  adds: 1
+  adds b3-table-12 -> n12-05, extra sorted neither: cannot be counted: n12-05 does not join exactly two quantities in a more-or-less way
+
+b. Statements marked identity or definition: 4 (n12-01, n12-09, n12-18, n12-25)
+
+c. Sign test, before any statement is left out by its answer (answers can only remove relationships, so these loop counts are the most the test can have):
+  the thirty alone: 13 relationships, 20 terms, 7 pieces, 0 independent loops
+  the thirty with the 22 (the 22 with their printed answers): 15 relationships, 22 terms, 7 pieces, 0 independent loops
+    n12-02: wave speed and mass per unit length
+    n12-04: sound intensity and distance from source
+    n12-06: mass and center of mass position
+    n12-11: flow speed and cross-sectional area
+    n12-12: centripetal acceleration and radius
+    n12-13: rocket speed gain and expelled mass fraction
+    n12-14: wave speed and liquid depth
+    n12-15: angular acceleration and radius
+    n12-21: orbital period and mass
+    n12-23: gravitational binding energy and mass
+    n12-24: oscillation period and mass
+    n12-26: wave speed and refraction angle
+    n12-28: cone half-angle and source speed
+    b3-table-03: velocity and energy (printed turns)
+    b3-table-05: mass and energy (printed keeps)
+
+== Stops as a forgetting step ==
+15 rows with a physics statement and a printed crosses or stops (11 cross, 4 stop). Control: 1000 shuffles of those printed answers among them, seed 20261201.
+
+Version A: rows called as print does (of 15): real 10; shuffles average 10.580, lowest 10, highest 12
+  Real above the shuffle's in 0 of 1000, below in 290, equal in 710.
+  Version A calls about as many rows as print does as shuffled answers do; the test gives no support either way beyond the list of differences.
+  differs: b3-table-10: print crosses, model stops; reason "Crosses. `Frequency = Movement × Appreciation`"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 16
+  differs: b3-table-11: print stops, model crosses; reason "Stop. No partner"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 17
+  differs: b3-table-14: print stops, model crosses; reason "Stops. The two-clock reading stays physical because it needs an outside grid of synchronized clocks"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 8), chapters/14-every-equation-for-the-record.md line 20
+  differs: b3-table-16: print stops, model crosses; reason "Stop. No partner. A Vortex is not a thing you escape"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 9), chapters/14-every-equation-for-the-record.md line 22
+  differs: b3-table-19: print stops, model crosses; reason "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 10), chapters/14-every-equation-for-the-record.md line 25
+
+Version B: rows called as print does (of 15): real 10; shuffles average 9.678, lowest 8, highest 14
+  Real above the shuffle's in 340 of 1000, below in 165, equal in 495.
+  Version B calls about as many rows as print does as shuffled answers do; the test gives no support either way beyond the list of differences.
+  differs: b3-table-02: print crosses, model stops; reason "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 1), chapters/14-every-equation-for-the-record.md line 8
+  differs: b3-table-10: print crosses, model stops; reason "Crosses. `Frequency = Movement × Appreciation`"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 16
+  differs: b3-table-11: print stops, model crosses; reason "Stop. No partner"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 17
+  differs: b3-table-16: print stops, model crosses; reason "Stop. No partner. A Vortex is not a thing you escape"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 9), chapters/14-every-equation-for-the-record.md line 22
+  differs: b3-table-19: print stops, model crosses; reason "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 10), chapters/14-every-equation-for-the-record.md line 25
+
+Rows that print stops and also print keeps or turns: 0
+
+Rows with a statement and no printed crosses or stops:
+  b3-table-07: A crosses, B stops
+  b3-table-08: A crosses, B crosses
+  b3-table-09: A crosses, B crosses
+  b3-table-18: A crosses, B crosses
+  b3-table-20: A crosses, B stops
+  b3-table-21: A crosses, B crosses
+  b3-table-22: A crosses, B stops
+
+The thirty new statements, what each version says (stored to set beside the owner's no partner marks; no agreement is reported):
+  n12-01: A crosses, B stops
+  n12-02: A crosses, B crosses
+  n12-03: A crosses, B crosses
+  n12-04: A crosses, B stops
+  n12-05: A crosses, B stops
+  n12-06: A crosses, B stops
+  n12-07: A crosses, B stops
+  n12-08: A crosses, B crosses
+  n12-09: A crosses, B stops
+  n12-10: A crosses, B crosses
+  n12-11: A crosses, B stops
+  n12-12: A crosses, B crosses
+  n12-13: A crosses, B crosses
+  n12-14: A crosses, B crosses
+  n12-15: A crosses, B crosses
+  n12-16: A crosses, B crosses
+  n12-17: A crosses, B crosses
+  n12-18: A crosses, B crosses
+  n12-19: A crosses, B crosses
+  n12-20: A crosses, B crosses
+  n12-21: A crosses, B stops
+  n12-22: A crosses, B stops
+  n12-23: A crosses, B crosses
+  n12-24: A crosses, B crosses
+  n12-25: A crosses, B crosses
+  n12-26: A crosses, B crosses
+  n12-27: A crosses, B crosses
+  n12-28: A crosses, B crosses
+  n12-29: A crosses, B crosses
+  n12-30: A crosses, B crosses
+
+== Round 13: chain-built statements ==
+24 statements; 3 sense labels in the blind file; 0 withdrawn entries.
+  sense: distance [separation]: Distance between two bodies (centre to centre), not travelled by either.
+  sense: distance [distance_travelled]: Distance covered along a straight line by one moving body in a given time.
+  sense: energy [kinetic_energy]: Energy of motion of a particle or body, narrower than energy in general.
+Printed relationships that may be added: b3-table-03 (velocity and energy, printed turns); b3-table-05 (mass and energy, printed keeps)
+
+No answer file was given (--answers), and there is no author key. Only what needs no answers follows: no check is run and no count of answers is given.
+b. Statements marked identity or definition: 0 ()
+
+-- Names as given --
+c. Sign check, the 24: 24 statements over 10 quantities, in 1 piece(s), 15 independent loops (24 - 10 + 1)
+   Of all keeps-or-turns markings of these statements, 512 of 16777216 markings (2^9 of 2^24) allow one sign per term (a count of patterns, not a prediction).
+a. Links among the 24: same 0, chain 8, adds 3; across to the 22: same 0, chain 0, adds 1
+   qualifies: chain c13-18 + c13-19 -> c13-20
+   qualifies: chain c13-01 + c13-07 -> c13-03
+   qualifies: chain c13-01 + c13-22 -> c13-09
+   qualifies: chain c13-02 + c13-22 -> c13-10
+   qualifies: chain c13-02 + c13-06 -> c13-05
+   qualifies: chain c13-23 + c13-12 -> c13-24
+   qualifies: chain c13-17 + c13-13 -> c13-15
+   qualifies: chain c13-19 + c13-13 -> c13-21
+   Chain triples that qualify, the 24: 8
+   Pairs of quantities joined by more than one statement: 3
+     acceleration and distance: c13-17, c13-18
+     distance and force: c13-08, c13-15
+     time and velocity: c13-14, c13-16
+With the printed relationships added: sign check 26 statements over 10 quantities, in 1 piece(s), 17 independent loops (26 - 10 + 1)
+   Of all markings of the 24, with the printed answers held, 128 of 16777216 markings (2^7 of 2^24) allow one sign per term.
+   Chain triples that qualify with the printed relationships added: 8 (8 among the 24, 0 across)
+
+-- Names split by sense --
+c. Sign check, the 24: 24 statements over 11 quantities, in 1 piece(s), 14 independent loops (24 - 11 + 1)
+   Of all keeps-or-turns markings of these statements, 1024 of 16777216 markings (2^10 of 2^24) allow one sign per term (a count of patterns, not a prediction).
+a. Links among the 24: same 0, chain 8, adds 3; across to the 22: same 0, chain 0, adds 1
+   qualifies: chain c13-18 + c13-19 -> c13-20
+   qualifies: chain c13-01 + c13-07 -> c13-03
+   qualifies: chain c13-01 + c13-22 -> c13-09
+   qualifies: chain c13-02 + c13-22 -> c13-10
+   qualifies: chain c13-02 + c13-06 -> c13-05
+   qualifies: chain c13-23 + c13-12 -> c13-24
+   qualifies: chain c13-17 + c13-13 -> c13-15
+   qualifies: chain c13-19 + c13-13 -> c13-21
+   Chain triples that qualify, the 24: 8
+   Pairs of quantities joined by more than one statement: 2
+     acceleration and distance [distance_travelled]: c13-17, c13-18
+     time and velocity: c13-14, c13-16
+With the printed relationships added: sign check 26 statements over 12 quantities, in 1 piece(s), 15 independent loops (26 - 12 + 1)
+   Of all markings of the 24, with the printed answers held, 512 of 16777216 markings (2^9 of 2^24) allow one sign per term.
+   Chain triples that qualify with the printed relationships added: 8 (8 among the 24, 0 across)
+
+== Round 14: the model sorts relationships (law14.txt) ==
+
+=== Round 14 answer file N-reader1.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 5; shuffles average 2.965, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 916 of 1000, below in 9, equal in 75.
+  chains whose two premises this file turned: 2; of those, hold: 1
+  chains with both premises turned that hold (each marking's own such chains): real 1; shuffles average 0.696, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 471 of 1000, below in 145, equal in 384.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 5; shuffles average 2.825, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 919 of 1000, below in 19, equal in 62.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-07, c14-03 -> c14-33 (shared: mass): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 9; shuffles average 4.528, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 997 of 1000, below in 0, equal in 3.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 18; shuffles average 16.953, lowest 9, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 589 of 1000, below in 262, equal in 149.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.092, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 957, equal in 43.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  N-reader1.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 2; shuffles average 6.424, lowest 0, highest 11
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 2 of 1000, below in 991, equal in 7.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file N-reader2.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 6; shuffles average 3.050, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 987 of 1000, below in 0, equal in 13.
+  chains whose two premises this file turned: 0; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.425, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 361, equal in 639.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.787, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 990 of 1000, below in 0, equal in 10.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    No chain where the two laws differ on this file.
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 0; shuffles average 4.614, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 0 of 1000, below in 998, equal in 2.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 22; shuffles average 19.470, lowest 14, highest 26
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 786 of 1000, below in 88, equal in 126.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 4; shuffles average 2.747, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 800 of 1000, below in 0, equal in 200.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  N-reader2.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 9; shuffles average 6.380, lowest 0, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 876 of 1000, below in 41, equal in 83.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file N-reader3.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 5; shuffles average 2.965, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 916 of 1000, below in 9, equal in 75.
+  chains whose two premises this file turned: 2; of those, hold: 1
+  chains with both premises turned that hold (each marking's own such chains): real 1; shuffles average 0.696, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 471 of 1000, below in 145, equal in 384.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 5; shuffles average 2.825, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 919 of 1000, below in 19, equal in 62.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-07, c14-03 -> c14-33 (shared: mass): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 9; shuffles average 4.528, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 997 of 1000, below in 0, equal in 3.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 18; shuffles average 16.953, lowest 9, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 589 of 1000, below in 262, equal in 149.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.092, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 957, equal in 43.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  N-reader3.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 2; shuffles average 6.424, lowest 0, highest 11
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 2 of 1000, below in 991, equal in 7.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file N-reader4.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 6; shuffles average 3.050, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 987 of 1000, below in 0, equal in 13.
+  chains whose two premises this file turned: 0; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.425, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 361, equal in 639.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.787, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 990 of 1000, below in 0, equal in 10.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    No chain where the two laws differ on this file.
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 0; shuffles average 4.614, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 0 of 1000, below in 998, equal in 2.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 22; shuffles average 19.470, lowest 14, highest 26
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 786 of 1000, below in 88, equal in 126.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 4; shuffles average 2.747, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 800 of 1000, below in 0, equal in 200.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  N-reader4.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 9; shuffles average 6.380, lowest 0, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 876 of 1000, below in 41, equal in 83.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file N-reader5.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 5; shuffles average 2.965, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 916 of 1000, below in 9, equal in 75.
+  chains whose two premises this file turned: 2; of those, hold: 1
+  chains with both premises turned that hold (each marking's own such chains): real 1; shuffles average 0.696, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 471 of 1000, below in 145, equal in 384.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 5; shuffles average 2.825, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 919 of 1000, below in 19, equal in 62.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-07, c14-03 -> c14-33 (shared: mass): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 9; shuffles average 4.528, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 997 of 1000, below in 0, equal in 3.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 18; shuffles average 16.953, lowest 9, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 589 of 1000, below in 262, equal in 149.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.092, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 957, equal in 43.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  N-reader5.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 2; shuffles average 6.424, lowest 0, highest 11
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 2 of 1000, below in 991, equal in 7.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file R-reader1.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 4; shuffles average 2.947, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 685 of 1000, below in 92, equal in 223.
+  chains whose two premises this file turned: 3; of those, hold: 1
+  chains with both premises turned that hold (each marking's own such chains): real 1; shuffles average 0.644, lowest 0, highest 3
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 521 of 1000, below in 145, equal in 334.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 5; shuffles average 2.661, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 930 of 1000, below in 3, equal in 67.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.429, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 530 of 1000, below in 235, equal in 235.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 27; shuffles average 17.956, lowest 11, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.383, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 980, equal in 20.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  R-reader1.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.535, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 273 of 1000, below in 510, equal in 217.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file R-reader2.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 5; shuffles average 2.936, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 901 of 1000, below in 17, equal in 82.
+  chains whose two premises this file turned: 3; of those, hold: 2
+  chains with both premises turned that hold (each marking's own such chains): real 2; shuffles average 0.642, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 873 of 1000, below in 29, equal in 98.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 4; shuffles average 2.653, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 745 of 1000, below in 74, equal in 181.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered keeps
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 4; shuffles average 4.439, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 262 of 1000, below in 464, equal in 274.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 27; shuffles average 18.001, lowest 11, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.385, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 982, equal in 18.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  R-reader2.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 7; shuffles average 6.487, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 503 of 1000, below in 278, equal in 219.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file R-reader3.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  R-reader3.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file R-reader4.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  R-reader4.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file R-reader5.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 6; shuffles average 2.994, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 988 of 1000, below in 0, equal in 12.
+  chains whose two premises this file turned: 3; of those, hold: 3
+  chains with both premises turned that hold (each marking's own such chains): real 3; shuffles average 0.508, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 985 of 1000, below in 1, equal in 14.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 3; shuffles average 2.710, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 434 of 1000, below in 259, equal in 307.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered keeps
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered keeps
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.489, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 512 of 1000, below in 238, equal in 250.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 29; shuffles average 18.964, lowest 13, highest 26
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.605, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 988, equal in 12.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  R-reader5.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 4; shuffles average 6.459, lowest 0, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 38 of 1000, below in 860, equal in 102.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-reader1.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-reader1.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-reader2.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-reader2.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-reader3.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-reader3.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-reader4.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-reader4.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-reader5.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 4; shuffles average 2.947, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 685 of 1000, below in 92, equal in 223.
+  chains whose two premises this file turned: 3; of those, hold: 1
+  chains with both premises turned that hold (each marking's own such chains): real 1; shuffles average 0.644, lowest 0, highest 3
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 521 of 1000, below in 145, equal in 334.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 5; shuffles average 2.661, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 930 of 1000, below in 3, equal in 67.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered keeps
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.429, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 530 of 1000, below in 235, equal in 235.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 27; shuffles average 17.956, lowest 11, highest 25
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.383, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 980, equal in 20.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-reader5.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.535, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 273 of 1000, below in 510, equal in 217.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file N-settled.json ===
+13 keeps or turns; left out 21: c14-03 (none), c14-04 (none), c14-07 (none), c14-08 (none), c14-09 (none), c14-11 (none), c14-15 (none), c14-16 (none), c14-17 (none), c14-18 (none), c14-21 (none), c14-22 (none), c14-23 (none), c14-24 (none), c14-25 (none), c14-26 (none), c14-27 (none), c14-28 (none), c14-29 (none), c14-31 (none), c14-33 (none)
+Control: 1000 shuffles of this file's keeps and turns among its 13 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^13 keeps-or-turns markings of the 13 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 2; shuffles average 1.064, lowest 0, highest 2
+    fixed patterns: keeps for everything: 2; turns for everything: 0; direct keeps and inverse turns: 2; the rule read on each statement alone: 2; the model's own sort: 2
+    Real above the shuffle's in 715 of 1000, below in 0, equal in 285.
+  chains whose two premises this file turned: 0; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.073, lowest 0, highest 1
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 0; the model's own sort: 0
+    Real above the shuffle's in 0 of 1000, below in 73, equal in 927.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 2; direct keeps and inverse turns: 0; the rule read on each statement alone: 0; the model's own sort: 0
+  Exact share: 2048 of 8192 markings (2^11 of 2^13) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 2; shuffles average 1.000, lowest 0, highest 2
+    fixed patterns: keeps for everything: 2; turns for everything: 2; direct keeps and inverse turns: 2; the rule read on each statement alone: 2; the model's own sort: 2
+    Real above the shuffle's in 755 of 1000, below in 0, equal in 245.
+    Exact share under sticky, by enumeration: 2048 of 8192 markings make every chain hold.
+    No chain where the two laws differ on this file.
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 0; shuffles average 0.000, lowest 0, highest 0
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 0; the model's own sort: 0
+    Real above the shuffle's in 0 of 1000, below in 0, equal in 1000.
+  Exact share: 8192 of 8192 markings (2^13 of 2^13) pass every triangle.
+
+Laws 1 and 2 together: exact share 2048 of 8192 markings (2^11 of 2^13) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 10; shuffles average 8.902, lowest 8, highest 12
+    fixed patterns: keeps for everything: 11; turns for everything: 2; direct keeps and inverse turns: 10; the rule read on each statement alone: 13; the model's own sort: 13
+    Real above the shuffle's in 583 of 1000, below in 34, equal in 383.
+  Exact share: 1 of 8192 markings (2^0 of 2^13) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 0.000, lowest 0, highest 0
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 0; the model's own sort: 0
+    Real above the shuffle's in 0 of 1000, below in 0, equal in 1000.
+  Exact share: 8192 of 8192 markings (2^13 of 2^13) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  13 statements over 15 quantities, in 3 piece(s), 1 independent loops (13 - 15 + 3)
+  Of all markings of the 13 answered statements, 4096 of 8192 markings (2^12 of 2^13) allow one side for each quantity.
+  N-settled.json: the answers fit one side for each quantity.
+  independent loops with an odd number of turns: real 0; shuffles average 0.480, lowest 0, highest 1
+    fixed patterns: keeps for everything: 0; turns for everything: 1; direct keeps and inverse turns: 0; the rule read on each statement alone: 0; the model's own sort: 0
+    Real above the shuffle's in 0 of 1000, below in 480, equal in 520.
+  Fewest answers to change: 0.
+
+=== Round 14 answer file R-settled.json ===
+32 keeps or turns; left out 2: c14-29 (none), c14-30 (none)
+Control: 1000 shuffles of this file's keeps and turns among its 32 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^32 keeps-or-turns markings of the 32 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 1.958, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 4; the model's own sort: 4
+    Real above the shuffle's in 715 of 1000, below in 57, equal in 228.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.360, lowest 0, highest 3
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 1; the model's own sort: 1
+    Real above the shuffle's in 0 of 1000, below in 314, equal in 686.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 4294967296 markings (2^28 of 2^32) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 4; shuffles average 1.835, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 4; direct keeps and inverse turns: 4; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 954 of 1000, below in 0, equal in 46.
+    Exact share under sticky, by enumeration: 268435456 of 4294967296 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered nothing
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered nothing
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.461, lowest 0, highest 9
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 504 of 1000, below in 241, equal in 255.
+  Exact share: 8388608 of 4294967296 markings (2^23 of 2^32) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 4294967296 markings (2^19 of 2^32) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 16.876, lowest 10, highest 25
+    fixed patterns: keeps for everything: 23; turns for everything: 8; direct keeps and inverse turns: 21; the rule read on each statement alone: 27; the model's own sort: 31
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 4294967296 markings (2^1 of 2^32) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.418, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 979, equal in 21.
+  Exact share: 268435456 of 4294967296 markings (2^28 of 2^32) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  32 statements over 23 quantities, in 3 piece(s), 12 independent loops (32 - 23 + 3)
+  Of all markings of the 32 answered statements, 1048576 of 4294967296 markings (2^20 of 2^32) allow one side for each quantity.
+  R-settled.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 4; shuffles average 6.081, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 9; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 62 of 1000, below in 815, equal in 123.
+  Fewest answers to change: not counted (23 quantities, more than the 20 the exhaustive search takes).
+
+=== Round 14 answer file T-settled.json ===
+34 keeps or turns; left out 0: none
+Control: 1000 shuffles of this file's keeps and turns among its 34 answered statements, seed 20261201. Fixed patterns over the same statements: keeps for everything; turns for everything; direct keeps and inverse turns; the rule read on each statement alone; the model's own sort.
+Exact shares are counted, not sampled: of the 2^34 keeps-or-turns markings of the 34 answered statements, the number that pass is 2^(n - rank), where rank is the rank over GF(2) of the equations the law sets (one per chain or triangle with all three answered).
+
+Law 1, chains (6 chains)
+  chains that hold, of 6: real 3; shuffles average 2.957, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 0; direct keeps and inverse turns: 6; the rule read on each statement alone: 6; the model's own sort: 6
+    Real above the shuffle's in 347 of 1000, below in 315, equal in 338.
+  chains whose two premises this file turned: 3; of those, hold: 0
+  chains with both premises turned that hold (each marking's own such chains): real 0; shuffles average 0.716, lowest 0, highest 4
+    fixed patterns: keeps for everything: 0; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 0 of 1000, below in 517, equal in 483.
+    such chains in the fixed patterns: keeps for everything: 0; turns for everything: 6; direct keeps and inverse turns: 0; the rule read on each statement alone: 3; the model's own sort: 3
+  Exact share: 268435456 of 17179869184 markings (2^28 of 2^34) make every chain hold.
+  Parity against sticky on the chains:
+  chains that hold under sticky, of 6: real 6; shuffles average 2.690, lowest 0, highest 6
+    fixed patterns: keeps for everything: 6; turns for everything: 6; direct keeps and inverse turns: 6; the rule read on each statement alone: 3; the model's own sort: 3
+    Real above the shuffle's in 998 of 1000, below in 0, equal in 2.
+    Exact share under sticky, by enumeration: 268435456 of 17179869184 markings make every chain hold.
+    c14-19, c14-22 -> c14-29 (shared: orbit radius): parity gives keeps, sticky gives turns; answered turns
+    c14-25, c14-23 -> c14-30 (shared: mass of the heavy (attracting) body): parity gives keeps, sticky gives turns; answered turns
+    c14-17, c14-19 -> c14-31 (shared: orbit radius (separation)): parity gives keeps, sticky gives turns; answered turns
+
+Law 2, triangles (9 triangles)
+  triangles with none or two turned, of 9: real 5; shuffles average 4.428, lowest 1, highest 8
+    fixed patterns: keeps for everything: 9; turns for everything: 0; direct keeps and inverse turns: 0; the rule read on each statement alone: 5; the model's own sort: 9
+    Real above the shuffle's in 518 of 1000, below in 233, equal in 249.
+  Exact share: 33554432 of 17179869184 markings (2^25 of 2^34) pass every triangle.
+
+Laws 1 and 2 together: exact share 524288 of 17179869184 markings (2^19 of 2^34) make every chain hold and pass every triangle.
+
+Law 3, the printed rule (34 statements, 33 with a model sort; 4 pull statements)
+  answers that match the model's sort, of 34 statements: real 26; shuffles average 17.464, lowest 12, highest 24
+    fixed patterns: keeps for everything: 25; turns for everything: 8; direct keeps and inverse turns: 22; the rule read on each statement alone: 29; the model's own sort: 33
+    Real above the shuffle's in 1000 of 1000, below in 0, equal in 0.
+  Exact share: 2 of 17179869184 markings (2^1 of 2^34) match the model's sort on every answered statement it sorts.
+  answers that match the model's sort, of the 4 pull statements: real 0; shuffles average 2.249, lowest 0, highest 4
+    fixed patterns: keeps for everything: 4; turns for everything: 0; direct keeps and inverse turns: 4; the rule read on each statement alone: 0; the model's own sort: 4
+    Real above the shuffle's in 0 of 1000, below in 969, equal in 31.
+  Exact share: 1073741824 of 17179869184 markings (2^30 of 2^34) match the model's sort on every answered pull statement.
+
+One side for each quantity (stricter than the printed rule; not a law of this model), quantity names as given
+  34 statements over 24 quantities, in 3 piece(s), 13 independent loops (34 - 24 + 3)
+  Of all markings of the 34 answered statements, 2097152 of 17179869184 markings (2^21 of 2^34) allow one side for each quantity.
+  T-settled.json: the answers do not fit one side for each quantity.
+  independent loops with an odd number of turns: real 6; shuffles average 6.494, lowest 1, highest 12
+    fixed patterns: keeps for everything: 0; turns for everything: 11; direct keeps and inverse turns: 9; the rule read on each statement alone: 4; the model's own sort: 0
+    Real above the shuffle's in 285 of 1000, below in 515, equal in 200.
+  Fewest answers to change: not counted (24 quantities, more than the 20 the exhaustive search takes).

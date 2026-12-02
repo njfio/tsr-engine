@@ -1,0 +1,22 @@
+[package]
+name = "tsr-canon"
+description = "TSR canon regression checker: the crossings and stops Books 1 to 3 print, and a check of a claim against them (consistent, inconsistent, or not covered)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "tsr-canon"
+path = "src/main.rs"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+clap = { workspace = true }
+
+[lints]
+workspace = true

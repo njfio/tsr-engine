@@ -1,0 +1,9 @@
+ROUND 3 PRE-REGISTRATION, written before any round-3 reader was started: 2026-12-01T07:55:29
+Only change from round 2: sentence 2 now carries its first three words from Book 1 p. 116 ('Nobody pays for them.'), and a third sentence is added from Book 3 ch. 4 ('looks like it should turn around because distance and time sit inside it, yet nobody pays a resistance cost for it', said there of the space-time interval). Same instructions, same 18 statements, fresh readers, new shuffles.
+Round 2 result (5 readers): reproduced (>=4/5 printed answer) A B C D G H I J L M O P = 12 of 16. Not reproduced: E dilation 3/5 keeps, F contraction 0/5 keeps (4 cant, 1 turns), N interference 0/5 turns, K gravity 0/5 keeps (5 turns). Probes: Q two clocks 4 turns 1 cant; R escape velocity 5 turns.
+Round 3 predictions:
+  E -> KEEPS (>=4/5). F -> KEEPS (>=4/5).
+  C simultaneity stays TURNS (>=4/5). Risk I am watching: 'nobody pays' gets applied to C and it drops.
+  N still not the printed TURNS. K still TURNS 5/5. R still TURNS. Q split.
+  A B D G H I J L M O P unchanged.
+Scoring rule unchanged.

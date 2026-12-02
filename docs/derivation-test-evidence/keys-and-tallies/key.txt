@@ -1,0 +1,11 @@
+PRE-REGISTERED KEY, written before any reader was started: 2026-12-01T07:48:43
+Printed verdicts (Book 1 pp. 116-121, Book 3 ch. 14):
+Group 1, clean calls by the rule (prediction: readers agree with each other and with the book):
+  A keeps, B keeps, C turns, D keeps, E keeps, F keeps, H turns, I turns, J keeps, L turns, M keeps
+Group 2, the author's declared call (prediction: readers split or go the other way):
+  G keeps, K keeps
+Group 3, rows I think need a reading (prediction: readers scatter):
+  N turns, O keeps, P keeps
+Probes, rows the book stops (prediction: the bare rule does NOT stop them):
+  Q printed 'stops' (bare rule expected: keeps, same law as E), R printed 'stop, no partner' (bare rule expected: turns)
+Scoring rule fixed now: a row counts as 'reproduced' only if at least 4 of 5 readers give the printed answer. CANT_SAY counts as not giving it.

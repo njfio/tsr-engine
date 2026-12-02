@@ -1,0 +1,65 @@
+{
+  "note": "The centre objects Book 1 (v58) prints, each with one foot on each side, and the quotes that place them. The mirror exchanges the two feet and leaves the centre object fixed. Quotes are verbatim; nothing else is said about the centre.",
+  "objects": [
+    {
+      "object": "Awareness",
+      "nonphysical": "Limitless",
+      "physical": "Limited",
+      "quotes": [
+        {
+          "where": "p. 55",
+          "quote": "Limitless and limited together make Awareness."
+        },
+        {
+          "where": "p. 170",
+          "quote": "Properties Limitless Limited Awareness"
+        }
+      ]
+    },
+    {
+      "object": "Attraction",
+      "nonphysical": "Receptive",
+      "physical": "Resistant",
+      "quotes": [
+        {
+          "where": "p. 56",
+          "quote": "Receptive and resistant together make Attraction."
+        },
+        {
+          "where": "p. 170",
+          "quote": "Properties Receptive Resistant Attraction"
+        }
+      ]
+    },
+    {
+      "object": "Momentum",
+      "nonphysical": "Collection",
+      "physical": "Radiation",
+      "quotes": [
+        {
+          "where": "p. 56",
+          "quote": "Collection and radiation together make Momentum."
+        },
+        {
+          "where": "p. 170",
+          "quote": "Properties Collection Radiation Momentum"
+        }
+      ]
+    },
+    {
+      "object": "E",
+      "nonphysical": "C² × M",
+      "physical": "m × c²",
+      "quotes": [
+        {
+          "where": "p. 169",
+          "quote": "The equation runs across the middle: C² × M = E = m × c²."
+        },
+        {
+          "where": "p. 117",
+          "quote": "there’s one energy, at the center, shared by both sides"
+        }
+      ]
+    }
+  ]
+}

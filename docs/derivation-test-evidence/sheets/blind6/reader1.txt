@@ -1,0 +1,45 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+Below is one rule, quoted exactly from a book. ('Movement' is the author's word for the nonphysical reflection of mass.)
+
+RULE
+The main difference between the physical and the nonphysical is resistance. That's the rule, or the start of it. Physics already measures resistance to a change in motion. It calls it mass. So you take the world Einstein described and reflect it: keep each relationship, and flip the condition. Resistant becomes receptive, limited becomes limitless, radiating becomes collecting. What comes out the other side is the nonphysical version. Every term reflects; that part always happens. What you have to know is whether the relationship keeps its shape or turns around. If it depends on resistance, or on the distance resistance makes, so that more mass or more separation means more of something, flipping resistant to receptive turns it around: more Movement means less of that thing, or it gets easier instead of harder. If it's an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape. That's the one rule.
+
+FOUR MORE PASSAGES FROM THE SAME AUTHOR, ABOUT THE SAME MIRROR
+1. The author's mirror "has three: the two sides and the continuum where they meet, with one energy in it."
+2. "When the two environments meet in you, each pair of opposites produces something. Limitless and limited together make Awareness." "Collection and radiation together make Momentum." "Receptive and resistant together make Attraction."
+3. The property words "name the circle each set sits on: the two environments on the side circles, and on the center circle what they make together, Awareness, Attraction and Momentum." Of Attraction: "it's made where the two sides meet and belongs to neither."
+4. The rule "asks one question of every row: does this relationship depend on resistance, or on the distance resistance makes, or is it an identity, a definition, or the work of the one energy both sides share?"
+
+TASK
+For each physical statement below, apply the rule exactly as it is written and decide what happens to the relationship when it is reflected to the nonphysical side:
+- KEEPS: the rule says the relationship keeps its shape.
+- TURNS: the rule says the relationship turns around.
+
+Do not guess what the author would like. Use your own knowledge of the physics and the words of the rule, nothing else. You must choose KEEPS or TURNS for every statement, whichever the words of the rule support better. If the rule leaves you in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+R. Escape velocity: the more massive a body, the faster something must move to escape it.
+O. E^2 = (pc)^2 + (mc^2)^2: a body's energy, its momentum and its rest mass are tied together by one relation.
+L. Friction: two surfaces sliding past each other turn motion into heat, and the motion dies out.
+H. The faster an object moves, the more energy it takes to speed it up further.
+J. Space and time are one continuum.
+A. The laws of physics are the same for every observer.
+E. A moving clock is measured to run slower than one at rest.
+D. There's no fixed frame of reference. Everything moves relative to everything else.
+K. Mass and energy warp space-time; that warping is gravity.
+F. A fast-moving object is measured shorter along the direction it travels.
+N. Wave interference: two waves in opposite phase cancel where they meet.
+P. The space-time interval between two events is the same for every observer, and along a light ray it is zero.
+M. Newton's third law: every action has an equal and opposite reaction.
+Q. Two synchronized clocks a distance apart time a clock moving past them, and they count more time than the moving clock shows.
+I. Nothing with mass can reach the speed of light.
+C. Two observers moving relative to each other don't share a 'now': whether two distant events happen at the same time depends on the distance between the events.
+G. Mass and energy are two forms of the same thing (E = mc^2).
+B. The speed of light is the same for everyone.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+LETTER | KEEPS or TURNS | SURE or UNSURE | your reason in under 20 words

@@ -1,0 +1,33 @@
+file: book3/pooled-director-A-B.json
+
+=== AS GIVEN ===
+things in use: 42   verdicts: 53 (42 keeps, 11 turns)
+separate groups: 8   independent loops: 19
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: RA3 speed - light_speed [turns]
+      with: RD18 speed - space [keeps]
+      with: RD25 interval - space [keeps]
+      with: RD27 interval - light_speed [keeps]
+leave-one-out: 1 of 53 verdicts sit in a loop, so the others fix what they must be;
+               0 of those 1 come out as given.
+  the others require keeps for: RA3 speed - light_speed [turns]
+               34 verdicts sit in a loop, but the others contradict each other without them, so this check cannot test them.
+               18 verdicts sit in no loop, so this check cannot test them:
+      RD3 no_shared_now - space [turns]
+      RD30 force - acceleration [keeps]
+      RD33 lensing - gravity [keeps]
+      RD34 light_speed - em_field [keeps]
+      RD35 light_speed - medium [keeps]
+      RD36 flows - present_point [keeps]
+      RD37 binding - past_future [turns]
+      RD38 dispersal - space [turns]
+      RD39 one_way - time [keeps]
+      RD40 far_action - local_outcome [keeps]
+      RA35 interval - A:proper_time_along_light_ray [keeps]
+      RA41 A:incoming_causal_flow - A:outgoing_causal_flow [keeps]
+      RA48 A:small_gravity_well - A:large_gravity_well [keeps]
+      RB20 B:incoming_causes - B:outgoing_effects [keeps]
+      RB21 B:flow_direction - B:resistance [keeps]
+      RB22 binding - B:resistance [turns]
+      RB33 B:observer_frame - B:privileged_view_of_whole [keeps]
+      RB35 acceleration - B:holding_position_vs_free_fall [turns]

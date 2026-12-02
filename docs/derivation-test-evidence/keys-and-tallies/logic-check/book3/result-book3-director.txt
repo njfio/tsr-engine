@@ -1,0 +1,143 @@
+##### AS GIVEN
+file: book3/printed-verdicts-book3-director.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, gamma, clock, length, force, lensing, acceleration
+           mark B = no_shared_now, dispersal, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
+               30 of those 30 come out as given.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+single-change test: reversing any one verdict breaks consistency in 30 of 40 cases.
+
+##### WITH --closure
+file: book3/printed-verdicts-book3-director.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, gamma, clock, length, force, lensing, acceleration
+           mark B = no_shared_now, dispersal, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
+               30 of those 30 come out as given.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+single-change test: reversing any one verdict breaks consistency in 30 of 40 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (4 verdicts added) ===
+things in use: 30   verdicts: 44 (38 keeps, 6 turns)
+separate groups: 4   independent loops: 18
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, mass, speed, one_way, moving_energy, gravity, force, acceleration, gamma, clock, length, lensing
+           mark B = no_shared_now, dispersal, held_short, cost_next
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 35 of 44 verdicts sit in a loop, so the others fix what they must be;
+               35 of those 35 come out as given.
+               9 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+single-change test: reversing any one verdict breaks consistency in 35 of 44 cases.
+
+##### WITHOUT THE READER'S INFERENCE
+file: book3/printed-verdicts-book3-director.json
+
+=== AS GIVEN ===
+things in use: 30   verdicts: 40 (34 keeps, 6 turns)
+separate groups: 4   independent loops: 14
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, gamma, clock, length, force, lensing, acceleration
+           mark B = no_shared_now, dispersal, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 30 of 40 verdicts sit in a loop, so the others fix what they must be;
+               30 of those 30 come out as given.
+               10 verdicts sit in no loop, so this check cannot test them:
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+single-change test: reversing any one verdict breaks consistency in 30 of 40 cases.
+
+=== LEAVING OUT basis = ["reader's inference"] ===
+things in use: 30   verdicts: 39 (33 keeps, 6 turns)
+separate groups: 4   independent loops: 13
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, gamma, clock, length, force, lensing, acceleration
+           mark B = no_shared_now, dispersal, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 28 of 39 verdicts sit in a loop, so the others fix what they must be;
+               28 of those 28 come out as given.
+               11 verdicts sit in no loop, so this check cannot test them:
+      R2 held_short - mass [turns]
+      R3 no_shared_now - space [turns]
+      R30 force - acceleration [keeps]
+      R33 lensing - gravity [keeps]
+      R34 light_speed - em_field [keeps]
+      R35 light_speed - medium [keeps]
+      R36 flows - present_point [keeps]
+      R37 binding - past_future [turns]
+      R38 dispersal - space [turns]
+      R39 one_way - time [keeps]
+      R40 far_action - local_outcome [keeps]
+single-change test: reversing any one verdict breaks consistency in 28 of 39 cases.

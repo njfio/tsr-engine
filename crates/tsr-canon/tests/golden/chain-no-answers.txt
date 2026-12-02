@@ -1,0 +1,311 @@
+Chain check: one law (printed keeps and turns respect composition) over a small set of links.
+
+Coverage
+  canon rows: 60
+  rows with a physics statement (given to the blind sub-agent): 22
+  of those, "more of this gives more or less of that": 5 (b3-table-03, b3-table-05, b3-table-08, b3-table-12, b3-table-13)
+  rows with a printed keeps or turns: 11 (9 keeps, 2 turns)
+  same links: 0 written, 0 counted
+  chain links: 0 written, 0 counted
+  adds links: 5 written, 1 counted
+  rows touched by a link: 7 (b3-table-01, b3-table-03, b3-table-04, b3-table-05, b3-table-07, b3-table-12, b3-table-13); by a counted link: 2 (b3-table-12, b3-table-13)
+
+Blind links, one by one
+- adds b3-table-04 -> b3-table-05
+    b3-table-04: keeps
+    b3-table-05: keeps
+    terms: energy (E) [centre]; momentum (p) [not placed in print]; rest mass (m) [physical side]; rest energy (E0) [centre]; speed of light (c) [physical side]
+    extra: zero momentum (p = 0), i.e. the body's rest frame [none of these]
+    through the centre: no
+    not counted (printed answers would give: stayed, extra none of these):
+      not chainable as stated: b3-table-04 is other (Energy-momentum relation E^2 = (pc)^2 + (mc^2)^2, an equality among the three quantities.)
+      momentum (p): not placed in print
+    printed reason (Book 3, chapters/03-the-exchange-rate.md line 61): "Here, `E = mc²` is an identity: two names for one conserved energy."
+- adds b3-table-04 -> b3-table-03
+    b3-table-04: keeps
+    b3-table-03: turns
+    terms: energy (E) [centre]; momentum (p) [not placed in print]; rest mass (m) [physical side]; speed (v) [physical side]; speed of light (c) [physical side]
+    extra: a nonzero rest mass, and the relation between momentum and velocity (p = γmv) [mass]
+    through the centre: no
+    not counted (printed answers would give: changed, extra mass):
+      not chainable as stated: b3-table-04 is other (Energy-momentum relation E^2 = (pc)^2 + (mc^2)^2, an equality among the three quantities.)
+      momentum (p): not placed in print
+    printed reason (Book 3, chapters/02-the-limit-that-isnt-a-wall.md line 71): "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`). Mass is in that cost, and mass is resistance."
+- adds b3-table-01 -> b3-table-12
+    b3-table-01: keeps
+    b3-table-12: keeps
+    terms: speed of light (c) [physical side]; relative velocity of observers (v) [physical side]; proper time (τ) [physical side]; coordinate time (t) [physical side]; relative velocity (v) [physical side]
+    extra: the geometry of a light clock, with transverse lengths unchanged by relative motion [distance or separation]
+    through the centre: no
+    not counted (printed answers would give: stayed, extra distance or separation):
+      not chainable as stated: b3-table-01 is invariance (The measured speed of light is the same for every inertial observer, which forces the relativistic velocity-addition rule.)
+    printed reason (Book 1, p. 116): "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+- adds b3-table-12 -> b3-table-13
+    b3-table-12: keeps
+    b3-table-13: keeps
+    terms: proper time (τ) [physical side]; coordinate time (t) [physical side]; relative velocity (v) [physical side]; length along motion (L) [physical side]; proper length (L0) [physical side]
+    extra: the definition of length as speed times elapsed time, and the relative speed (v) [distance or separation]
+    through the centre: no
+    counted: stayed, extra distance or separation
+    printed reason (Book 1, p. 116): "Time dilation and length contraction say what time and distance do as you near the speed of light. Nobody pays for them. They’re the same for every mass, so there’s no resistance in them to flip, and they keep their shape, reflected as the gap and the shrinking distance."
+- adds b3-table-01 -> b3-table-07
+    b3-table-01: keeps
+    b3-table-07: no printed answer
+    terms: speed of light (c) [physical side]; relative velocity of observers (v) [physical side]; time separation of events (Δt) [physical side]; spatial separation of events (Δx) [physical side]; spacetime interval (s) [not placed in print]
+    extra: the spacetime interval between the two events, and causality (no signal faster than c) [none of these]
+    through the centre: no
+    not counted (printed answers would give: no printed answer):
+      not chainable as stated: b3-table-01 is invariance (The measured speed of light is the same for every inertial observer, which forces the relativistic velocity-addition rule.)
+      not chainable as stated: b3-table-07 is classification (Classifies event pairs as timelike, lightlike or spacelike by the sign of the interval, which fixes causal order.)
+      spacetime interval (s): not placed in print
+      b3-table-07: no printed answer
+    printed reason: none found
+
+Longer routes (every same and chain link, mod 2)
+  no set of same and chain links that cannot all hold
+
+Counts, real beside 1000 shuffles (seed 20261201; 11 rows with an answer, 55 distinct assignments)
+  Only 1 link(s) counted: a control on so few links cannot separate the table from chance.
+  same links that hold: real 0; shuffles average 0.000, lowest 0, highest 0
+  same links that fork: real 0; shuffles average 0.000, lowest 0, highest 0
+  chain links that hold: real 0; shuffles average 0.000, lowest 0, highest 0
+  chain links that fork: real 0; shuffles average 0.000, lowest 0, highest 0
+  adds: changed, extra mass or distance: real 0; shuffles average 0.352, lowest 0, highest 1
+  adds: changed, extra not: real 0; shuffles average 0.000, lowest 0, highest 0
+  adds: stayed, extra mass or distance: real 1; shuffles average 0.648, lowest 0, highest 1
+  adds: stayed, extra not: real 0; shuffles average 0.000, lowest 0, highest 0
+  holds (the control's comparison): real 0; shuffles average 0.352, lowest 0, highest 1
+  real holds above the shuffle's in 0 of 1000, below in 352, equal in 648
+  On these links, the printed answers respect composition about as often as shuffled answers do. The law does not separate the printed table from a shuffle here, so the check gives no support either way beyond the list of forks.
+
+Forks among counted links: 0
+
+Printed links (a separate set, not added to the counts above)
+- same b3-table-12 (keeps) and b3-table-13 (keeps): holds
+    Book 1, p. 114: "Expansion Dilation and Vibrational Contraction are that one relationship, seen from its two ends."
+- adds b3-table-05 (keeps) and b3-table-15 (keeps), extra "energy": stayed, extra at the centre
+    Book 1, p. 117: "Rows eleven and twelve follow from it, and the structure makes that call for me. What curves space and time is energy, and on this diagram there’s one energy, at the center, shared by both sides. Gravity reflects as Attraction, and Attraction isn’t on either side of the mirror; it’s what receptive and resistant make together. So if seven keeps its shape, gravity does too."
+- adds b3-table-12 (keeps) and b3-table-03 (turns), extra "a mass": changed, extra mass
+    Book 1, p. 116: "Number eight comes out of the same geometry, but it’s a different kind of statement. It’s what it costs to push a mass through it, and a cost is resistance at work."
+- adds b3-table-01 (keeps) and b3-table-02 (turns), extra "the distance between them": changed, extra distance or separation
+    Book 1, p. 119: "Physically, because light’s speed is the same for everyone, two observers moving relative to each other don’t share a now; whether two things happen at once depends on the distance between them."
+
+The mirror as a functor: checks b, c, d and the centre (declared after the first run)
+Every count is beside 1000 shuffles of the printed answers (seed 20261201).
+
+b. Identities and definitions keep (declared after the first run)
+  rows the blind file marks identity or definition, with a printed answer: 1 (b3-table-05)
+  of those, printing keeps: real 1; shuffles average 0.823, lowest 0, highest 1
+  of those, printing turns (forks): real 0; shuffles average 0.177, lowest 0, highest 1
+  rows not so marked, with a printed answer: 9 (b3-table-01, b3-table-02, b3-table-03, b3-table-04, b3-table-06, b3-table-10, b3-table-12, b3-table-13, b3-table-15)
+  of those, printing keeps: real 7; shuffles average 7.365, lowest 7, highest 9
+  rows with a printed answer but no physics statement, not in this check: b1-p172-02
+
+c. One sign for each term (declared after the first run)
+  relationships used (two quantities, more or less, printed answer): 2
+    b3-table-03: velocity and energy, prints turns
+    b3-table-05: mass and energy, prints keeps
+  not used in the sign test: 20
+    b3-table-01: not a relationship
+    b3-table-02: joins 3 quantities (time, position, velocity)
+    b3-table-04: joins 3 quantities (energy, momentum, mass)
+    b3-table-06: joins 3 quantities (proper time, time, length)
+    b3-table-07: joins 3 quantities (time, position, length)
+    b3-table-08: no printed answer
+    b3-table-09: not a relationship
+    b3-table-10: not a relationship
+    b3-table-11: joins 3 quantities (frequency, velocity, wavelength)
+    b3-table-12: joins 3 quantities (proper time, time, velocity)
+    b3-table-13: joins 3 quantities (length, proper length, velocity)
+    b3-table-14: not a relationship
+    b3-table-15: joins 3 quantities (acceleration, force, mass)
+    b3-table-16: not a relationship
+    b3-table-17: not a relationship
+    b3-table-18: not a relationship
+    b3-table-19: not a relationship
+    b3-table-20: not a relationship
+    b3-table-21: not a relationship
+    b3-table-22: not a relationship
+  terms: 3; connected pieces: 1; independent loops: 0
+  With no loops, signs always exist: the test had nothing to test on these relationships.
+  signs exist that fit every printed answer used
+    piece: one group {energy [at the centre], mass [mass]}, other group {velocity [none of these]}; smaller group: second
+      mass or distance terms in the first group: yes; in the second: no
+    signs are fixed only up to swapping a whole piece.
+  smallest number of relationships to leave out: real 0; shuffles average 0.000, lowest 0, highest 0
+
+d. Two composition laws (declared after the first run)
+  parity: two turns make a keep. sticky: a route through mass or separation turns, however many times.
+  counted blind chain and adds links: 1
+    hold under parity: real 0; shuffles average 0.352, lowest 0, highest 1
+    hold under sticky: real 0; shuffles average 0.194, lowest 0, highest 1
+    links where the two laws predict differently: 0
+  printed adds links (separate set): 3
+    hold under parity: real 3; shuffles average 1.363, lowest 0, highest 3
+    hold under sticky: real 3; shuffles average 1.074, lowest 0, highest 3
+    links where the two laws predict differently: 0
+
+The centre (declared after the first run)
+  Awareness: Limitless and Limited into it; the mirror gives Limited and Limitless, centre Awareness. p. 55: "Limitless and limited together make Awareness."; p. 170: "Properties Limitless Limited Awareness"
+  Attraction: Receptive and Resistant into it; the mirror gives Resistant and Receptive, centre Attraction. p. 56: "Receptive and resistant together make Attraction."; p. 170: "Properties Receptive Resistant Attraction"
+  Momentum: Collection and Radiation into it; the mirror gives Radiation and Collection, centre Momentum. p. 56: "Collection and radiation together make Momentum."; p. 170: "Properties Collection Radiation Momentum"
+  E: C² × M and m × c² into it; the mirror gives m × c² and C² × M, centre E. p. 169: "The equation runs across the middle: C² × M = E = m × c²."; p. 117: "there’s one energy, at the center, shared by both sides"
+  rows with a printed answer and a term at the centre: 3 (b3-table-03, b3-table-04, b3-table-05)
+  of those, printing keeps: real 2; shuffles average 2.466, lowest 1, highest 3
+  p. 117: "there’s one energy, at the center, shared by both sides". The p. 172 Physical column prints "Physical energy (rest and kinetic)"; that tension stays recorded and unresolved.
+
+== Round 12: thirty new statements ==
+30 statements; 40 quantities in the blind file; 0 withdrawn entries.
+Quantities with no printed place in places.json, matched by exact name; the place requirement is not used (40): mass; moment of inertia; axis separation; mass per unit length; wave speed; sound intensity; distance from source; elapsed proper time; center of mass position; received sound pressure; separation; rebound velocity; exterior spacetime geometry; flow speed; cross-sectional area; centripetal acceleration; radius; rocket speed gain; expelled mass fraction; liquid depth; angular acceleration; angular momentum; range; launch elevation angle; displacement; velocity; time interval; linear momentum; orbital period; gravitational force; gravitational binding energy; oscillation period; arc length; refraction angle; incidence angle; reflection angle; cone half-angle; source speed; areal velocity; acceleration
+
+The owner's key, data/chain12/author-key.json, is not there. Only what needs no key follows: no check is run and no count of answers is given.
+
+a and d. Links
+Among the thirty: 3 links
+  same: 0
+  chain: 0
+  adds: 3
+  adds n12-19 -> n12-20, extra sorted mass: cannot be counted: n12-19 does not join exactly two quantities in a more-or-less way; n12-20 does not join exactly two quantities in a more-or-less way
+  adds n12-16 -> n12-29, extra sorted mass: cannot be counted: n12-16 does not join exactly two quantities in a more-or-less way; n12-29 does not join exactly two quantities in a more-or-less way
+  adds n12-09 -> n12-21, extra sorted neither: cannot be counted: n12-09 does not join exactly two quantities in a more-or-less way
+Between the thirty and the 22: 1 links
+  same: 0
+  chain: 0
+  adds: 1
+  adds b3-table-12 -> n12-05, extra sorted neither: cannot be counted: n12-05 does not join exactly two quantities in a more-or-less way
+
+b. Statements marked identity or definition: 4 (n12-01, n12-09, n12-18, n12-25)
+
+c. Sign test, before any statement is left out by its answer (answers can only remove relationships, so these loop counts are the most the test can have):
+  the thirty alone: 13 relationships, 20 terms, 7 pieces, 0 independent loops
+  the thirty with the 22 (the 22 with their printed answers): 15 relationships, 22 terms, 7 pieces, 0 independent loops
+    n12-02: wave speed and mass per unit length
+    n12-04: sound intensity and distance from source
+    n12-06: mass and center of mass position
+    n12-11: flow speed and cross-sectional area
+    n12-12: centripetal acceleration and radius
+    n12-13: rocket speed gain and expelled mass fraction
+    n12-14: wave speed and liquid depth
+    n12-15: angular acceleration and radius
+    n12-21: orbital period and mass
+    n12-23: gravitational binding energy and mass
+    n12-24: oscillation period and mass
+    n12-26: wave speed and refraction angle
+    n12-28: cone half-angle and source speed
+    b3-table-03: velocity and energy (printed turns)
+    b3-table-05: mass and energy (printed keeps)
+
+== Stops as a forgetting step ==
+15 rows with a physics statement and a printed crosses or stops (11 cross, 4 stop). Control: 1000 shuffles of those printed answers among them, seed 20261201.
+
+Version A: rows called as print does (of 15): real 10; shuffles average 10.580, lowest 10, highest 12
+  Real above the shuffle's in 0 of 1000, below in 290, equal in 710.
+  Version A calls about as many rows as print does as shuffled answers do; the test gives no support either way beyond the list of differences.
+  differs: b3-table-10: print crosses, model stops; reason "Crosses. `Frequency = Movement × Appreciation`"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 16
+  differs: b3-table-11: print stops, model crosses; reason "Stop. No partner"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 17
+  differs: b3-table-14: print stops, model crosses; reason "Stops. The two-clock reading stays physical because it needs an outside grid of synchronized clocks"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 8), chapters/14-every-equation-for-the-record.md line 20
+  differs: b3-table-16: print stops, model crosses; reason "Stop. No partner. A Vortex is not a thing you escape"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 9), chapters/14-every-equation-for-the-record.md line 22
+  differs: b3-table-19: print stops, model crosses; reason "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 10), chapters/14-every-equation-for-the-record.md line 25
+
+Version B: rows called as print does (of 15): real 10; shuffles average 9.678, lowest 8, highest 14
+  Real above the shuffle's in 340 of 1000, below in 165, equal in 495.
+  Version B calls about as many rows as print does as shuffled answers do; the test gives no support either way beyond the list of differences.
+  differs: b3-table-02: print crosses, model stops; reason "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 1), chapters/14-every-equation-for-the-record.md line 8
+  differs: b3-table-10: print crosses, model stops; reason "Crosses. `Frequency = Movement × Appreciation`"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 16
+  differs: b3-table-11: print stops, model crosses; reason "Stop. No partner"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 7), chapters/14-every-equation-for-the-record.md line 17
+  differs: b3-table-16: print stops, model crosses; reason "Stop. No partner. A Vortex is not a thing you escape"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 9), chapters/14-every-equation-for-the-record.md line 22
+  differs: b3-table-19: print stops, model crosses; reason "Stop. No partner for `±q`, repulsion, cancellation, or circuits; bound stiffness stays physical at `E` while `Idle-Reflected` reflects the field pair"; source Book 3 (The Current of Consciousness), 14 Every Equation, for the Record (table row for Chapter 10), chapters/14-every-equation-for-the-record.md line 25
+
+Rows that print stops and also print keeps or turns: 0
+
+Rows with a statement and no printed crosses or stops:
+  b3-table-07: A crosses, B stops
+  b3-table-08: A crosses, B crosses
+  b3-table-09: A crosses, B crosses
+  b3-table-18: A crosses, B crosses
+  b3-table-20: A crosses, B stops
+  b3-table-21: A crosses, B crosses
+  b3-table-22: A crosses, B stops
+
+The thirty new statements, what each version says (stored to set beside the owner's no partner marks; no agreement is reported):
+  n12-01: A crosses, B stops
+  n12-02: A crosses, B crosses
+  n12-03: A crosses, B crosses
+  n12-04: A crosses, B stops
+  n12-05: A crosses, B stops
+  n12-06: A crosses, B stops
+  n12-07: A crosses, B stops
+  n12-08: A crosses, B crosses
+  n12-09: A crosses, B stops
+  n12-10: A crosses, B crosses
+  n12-11: A crosses, B stops
+  n12-12: A crosses, B crosses
+  n12-13: A crosses, B crosses
+  n12-14: A crosses, B crosses
+  n12-15: A crosses, B crosses
+  n12-16: A crosses, B crosses
+  n12-17: A crosses, B crosses
+  n12-18: A crosses, B crosses
+  n12-19: A crosses, B crosses
+  n12-20: A crosses, B crosses
+  n12-21: A crosses, B stops
+  n12-22: A crosses, B stops
+  n12-23: A crosses, B crosses
+  n12-24: A crosses, B crosses
+  n12-25: A crosses, B crosses
+  n12-26: A crosses, B crosses
+  n12-27: A crosses, B crosses
+  n12-28: A crosses, B crosses
+  n12-29: A crosses, B crosses
+  n12-30: A crosses, B crosses
+
+== Round 13: chain-built statements ==
+24 statements; 3 sense labels in the blind file; 0 withdrawn entries.
+  sense: distance [separation]: Distance between two bodies (centre to centre), not travelled by either.
+  sense: distance [distance_travelled]: Distance covered along a straight line by one moving body in a given time.
+  sense: energy [kinetic_energy]: Energy of motion of a particle or body, narrower than energy in general.
+Printed relationships that may be added: b3-table-03 (velocity and energy, printed turns); b3-table-05 (mass and energy, printed keeps)
+
+No answer file was given (--answers), and there is no author key. Only what needs no answers follows: no check is run and no count of answers is given.
+b. Statements marked identity or definition: 0 ()
+
+-- Names as given --
+c. Sign check, the 24: 24 statements over 10 quantities, in 1 piece(s), 15 independent loops (24 - 10 + 1)
+   Of all keeps-or-turns markings of these statements, 512 of 16777216 markings (2^9 of 2^24) allow one sign per term (a count of patterns, not a prediction).
+a. Links among the 24: same 0, chain 8, adds 3; across to the 22: same 0, chain 0, adds 1
+   qualifies: chain c13-18 + c13-19 -> c13-20
+   qualifies: chain c13-01 + c13-07 -> c13-03
+   qualifies: chain c13-01 + c13-22 -> c13-09
+   qualifies: chain c13-02 + c13-22 -> c13-10
+   qualifies: chain c13-02 + c13-06 -> c13-05
+   qualifies: chain c13-23 + c13-12 -> c13-24
+   qualifies: chain c13-17 + c13-13 -> c13-15
+   qualifies: chain c13-19 + c13-13 -> c13-21
+   Chain triples that qualify, the 24: 8
+   Pairs of quantities joined by more than one statement: 3
+     acceleration and distance: c13-17, c13-18
+     distance and force: c13-08, c13-15
+     time and velocity: c13-14, c13-16
+With the printed relationships added: sign check 26 statements over 10 quantities, in 1 piece(s), 17 independent loops (26 - 10 + 1)
+   Of all markings of the 24, with the printed answers held, 128 of 16777216 markings (2^7 of 2^24) allow one sign per term.
+   Chain triples that qualify with the printed relationships added: 8 (8 among the 24, 0 across)
+
+-- Names split by sense --
+c. Sign check, the 24: 24 statements over 11 quantities, in 1 piece(s), 14 independent loops (24 - 11 + 1)
+   Of all keeps-or-turns markings of these statements, 1024 of 16777216 markings (2^10 of 2^24) allow one sign per term (a count of patterns, not a prediction).
+a. Links among the 24: same 0, chain 8, adds 3; across to the 22: same 0, chain 0, adds 1
+   qualifies: chain c13-18 + c13-19 -> c13-20
+   qualifies: chain c13-01 + c13-07 -> c13-03
+   qualifies: chain c13-01 + c13-22 -> c13-09
+   qualifies: chain c13-02 + c13-22 -> c13-10
+   qualifies: chain c13-02 + c13-06 -> c13-05
+   qualifies: chain c13-23 + c13-12 -> c13-24
+   qualifies: chain c13-17 + c13-13 -> c13-15
+   qualifies: chain c13-19 + c13-13 -> c13-21
+   Chain triples that qualify, the 24: 8
+   Pairs of quantities joined by more than one statement: 2
+     acceleration and distance [distance_travelled]: c13-17, c13-18
+     time and velocity: c13-14, c13-16
+With the printed relationships added: sign check 26 statements over 12 quantities, in 1 piece(s), 15 independent loops (26 - 12 + 1)
+   Of all markings of the 24, with the printed answers held, 512 of 16777216 markings (2^9 of 2^24) allow one sign per term.
+   Chain triples that qualify with the printed relationships added: 8 (8 among the 24, 0 across)
