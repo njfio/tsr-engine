@@ -1,0 +1,44 @@
+file: book3/whatif-pooled-without-readerA-ceiling-line.json
+
+=== AS GIVEN ===
+things in use: 42   verdicts: 52 (42 keeps, 10 turns)
+separate groups: 8   independent loops: 18
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = A:incoming_causal_flow, A:outgoing_causal_flow
+           mark B = (none)
+  group 2: mark A = A:large_gravity_well, A:small_gravity_well
+           mark B = (none)
+  group 3: mark A = A:proper_time_along_light_ray, interval, space, time, light_speed, observer, speed, one_way, energy, momentum, em_field, medium, moving_energy, gamma, clock, length, mass, gravity, force, lensing, acceleration
+           mark B = no_shared_now, dispersal, cost_next, held_short, B:holding_position_vs_free_fall
+  group 4: mark A = B:flow_direction, B:resistance, past_future
+           mark B = binding
+  group 5: mark A = B:incoming_causes, B:outgoing_effects
+           mark B = (none)
+  group 6: mark A = B:observer_frame, B:privileged_view_of_whole
+           mark B = (none)
+  group 7: mark A = far_action, local_outcome
+           mark B = (none)
+  group 8: mark A = flows, present_point
+           mark B = (none)
+leave-one-out: 34 of 52 verdicts sit in a loop, so the others fix what they must be;
+               34 of those 34 come out as given.
+               18 verdicts sit in no loop, so this check cannot test them:
+      RD3 no_shared_now - space [turns]
+      RD30 force - acceleration [keeps]
+      RD33 lensing - gravity [keeps]
+      RD34 light_speed - em_field [keeps]
+      RD35 light_speed - medium [keeps]
+      RD36 flows - present_point [keeps]
+      RD37 binding - past_future [turns]
+      RD38 dispersal - space [turns]
+      RD39 one_way - time [keeps]
+      RD40 far_action - local_outcome [keeps]
+      RA35 interval - A:proper_time_along_light_ray [keeps]
+      RA41 A:incoming_causal_flow - A:outgoing_causal_flow [keeps]
+      RA48 A:small_gravity_well - A:large_gravity_well [keeps]
+      RB20 B:incoming_causes - B:outgoing_effects [keeps]
+      RB21 B:flow_direction - B:resistance [keeps]
+      RB22 binding - B:resistance [turns]
+      RB33 B:observer_frame - B:privileged_view_of_whole [keeps]
+      RB35 acceleration - B:holding_position_vs_free_fall [turns]
+single-change test: reversing any one verdict breaks consistency in 34 of 52 cases.

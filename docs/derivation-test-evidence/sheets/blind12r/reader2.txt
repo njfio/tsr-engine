@@ -1,0 +1,51 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+Below is one rule, quoted exactly from a book. ('Movement' is the author's word for the nonphysical reflection of mass.)
+
+RULE
+The main difference between the physical and the nonphysical is resistance. That's the rule, or the start of it. Physics already measures resistance to a change in motion. It calls it mass. So you take the world Einstein described and reflect it: keep each relationship, and flip the condition. Resistant becomes receptive, limited becomes limitless, radiating becomes collecting. What comes out the other side is the nonphysical version. Every term reflects; that part always happens. What you have to know is whether the relationship keeps its shape or turns around. If it depends on resistance, or on the distance resistance makes, so that more mass or more separation means more of something, flipping resistant to receptive turns it around: more Movement means less of that thing, or it gets easier instead of harder. If it's an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape. That's the one rule.
+
+TASK
+For each physical statement below, apply the rule exactly as it is written and decide what happens to the relationship when it is reflected to the nonphysical side:
+- KEEPS: the rule says the relationship keeps its shape.
+- TURNS: the rule says the relationship turns around.
+
+Do not guess what the author would like. Use your own knowledge of the physics and the words of the rule, nothing else. You must choose KEEPS or TURNS for every statement, whichever the words of the rule support better. If the rule leaves you in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+1. A rigid body's moment of inertia about any axis equals that about a parallel axis through its center of mass plus mass times squared axis separation.
+27. When a plane sound wave reflects off an unbounded flat rigid wall in a uniform stationary lossless medium, the angle of reflection equals the angle of incidence.
+25. When a circular wheel rolls in one plane without slipping along a flat straight track, its center's displacement equals the arc length traced along its rim.
+28. When a small acoustic disturbance source moves steadily faster than sound along a straight line in a uniform stationary medium, its Mach cone narrows at higher speed.
+13. Moving straight in force-free space at fixed nonzero relative exhaust speed, a rocket gains more speed when it expels a larger fraction of its initial mass.
+4. Around a steady nonzero isotropic point sound source in an unbounded uniform lossless stationary medium, sound intensity drops inversely with squared distance from the source.
+8. In an isolated head-on elastic collision of a moving point mass with a stationary target mass, the incoming particle rebounds backward whenever its mass is smaller.
+24. When a block oscillates without friction on an ideal linear spring of negligible mass and fixed stiffness, a larger block mass gives a longer oscillation period.
+17. Under constant nonzero downward acceleration over a flat horizontal plane, trajectories launched from that plane at equal nonzero speed with complementary elevation angles reach equal horizontal range.
+20. Under equal and opposite internal forces and zero net external force, the center of mass of a Newtonian system of masses moves at constant velocity.
+7. In a stationary lossless fluid around fixed rigid obstacles of any shape, swapping an isotropic point sound source and a point listener leaves the received sound unchanged.
+19. Under equal and opposite internal forces and zero net external force, a Newtonian system of point masses maintains constant total linear momentum.
+11. In steady nonzero flow of an incompressible fluid through a rigid pipe without leaks, the section-averaged speed increases wherever the pipe's transverse area narrows.
+16. Under central equal-and-opposite internal forces and zero net external torque about an inertial origin, a system of point masses maintains constant total angular momentum.
+21. Under isolated Newtonian gravity, two point masses in a bound orbit of fixed semimajor axis complete each revolution in less time when their combined mass is larger.
+15. Under a fixed nonzero net torque around a fixed rotation axis, shifting a rigid body's mass farther radially from that axis produces a smaller angular acceleration.
+14. Neglecting surface tension under uniform gravity, small-amplitude waves much longer than a frictionless liquid's uniform depth travel slower when that uniform depth is smaller.
+22. Under Newtonian gravity, a uniform hollow spherical shell of mass exerts zero net gravitational force on a point mass anywhere inside its hollow cavity.
+23. Under Newtonian gravity, dispersing a uniform solid sphere of fixed radius completely to infinity requires more work when the sphere has greater mass.
+30. Whenever acceleration depends smoothly on position alone, reversing the velocity vector at the end of any trajectory retraces the exact same spatial path backward.
+12. Moving at constant nonzero speed along a circle, a point experiences a larger inward radial acceleration when the circle has a smaller radius.
+18. Under constant straight-line acceleration over any time interval, the displacement equals that of uniform motion at the average of the initial and final velocities.
+3. Any three-dimensional rigid orientation change of a body with one point held fixed equals a single rotation around some axis passing through that fixed point.
+26. When a plane sound wave passes obliquely between two uniform stationary fluids into the fluid with slower sound speed, the transmitted wave bends toward the normal.
+9. In an isolated Newtonian system of two point masses under mutual central force, their relative motion matches one reduced mass moving around a fixed force center.
+10. In general relativity, the exterior vacuum spacetime geometry around a radially pulsating spherical mass matches that around a static spherical mass of equal total mass.
+6. For two point masses at a fixed nonzero separation, increasing one mass while holding the other fixed moves their center of mass closer to the increased mass.
+2. Along a perfectly flexible uniform string held at fixed nonzero tension, small transverse waves travel more slowly when the string has more mass per unit length.
+5. Between two timelike-separated events in flat spacetime, an inertial clock moving straight between them records more elapsed time than a clock on any other timelike worldline.
+29. Whenever a moving point's acceleration always points along the line joining it to one fixed center, the radius line sweeps out equal areas in equal times.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+NUMBER | KEEPS or TURNS | SURE or UNSURE | your reason in under 20 words

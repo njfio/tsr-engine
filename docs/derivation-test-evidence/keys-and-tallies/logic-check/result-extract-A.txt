@@ -1,0 +1,49 @@
+file: docs/derivation-test-evidence/keys-and-tallies/logic-check/extract-A.json
+
+=== AS GIVEN ===
+things in use: 18   verdicts: 16 (13 keeps, 3 turns)
+separate groups: 4   independent loops: 2
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, energy, acceleration, speed_of_light
+           mark B = reaching_light_speed
+  group 2: mark A = time_dilation, speed, length_contraction, space, time
+           mark B = energy_cost_of_more_speed
+  group 3: mark A = simultaneity_of_events
+           mark B = distance_between_events
+  group 4: mark A = newton_action, newton_reaction
+           mark B = (none)
+leave-one-out: 6 of 16 verdicts sit in a loop, so the others fix what they must be;
+               6 of those 6 come out as given.
+               10 verdicts sit in no loop, so this check cannot test them:
+      mass - density [keeps]
+      mass - volume [keeps]
+      force - mass [keeps]
+      force - acceleration [keeps]
+      energy_cost_of_more_speed - speed [turns]
+      mass - energy [keeps]
+      energy - speed_of_light [keeps]
+      simultaneity_of_events - distance_between_events [turns]
+      mass - reaching_light_speed [turns]
+      newton_action - newton_reaction [keeps]
+single-change test: reversing any one verdict breaks consistency in 6 of 16 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (3 verdicts added) ===
+things in use: 18   verdicts: 19 (16 keeps, 3 turns)
+separate groups: 4   independent loops: 5
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, energy, acceleration, speed_of_light
+           mark B = reaching_light_speed
+  group 2: mark A = time_dilation, speed, length_contraction, space, time
+           mark B = energy_cost_of_more_speed
+  group 3: mark A = simultaneity_of_events
+           mark B = distance_between_events
+  group 4: mark A = newton_action, newton_reaction
+           mark B = (none)
+leave-one-out: 15 of 19 verdicts sit in a loop, so the others fix what they must be;
+               15 of those 15 come out as given.
+               4 verdicts sit in no loop, so this check cannot test them:
+      energy_cost_of_more_speed - speed [turns]
+      simultaneity_of_events - distance_between_events [turns]
+      mass - reaching_light_speed [turns]
+      newton_action - newton_reaction [keeps]
+single-change test: reversing any one verdict breaks consistency in 15 of 19 cases.

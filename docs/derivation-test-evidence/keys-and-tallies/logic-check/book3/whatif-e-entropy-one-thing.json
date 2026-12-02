@@ -1,0 +1,851 @@
+{
+ "source": "The Current of Consciousness, frozen snapshot of 16 files taken 2026-12-01 15:10 EST (checksums in sources.sha256)",
+ "encoded_by": "TSR Book Director, before either independent reader ran",
+ "note": "WHAT-IF, not what the book prints as read by the director. Spreading apart (Ch. 11 lines 66 and 68) and going one way (Ch. 11 line 68) are counted as one thing, entropy.",
+ "things": [
+  {
+   "id": "light_speed",
+   "label": "the speed of light, c (the Current, C)"
+  },
+  {
+   "id": "observer",
+   "label": "who is measuring, every observer (every Movement)"
+  },
+  {
+   "id": "mass",
+   "label": "mass (Movement)"
+  },
+  {
+   "id": "held_short",
+   "label": "being held short of the limit (never falling short of the Current)"
+  },
+  {
+   "id": "space",
+   "label": "space, distance (Vibration)"
+  },
+  {
+   "id": "time",
+   "label": "time (Expansion)"
+  },
+  {
+   "id": "no_shared_now",
+   "label": "two observers not sharing a now (a shared present)"
+  },
+  {
+   "id": "cost_next",
+   "label": "what the next bit of speed costs (what the next step of alignment takes)"
+  },
+  {
+   "id": "speed",
+   "label": "speed, nearness to light (Vibration over Expansion, nearness to the Current)"
+  },
+  {
+   "id": "energy",
+   "label": "energy (the one energy)"
+  },
+  {
+   "id": "momentum",
+   "label": "momentum (what a Movement carries)"
+  },
+  {
+   "id": "moving_energy",
+   "label": "kinetic energy, the moving part of energy (the extra energy of a Movement shifting in Vibration)"
+  },
+  {
+   "id": "force",
+   "label": "force (Frequency)"
+  },
+  {
+   "id": "acceleration",
+   "label": "acceleration (Appreciation)"
+  },
+  {
+   "id": "interval",
+   "label": "the space-time interval along light (the zero gap)"
+  },
+  {
+   "id": "gamma",
+   "label": "the nearness factor, gamma"
+  },
+  {
+   "id": "clock",
+   "label": "a moving clock running slow (Expansion Dilation)"
+  },
+  {
+   "id": "length",
+   "label": "a moving length shortening (Vibrational Contraction)"
+  },
+  {
+   "id": "gravity",
+   "label": "gravity, the curving of space-time (Attraction)"
+  },
+  {
+   "id": "lensing",
+   "label": "light bent by mass, gravitational lensing (Convergence)"
+  },
+  {
+   "id": "em_field",
+   "label": "the electric and magnetic field pair (Idle-Reflected)"
+  },
+  {
+   "id": "medium",
+   "label": "what light passes through, glass (the resistant surroundings an entity lives in)"
+  },
+  {
+   "id": "flows",
+   "label": "incoming and outgoing flows around the present (the Four Directions)"
+  },
+  {
+   "id": "present_point",
+   "label": "the one event, the live point where the flows meet (the crossing E)"
+  },
+  {
+   "id": "binding",
+   "label": "how hard something binds, where strength sits"
+  },
+  {
+   "id": "past_future",
+   "label": "earlier or later, the Past and the Future"
+  },
+  {
+   "id": "dispersal",
+   "label": "things spreading apart, where physics counts entropy (gathering, culmination)"
+  },
+  {
+   "id": "far_action",
+   "label": "what one party does at a distance"
+  },
+  {
+   "id": "local_outcome",
+   "label": "what the other party gets on its own side"
+  }
+ ],
+ "relations": [
+  {
+   "n": 1,
+   "a": "light_speed",
+   "b": "observer",
+   "verdict": "keeps",
+   "page": "Ch. 1 line 90",
+   "file": "01-one-speed-every-observer.md",
+   "line": 90,
+   "quote": "One `c` for everybody keeps its shape: one constant met the same way by every Movement, untouched by any entity's resistance.",
+   "basis": "printed verdict"
+  },
+  {
+   "n": 2,
+   "a": "held_short",
+   "b": "mass",
+   "verdict": "turns",
+   "page": "Ch. 1 line 91",
+   "file": "01-one-speed-every-observer.md",
+   "line": 91,
+   "quote": "Unreachable `c` for anything with mass really is a ceiling built by resistance, so that one flips upside down.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 2 line 89",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 89,
+     "quote": "Nothing with mass can ever reach the speed of light `c`."
+    },
+    {
+     "page": "Ch. 2 line 91",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 91,
+     "quote": "Inverted, nothing a Movement expands into can ever fall short of the Current."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "a": "no_shared_now",
+   "b": "space",
+   "verdict": "turns",
+   "page": "Ch. 1 line 92",
+   "file": "01-one-speed-every-observer.md",
+   "line": 92,
+   "quote": "Spatial distance (`dx`) splitting \"now\" apart is separation built by resistance. Drop distance on the nonphysical side, and that split folds right back into a shared present.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 1 line 115",
+     "file": "01-one-speed-every-observer.md",
+     "line": 115,
+     "quote": "Beside it sits the companion flip on simultaneity:"
+    },
+    {
+     "page": "Ch. 14 line 8",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 8,
+     "quote": "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "a": "light_speed",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "Ch. 1 line 131",
+   "file": "01-one-speed-every-observer.md",
+   "line": 131,
+   "quote": "What never changes is the exchange between Vibration and Expansion, a *rate without a number*, just as `c` is the fixed local speed and exchange rate between space and time for every observer.",
+   "basis": "printed direction"
+  },
+  {
+   "n": 5,
+   "a": "light_speed",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "Ch. 1 line 131",
+   "file": "01-one-speed-every-observer.md",
+   "line": 131,
+   "quote": "What never changes is the exchange between Vibration and Expansion, a *rate without a number*, just as `c` is the fixed local speed and exchange rate between space and time for every observer.",
+   "basis": "printed direction"
+  },
+  {
+   "n": 6,
+   "a": "cost_next",
+   "b": "speed",
+   "verdict": "turns",
+   "page": "Ch. 2 line 83",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 83,
+   "quote": "Flipped across the mirror, the closer you align with the Current, the more receptive you become, so each next step takes *less*. Physically, speed gets more expensive the faster you go. Nonphysically, alignment gets easier the more aligned you are.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 2 line 81",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 81,
+     "quote": "The faster a massive object moves toward `c`, the more energy each extra step costs"
+    },
+    {
+     "page": "Ch. 14 line 9",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 9,
+     "quote": "Crosses as the inverse. The rising cost becomes easing alignment as resistance drops"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "a": "cost_next",
+   "b": "mass",
+   "verdict": "turns",
+   "page": "Ch. 2 line 71",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 71,
+   "quote": "What flips first is the rising energy cost of pushing mass closer to `c`",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 2 line 71",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 71,
+     "quote": "Mass is in that cost, and mass is resistance."
+    },
+    {
+     "page": "Ch. 3 line 61",
+     "file": "03-the-exchange-rate.md",
+     "line": 61,
+     "quote": "Chapter 2 flipped the cost of pushing mass because that cost rises with resistance; rest energy is an equivalence."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "a": "held_short",
+   "b": "cost_next",
+   "verdict": "keeps",
+   "page": "Ch. 2 line 63",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 63,
+   "quote": "Because `m > 0` sits right inside `E = γ m c²`, every extra slice of speed costs more energy than the last. Nothing carrying resistance ever reaches `c`.",
+   "basis": "reader's inference"
+  },
+  {
+   "n": 9,
+   "a": "energy",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "Ch. 3 line 61",
+   "file": "03-the-exchange-rate.md",
+   "line": 61,
+   "quote": "Here, `E = mc²` is an identity: two names for one conserved energy.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 3 line 57",
+     "file": "03-the-exchange-rate.md",
+     "line": 57,
+     "quote": "## Why the Identity Keeps Its Shape"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "a": "energy",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "Ch. 3 line 61",
+   "file": "03-the-exchange-rate.md",
+   "line": 61,
+   "quote": "Once `mass` becomes `Movement` and `c` becomes `C`, resistance has already flipped to receptivity inside the terms themselves. Flipping the equation on top of that would just undo it.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 14 line 11",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 11,
+     "quote": "Crosses. The Equation of the Present, `C² × M = E = m × c²`"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "a": "energy",
+   "b": "momentum",
+   "verdict": "keeps",
+   "page": "Ch. 2 line 73",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 73,
+   "quote": "The master equation (`E² = (mc²)² + (pc)²`) is an identity, so it keeps its shape once `mass` flips to `Movement`.",
+   "basis": "printed verdict"
+  },
+  {
+   "n": 12,
+   "a": "energy",
+   "b": "moving_energy",
+   "verdict": "keeps",
+   "page": "Ch. 2 line 95",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 95,
+   "quote": "So for anything with mass, total energy adds up to two parts: rest energy, plus kinetic energy, the extra energy it has by moving through space.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 2 line 97",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 97,
+     "quote": "Conscious energy has those same two parts."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "a": "moving_energy",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "Ch. 2 line 95",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 95,
+   "quote": "kinetic energy, the extra energy it has by moving through space",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 2 line 97",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 97,
+     "quote": "Beside it sits the extra energy of a Movement shifting in Vibration."
+    },
+    {
+     "page": "Ch. 14 line 10",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 10,
+     "quote": "A Movement shifting in Vibration reflects kinetic energy"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "a": "moving_energy",
+   "b": "force",
+   "verdict": "keeps",
+   "page": "Ch. 2 line 95",
+   "file": "02-the-limit-that-isnt-a-wall.md",
+   "line": 95,
+   "quote": "a force is what builds or changes that moving part.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 2 line 97",
+     "file": "02-the-limit-that-isnt-a-wall.md",
+     "line": 97,
+     "quote": "Frequency and Appreciation are what build or change that shifting part, never `C² × M`."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "a": "momentum",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "Ch. 3 line 108",
+   "file": "03-the-exchange-rate.md",
+   "line": 108,
+   "quote": "Everyday momentum through space (`p = m × v`) reflects as what a Movement carries through its own continuum:",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 3 line 110",
+     "file": "03-the-exchange-rate.md",
+     "line": 110,
+     "quote": "`Movement × (Vibration / Expansion)`"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "a": "momentum",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "Ch. 3 line 108",
+   "file": "03-the-exchange-rate.md",
+   "line": 108,
+   "quote": "Everyday momentum through space (`p = m × v`) reflects as what a Movement carries through its own continuum:",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 3 line 110",
+     "file": "03-the-exchange-rate.md",
+     "line": 110,
+     "quote": "`Movement × (Vibration / Expansion)`"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "a": "momentum",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "Ch. 3 line 105",
+   "file": "03-the-exchange-rate.md",
+   "line": 105,
+   "quote": "Once (`M × C`): the reflection of `mc` from above, a resting body's momentum along the time direction.",
+   "basis": "printed direction"
+  },
+  {
+   "n": 18,
+   "a": "speed",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "Ch. 8 line 84",
+   "file": "08-expansion-dilation-vibrational-contraction.md",
+   "line": 84,
+   "quote": "Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "printed direction"
+  },
+  {
+   "n": 19,
+   "a": "speed",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "Ch. 8 line 84",
+   "file": "08-expansion-dilation-vibrational-contraction.md",
+   "line": 84,
+   "quote": "Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "printed direction"
+  },
+  {
+   "n": 20,
+   "a": "gamma",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "Ch. 8 line 84",
+   "file": "08-expansion-dilation-vibrational-contraction.md",
+   "line": 84,
+   "quote": "One more thing about `γ`: it depends on speed, not on mass.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 8 line 84",
+     "file": "08-expansion-dilation-vibrational-contraction.md",
+     "line": 84,
+     "quote": "`γ` by itself never flips."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "a": "clock",
+   "b": "gamma",
+   "verdict": "keeps",
+   "page": "Ch. 14 line 18",
+   "file": "14-every-equation-for-the-record.md",
+   "line": 18,
+   "quote": "Crosses as Expansion Dilation, the relationship without the number",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 8 line 68",
+     "file": "08-expansion-dilation-vibrational-contraction.md",
+     "line": 68,
+     "quote": "look at the one law `dτ / dt = 1 / γ`: a moving clock runs slower than one at rest."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "a": "clock",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "Ch. 8 line 74",
+   "file": "08-expansion-dilation-vibrational-contraction.md",
+   "line": 74,
+   "quote": "**Relationship crosses, not the number (`Expansion Dilation` / `Vibrational Contraction`):** closer to `C` (lower physical resistance), *less* lived time and narrowed felt separation stand between wanting and the next visible step",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 8 line 101",
+     "file": "08-expansion-dilation-vibrational-contraction.md",
+     "line": 101,
+     "quote": "For time dilation, a moving clock is measured to run slower than one at rest, depending solely on its speed."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "a": "length",
+   "b": "gamma",
+   "verdict": "keeps",
+   "page": "Ch. 14 line 19",
+   "file": "14-every-equation-for-the-record.md",
+   "line": 19,
+   "quote": "Crosses as Vibrational Contraction, the relationship without the number",
+   "basis": "printed direction"
+  },
+  {
+   "n": 24,
+   "a": "length",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "Ch. 8 line 74",
+   "file": "08-expansion-dilation-vibrational-contraction.md",
+   "line": 74,
+   "quote": "**Relationship crosses, not the number (`Expansion Dilation` / `Vibrational Contraction`):** closer to `C` (lower physical resistance), *less* lived time and narrowed felt separation stand between wanting and the next visible step",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 8 line 103",
+     "file": "08-expansion-dilation-vibrational-contraction.md",
+     "line": 103,
+     "quote": "For length contraction, a fast-moving object is measured shorter along its direction of motion, depending solely on its speed."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "a": "interval",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "Ch. 4 line 81",
+   "file": "04-light-takes-no-time.md",
+   "line": 81,
+   "quote": "swap space for Vibration, time for Expansion, and `c` for `C`. The null interval keeps its shape across the glass.",
+   "basis": "printed verdict"
+  },
+  {
+   "n": 26,
+   "a": "interval",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "Ch. 4 line 81",
+   "file": "04-light-takes-no-time.md",
+   "line": 81,
+   "quote": "swap space for Vibration, time for Expansion, and `c` for `C`. The null interval keeps its shape across the glass.",
+   "basis": "printed verdict"
+  },
+  {
+   "n": 27,
+   "a": "interval",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "Ch. 4 line 81",
+   "file": "04-light-takes-no-time.md",
+   "line": 81,
+   "quote": "swap space for Vibration, time for Expansion, and `c` for `C`. The null interval keeps its shape across the glass.",
+   "basis": "printed verdict"
+  },
+  {
+   "n": 28,
+   "a": "interval",
+   "b": "observer",
+   "verdict": "keeps",
+   "page": "Ch. 4 line 79",
+   "file": "04-light-takes-no-time.md",
+   "line": 79,
+   "quote": "yet nobody pays a resistance cost for it. Every observer meets the same interval.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 4 line 81",
+     "file": "04-light-takes-no-time.md",
+     "line": 81,
+     "quote": "The null interval keeps its shape across the glass."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "a": "force",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "Ch. 7 line 98",
+   "file": "07-the-word-that-doesnt-cross.md",
+   "line": 98,
+   "quote": "Force is mass times acceleration, so reflecting that formula puts Movement times Appreciation right where force sits.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 14 line 16",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 16,
+     "quote": "Crosses. `Frequency = Movement × Appreciation`"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "a": "force",
+   "b": "acceleration",
+   "verdict": "keeps",
+   "page": "Ch. 7 line 98",
+   "file": "07-the-word-that-doesnt-cross.md",
+   "line": 98,
+   "quote": "Force is mass times acceleration, so reflecting that formula puts Movement times Appreciation right where force sits.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 14 line 16",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 16,
+     "quote": "Crosses. `Frequency = Movement × Appreciation`"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "a": "gravity",
+   "b": "energy",
+   "verdict": "keeps",
+   "page": "Ch. 9 line 78",
+   "file": "09-the-horizon.md",
+   "line": 78,
+   "quote": "Energy and momentum curve space-time, and that curvature is Attraction in the Eternal-Energetic-Entity Continuum, blended right into everything. On the physical side it shows up as a gravity well",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 9 line 78",
+     "file": "09-the-horizon.md",
+     "line": 78,
+     "quote": "Across the mirror it shows up as a Vortex for a Movement."
+    },
+    {
+     "page": "Ch. 14 line 21",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 21,
+     "quote": "Crosses as Attraction: a gravity well physically, a Vortex nonphysically."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "a": "gravity",
+   "b": "momentum",
+   "verdict": "keeps",
+   "page": "Ch. 9 line 78",
+   "file": "09-the-horizon.md",
+   "line": 78,
+   "quote": "Energy and momentum curve space-time, and that curvature is Attraction in the Eternal-Energetic-Entity Continuum, blended right into everything. On the physical side it shows up as a gravity well",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 14 line 21",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 21,
+     "quote": "Crosses as Attraction: a gravity well physically, a Vortex nonphysically."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "a": "lensing",
+   "b": "gravity",
+   "verdict": "keeps",
+   "page": "Terms table line 36",
+   "file": "00-terms-at-a-glance.md",
+   "line": 36,
+   "quote": "The reflection of gravitational lensing. The Current coming together through a Vortex",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 9 line 78",
+     "file": "09-the-horizon.md",
+     "line": 78,
+     "quote": "Where paths gather, TSR calls that Convergence."
+    },
+    {
+     "page": "Ch. 9 line 81",
+     "file": "09-the-horizon.md",
+     "line": 81,
+     "quote": "`Vortex`, `Convergence`, and `Expansion Dilation` carry across the mirror"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "a": "light_speed",
+   "b": "em_field",
+   "verdict": "keeps",
+   "page": "Ch. 10 line 57",
+   "file": "10-the-vacuum-is-not-nothing.md",
+   "line": 57,
+   "quote": "Put both halves together with `c → C`, and you get the Idle-Reflected Current.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 14 line 23",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 23,
+     "quote": "Crosses as `Electro-Magnetic → Idle-Reflected`."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "a": "light_speed",
+   "b": "medium",
+   "verdict": "keeps",
+   "page": "Ch. 6 line 59",
+   "file": "06-slow-light-same-c.md",
+   "line": 59,
+   "quote": "Inside that glass pane, `c` itself never changes. Matter can't touch it.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 6 line 63",
+     "file": "06-slow-light-same-c.md",
+     "line": 63,
+     "quote": "On the nonphysical side, the Current is invariant. What differs is receptivity"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "a": "flows",
+   "b": "present_point",
+   "verdict": "keeps",
+   "page": "Ch. 5 line 75",
+   "file": "05-the-cone-of-the-possible.md",
+   "line": 75,
+   "quote": "the crossing at `E` keeps the organization of incoming and outgoing flows",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 5 line 95",
+     "file": "05-the-cone-of-the-possible.md",
+     "line": 95,
+     "quote": "Direction reflects across because *out* and *in* don't depend on resistance"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "a": "binding",
+   "b": "past_future",
+   "verdict": "turns",
+   "page": "Ch. 5 line 62",
+   "file": "05-the-cone-of-the-possible.md",
+   "line": 62,
+   "quote": "Where strength sits flips too. Instead of the Past binding hardest, what binds hardest is the Future.",
+   "basis": "printed verdict",
+   "also": [
+    {
+     "page": "Ch. 5 line 97",
+     "file": "05-the-cone-of-the-possible.md",
+     "line": 97,
+     "quote": "Strength reflects diagonally through the Point of Reflection, because binding is what resistance does."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "a": "dispersal",
+   "b": "space",
+   "verdict": "turns",
+   "page": "Ch. 11 line 66",
+   "file": "11-entanglement-sends-no-signal.md",
+   "line": 66,
+   "quote": "Back on the physical side, with distance in it, that one-way spreading of correlations sits where physics counts entropy: things disperse and don't come back.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 11 line 68",
+     "file": "11-entanglement-sends-no-signal.md",
+     "line": 68,
+     "quote": "Across the mirror there is no distance, so that accumulating relation cannot disperse. It gathers."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "a": "dispersal",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "Ch. 11 line 68",
+   "file": "11-entanglement-sends-no-signal.md",
+   "line": 68,
+   "quote": "Time's one direction and expansion's one direction are one relationship seen from both sides",
+   "basis": "printed direction"
+  },
+  {
+   "n": 40,
+   "a": "far_action",
+   "b": "local_outcome",
+   "verdict": "keeps",
+   "page": "Ch. 11 line 72",
+   "file": "11-entanglement-sends-no-signal.md",
+   "line": 72,
+   "quote": "Both sides refuse remote control on their own grounds.",
+   "basis": "printed direction",
+   "also": [
+    {
+     "page": "Ch. 14 line 26",
+     "file": "14-every-equation-for-the-record.md",
+     "line": 26,
+     "quote": "matching Sovereignty: no remote control on either side"
+    }
+   ]
+  }
+ ],
+ "formulas": [],
+ "left_out": [
+  {
+   "where": "Ch. 6 lines 61-65 and Ch. 14 line 14",
+   "quote": "Opposition flips to receptivity, while the lag stays physical as Expansion Dilation:",
+   "why": "The sentence flips a condition and keeps a lag in one breath; it does not say which two things keep or turn. Only the plain part, c untouched by the glass, is listed."
+  },
+  {
+   "where": "Ch. 9 lines 89 and 91",
+   "quote": "In general relativity, the hovering ship is the one accelerating. / Under a steady pull, bracing and yielding share the whole pull: across the mirror, Appreciation runs low while you hold on and full in free fall.",
+   "why": "Two sentences in one passage point opposite ways for acceleration against holding on, so no verdict is listed for that pair."
+  },
+  {
+   "where": "Ch. 5 lines 56-60 and Ch. 14 line 13",
+   "quote": "The spatial walls, the elsewhere, and the step-by-step sequence stop",
+   "why": "The record calls these stops, so they are outside a keeps-or-turns list even though line 60 reads like an inversion."
+  },
+  {
+   "where": "Ch. 8 line 109",
+   "quote": "Reflect that reciprocity of frames across the mirror and you get Sovereignty.",
+   "why": "A term finding its partner, not a relationship between two things."
+  },
+  {
+   "where": "Ch. 14 lines 15, 17, 20, 22, 24, 25, 28",
+   "quote": "Stop. No partner",
+   "why": "Stops and numbers that stay physical are outside a keeps-or-turns list."
+  }
+ ]
+}

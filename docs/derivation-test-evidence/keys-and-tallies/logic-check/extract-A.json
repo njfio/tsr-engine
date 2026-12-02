@@ -1,0 +1,55 @@
+{
+ "things": [
+  {"id": "mass", "label": "mass, resistance to a change in motion [Nonphysical Movement]"},
+  {"id": "density", "label": "density [Desire]"},
+  {"id": "volume", "label": "volume [Vibrance]"},
+  {"id": "force", "label": "force [Frequency]"},
+  {"id": "acceleration", "label": "acceleration [Appreciation]"},
+  {"id": "time_dilation", "label": "time dilation near light speed [Expansion Dilation, the gap]"},
+  {"id": "length_contraction", "label": "length contraction near light speed [Vibrational Contraction]"},
+  {"id": "speed", "label": "speed / velocity, space over time, and how near it is to light speed [Vibration over Expansion]"},
+  {"id": "energy_cost_of_more_speed", "label": "the energy cost of speeding up further as speed rises (the cost of speed) [each next step of alignment takes less]"},
+  {"id": "energy", "label": "energy, in the mass-energy equivalence [conscious energy]"},
+  {"id": "speed_of_light", "label": "speed of light, c [the Current of Consciousness]"},
+  {"id": "space", "label": "space [Vibration]"},
+  {"id": "time", "label": "time [Expansion]"},
+  {"id": "simultaneity_of_events", "label": "whether two events happen at once, for observers moving relative to each other (a shared now) [every Movement shares the Current]"},
+  {"id": "distance_between_events", "label": "the distance between two events"},
+  {"id": "reaching_light_speed", "label": "reaching the speed-of-light limit (nothing with mass can reach it) [nothing a Movement expands into can fall short of the Current]"},
+  {"id": "newton_action", "label": "action in Newton's third law [what goes Out Through]"},
+  {"id": "newton_reaction", "label": "equal and opposite reaction in Newton's third law [what lands In From on somebody]"}
+ ],
+ "relations": [
+  {"a": "mass", "b": "density", "verdict": "keeps", "page": 20, "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape", "basis": "stated"},
+  {"a": "mass", "b": "volume", "verdict": "keeps", "page": 20, "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it; the terms reflect and the relationship keeps its shape", "basis": "stated"},
+  {"a": "force", "b": "mass", "verdict": "keeps", "page": 20, "quote": "If it's an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there's nothing to turn around", "basis": "stated"},
+  {"a": "force", "b": "acceleration", "verdict": "keeps", "page": 20, "quote": "If it's an identity or a definition, two names for one thing, the way mass is density times volume and force is mass times acceleration, there's nothing to turn around", "basis": "stated"},
+  {"a": "time_dilation", "b": "speed", "verdict": "keeps", "page": 115, "quote": "dilation reads off the nearness, not off the mass, which is why the row doesn't flip", "basis": "stated"},
+  {"a": "length_contraction", "b": "speed", "verdict": "keeps", "page": 115, "quote": "They aren't resistance at work, so nothing about them flips. They keep their shape across the mirror and move together", "basis": "stated"},
+  {"a": "time_dilation", "b": "length_contraction", "verdict": "keeps", "page": 114, "quote": "Expansion Dilation and Vibrational Contraction are that one relationship, seen from its two ends.", "basis": "stated"},
+  {"a": "energy_cost_of_more_speed", "b": "speed", "verdict": "turns", "page": 116, "quote": "number eight has to invert: physically, each next bit of speed gets harder; nonphysically, each next bit of alignment gets easier.", "basis": "stated"},
+  {"a": "mass", "b": "energy", "verdict": "keeps", "page": 116, "quote": "number seven, mass and energy as two forms of one thing, keeps its shape, reflected as Movement and conscious energy, two forms of one thing, even though it has mass in it", "basis": "stated"},
+  {"a": "energy", "b": "speed_of_light", "verdict": "keeps", "page": 120, "quote": "Reflected: Movement and conscious energy are two forms of the same thing. The Current squared times Movement equals energy.", "basis": "implied"},
+  {"a": "speed", "b": "space", "verdict": "keeps", "page": 22, "quote": "Velocity, space over time, reflects as Vibration over Expansion.", "basis": "implied"},
+  {"a": "speed", "b": "time", "verdict": "keeps", "page": 22, "quote": "Velocity, space over time, reflects as Vibration over Expansion.", "basis": "implied"},
+  {"a": "space", "b": "time", "verdict": "keeps", "page": 121, "quote": "Space and time are one continuum. Reflected: Vibration and Expansion are one continuum.", "basis": "implied"},
+  {"a": "simultaneity_of_events", "b": "distance_between_events", "verdict": "turns", "page": 119, "quote": "whether two things happen at once depends on the distance between them. Distance is what resistance makes, and there is none on the nonphysical side, so the relationship turns over", "basis": "stated"},
+  {"a": "mass", "b": "reaching_light_speed", "verdict": "turns", "page": 120, "quote": "Reflected, and inverted, because mass is in it: physically, nothing with mass can ever reach the limit. Nonphysically, nothing a Movement expands into can ever fall short of it.", "basis": "stated"},
+  {"a": "newton_action", "b": "newton_reaction", "verdict": "keeps", "page": 119, "quote": "An identity too, so it keeps its shape: every action has an equal and opposite reaction", "basis": "stated"}
+ ],
+ "formulas": [
+  {"result": "mass", "factors": ["density", "volume"], "verdict": "keeps", "page": 20},
+  {"result": "force", "factors": ["mass", "acceleration"], "verdict": "keeps", "page": 20},
+  {"result": "energy", "factors": ["mass", "speed_of_light"], "verdict": "keeps", "page": 120},
+  {"result": "speed", "factors": ["space", "time"], "verdict": "keeps", "page": 22}
+ ],
+ "unsure": [
+  {"page": 117, "quote": "So if seven keeps its shape, gravity does too.", "why": "Conditional on row seven, and the same page calls it 'the call, still open'; no second physical thing is named for gravity to be paired with."},
+  {"page": 117, "quote": "It depends on resistance, so it turns around: two Movements meeting don't lose to each other, they build each other up.", "why": "Friction is said to turn, but the two things it relates are not named as a pair (motion lost to heat vs Movements building up)."},
+  {"page": 118, "quote": "Boyle's law holds the gas and its temperature steady and squeezes the volume, and the pressure climbs.", "why": "Pressure is said to have no nonphysical partner (only exists where the sides touch); no keeps/turns verdict given."},
+  {"page": 118, "quote": "What two vibrations do there isn't cancel, and it isn't add either. It's culminate, which is resonance again.", "why": "Interference/cancellation changes outcome on the nonphysical side but no keeps/turns word and the two things related are unclear."},
+  {"page": 118, "quote": "Conservation is an identity, so it keeps its shape, and nothing that goes into the Current is lost.", "why": "Verdict is stated but it is about one thing (conservation), not a relation between two named things."},
+  {"page": 121, "quote": "Mass and energy warp space-time. Reflected: Movement shapes the Vibration-Expansion continuum.", "why": "No keeps/turns verdict given for row eleven except by reference to row seven on p.117."},
+  {"page": 119, "quote": "The speed of light is the same for everyone. Reflected: the Current is the common reference for every entity", "why": "Row two itself has no verdict word; the turning is given for the simultaneity relation, which is entered as a relation."}
+ ]
+}

@@ -1,0 +1,52 @@
+You are taking part in a small blind reading test. Work only from the text in this file.
+
+Working rules: do not use any tools after reading this file, do not open any other file, do not search the web, do not wait or poll. Answer once and stop.
+
+A book describes a mirror between the physical world and a nonphysical side. Reflected across it, each physical relationship either keeps its shape or turns around. The book gives a rule for deciding which. You have not been given the rule. ('Movement' is the author's word for the nonphysical reflection of mass.)
+
+TASK
+For each physical statement below, decide what happens to the relationship when it is reflected to the nonphysical side:
+- KEEPS: the relationship keeps its shape.
+- TURNS: the relationship turns around.
+
+You have no rule to apply. Use your own knowledge of the physics and your own judgement, nothing else. You must choose KEEPS or TURNS for every statement. If you are in doubt, still choose, and mark UNSURE.
+
+STATEMENTS
+8. For a fixed mass, a larger volume goes with a lower density.
+11. For a fixed distance covered, a longer time of travel goes with a lower steady speed.
+22. For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a lower orbital speed.
+16. With the other body's mass held fixed, and the separation held fixed, a larger mass of one body goes with a stronger gravitational force between the two bodies.
+10. For a fixed time of travel, a greater distance covered goes with a greater steady speed.
+20. For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a shorter orbital period.
+26. For an attracting body of fixed mass, a greater distance from it goes with a weaker gravitational field strength.
+23. For a light body in a circular orbit around a heavy body, with the orbit radius held fixed, a larger mass of the heavy body goes with a greater orbital speed.
+32. For a body of fixed mass moving at steady speed for a fixed time, a greater distance covered goes with more kinetic energy.
+12. For a fixed steady speed, a longer time of travel goes with a greater distance covered.
+24. For a light body in a circular orbit around a heavy body, with the orbital speed held fixed, a larger mass of the heavy body goes with a larger orbit radius.
+25. At a fixed distance from an attracting body, a larger mass of that body goes with a stronger gravitational field strength.
+14. For a fixed steady net force, a greater distance moved along its direction goes with more work done on the body.
+29. For a light body in a circular orbit around a heavy body of fixed mass, a longer orbital period goes with a lower orbital speed.
+7. For a fixed volume, a larger mass goes with a greater density.
+28. For any body, with the speed of light taken as the same throughout, more mass goes with more rest energy.
+31. For a light body in a circular orbit around a heavy body, with both masses held fixed, a weaker gravitational force between them goes with a longer orbital period.
+5. For a fixed mass, a greater speed goes with more kinetic energy.
+9. For a fixed density, a larger volume goes with a larger mass.
+3. For a fixed acceleration, a larger mass goes with a larger net force.
+30. At a fixed distance from the centre of an attracting body, a stronger gravitational field strength there goes with a greater circular orbital speed at that distance.
+18. With the other body's mass held fixed, and the gravitational force held fixed, a larger mass of one body goes with a larger separation between the bodies.
+17. With both bodies' masses held fixed, a larger separation between the bodies goes with a weaker gravitational force between them.
+4. For a fixed speed, a larger mass goes with more kinetic energy.
+6. For a fixed kinetic energy, a larger mass goes with a lower speed.
+19. For a light body in a circular orbit around a heavy body, with the heavy body's mass held fixed, a larger orbit radius goes with a longer orbital period.
+15. For a fixed amount of work done, a larger steady net force goes with a shorter distance moved along its direction.
+13. For a fixed distance moved along the direction of a steady net force, a larger net force goes with more work done on the body.
+33. For bodies of the same volume given the same acceleration, a greater density goes with a larger net force.
+21. For a light body in a circular orbit around a heavy body, with the orbital period held fixed, a larger mass of the heavy body goes with a larger orbit radius.
+34. For a body of fixed mass moved through a fixed distance along the direction of a steady net force, a larger acceleration goes with more work done on it.
+2. For a fixed net force, a larger mass goes with a smaller acceleration.
+27. For a fixed gravitational field strength, a larger mass of the attracting body goes with a greater distance from it.
+1. For a fixed mass, a larger net force on a body goes with a larger acceleration of that body.
+
+ANSWER FORMAT
+Exactly one line per statement, in the order given above, and nothing else before or after:
+NUMBER | KEEPS or TURNS | SURE or UNSURE | your reason in under 20 words

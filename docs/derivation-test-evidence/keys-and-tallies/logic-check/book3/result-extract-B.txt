@@ -1,0 +1,153 @@
+##### READER B, AS WRITTEN #####
+file: book3/extract-B.json
+
+=== AS GIVEN ===
+things in use: 31   verdicts: 35 (25 keeps, 10 turns)
+separate groups: 7   independent loops: 11
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer_motion, rest_energy, total_energy, space_time_interval, momentum_at_rest_along_time, mass, momentum, time, space, force, relative_speed, acceleration, proper_time_per_journey, moving_object_length
+           mark B = light_speed_ceiling, holding_position_vs_free_fall
+  group 2: mark A = speed_of_massive_object_toward_c
+           mark B = energy_cost_of_pushing_mass
+  group 3: mark A = spatial_distance
+           mark B = disagreement_on_now
+  group 4: mark A = incoming_causes, outgoing_effects
+           mark B = (none)
+  group 5: mark A = flow_direction, resistance, past_hardened_history
+           mark B = binding_strength
+  group 6: mark A = observer_frame, privileged_view_of_whole
+           mark B = (none)
+  group 7: mark A = remote_action, distant_local_statistics
+           mark B = (none)
+leave-one-out: 24 of 35 verdicts sit in a loop, so the others fix what they must be;
+               24 of those 24 come out as given.
+               11 verdicts sit in no loop, so this check cannot test them:
+      total_energy - momentum [keeps]
+      space_time_interval - light_speed [keeps]
+      force - mass [keeps]
+      force - acceleration [keeps]
+      incoming_causes - outgoing_effects [keeps]
+      flow_direction - resistance [keeps]
+      binding_strength - resistance [turns]
+      past_hardened_history - binding_strength [turns]
+      observer_frame - privileged_view_of_whole [keeps]
+      remote_action - distant_local_statistics [keeps]
+      acceleration - holding_position_vs_free_fall [turns]
+single-change test: reversing any one verdict breaks consistency in 24 of 35 cases.
+
+##### READER B, ONE LINE PER PAIR #####
+file: book3/extract-B-onepair.json
+
+=== AS GIVEN ===
+things in use: 31   verdicts: 28 (22 keeps, 6 turns)
+separate groups: 7   independent loops: 4
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer_motion, rest_energy, total_energy, space_time_interval, momentum_at_rest_along_time, mass, momentum, time, space, force, relative_speed, acceleration, proper_time_per_journey, moving_object_length
+           mark B = light_speed_ceiling, holding_position_vs_free_fall
+  group 2: mark A = speed_of_massive_object_toward_c
+           mark B = energy_cost_of_pushing_mass
+  group 3: mark A = spatial_distance
+           mark B = disagreement_on_now
+  group 4: mark A = incoming_causes, outgoing_effects
+           mark B = (none)
+  group 5: mark A = flow_direction, resistance, past_hardened_history
+           mark B = binding_strength
+  group 6: mark A = observer_frame, privileged_view_of_whole
+           mark B = (none)
+  group 7: mark A = remote_action, distant_local_statistics
+           mark B = (none)
+leave-one-out: 11 of 28 verdicts sit in a loop, so the others fix what they must be;
+               11 of those 11 come out as given.
+               17 verdicts sit in no loop, so this check cannot test them:
+      RB1 light_speed - observer_motion [keeps]
+      RB5 total_energy - momentum [keeps]
+      RB10 space_time_interval - light_speed [keeps]
+      RB12 force - mass [keeps]
+      RB13 force - acceleration [keeps]
+      RB16 proper_time_per_journey - relative_speed [keeps]
+      RB18 moving_object_length - relative_speed [keeps]
+      RB20 incoming_causes - outgoing_effects [keeps]
+      RB21 flow_direction - resistance [keeps]
+      RB22 binding_strength - resistance [turns]
+      RB23 past_hardened_history - binding_strength [turns]
+      RB24 spatial_distance - disagreement_on_now [turns]
+      RB26 mass - light_speed_ceiling [turns]
+      RB28 speed_of_massive_object_toward_c - energy_cost_of_pushing_mass [turns]
+      RB33 observer_frame - privileged_view_of_whole [keeps]
+      RB34 remote_action - distant_local_statistics [keeps]
+      RB35 acceleration - holding_position_vs_free_fall [turns]
+single-change test: reversing any one verdict breaks consistency in 11 of 28 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (6 verdicts added) ===
+things in use: 31   verdicts: 34 (28 keeps, 6 turns)
+separate groups: 7   independent loops: 10
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer_motion, rest_energy, total_energy, space_time_interval, momentum_at_rest_along_time, mass, momentum, time, space, force, acceleration, relative_speed, proper_time_per_journey, moving_object_length
+           mark B = light_speed_ceiling, holding_position_vs_free_fall
+  group 2: mark A = speed_of_massive_object_toward_c
+           mark B = energy_cost_of_pushing_mass
+  group 3: mark A = spatial_distance
+           mark B = disagreement_on_now
+  group 4: mark A = incoming_causes, outgoing_effects
+           mark B = (none)
+  group 5: mark A = flow_direction, resistance, past_hardened_history
+           mark B = binding_strength
+  group 6: mark A = observer_frame, privileged_view_of_whole
+           mark B = (none)
+  group 7: mark A = remote_action, distant_local_statistics
+           mark B = (none)
+leave-one-out: 21 of 34 verdicts sit in a loop, so the others fix what they must be;
+               21 of those 21 come out as given.
+               13 verdicts sit in no loop, so this check cannot test them:
+      RB1 light_speed - observer_motion [keeps]
+      RB16 proper_time_per_journey - relative_speed [keeps]
+      RB18 moving_object_length - relative_speed [keeps]
+      RB20 incoming_causes - outgoing_effects [keeps]
+      RB21 flow_direction - resistance [keeps]
+      RB22 binding_strength - resistance [turns]
+      RB23 past_hardened_history - binding_strength [turns]
+      RB24 spatial_distance - disagreement_on_now [turns]
+      RB26 mass - light_speed_ceiling [turns]
+      RB28 speed_of_massive_object_toward_c - energy_cost_of_pushing_mass [turns]
+      RB33 observer_frame - privileged_view_of_whole [keeps]
+      RB34 remote_action - distant_local_statistics [keeps]
+      RB35 acceleration - holding_position_vs_free_fall [turns]
+single-change test: reversing any one verdict breaks consistency in 21 of 34 cases.
+
+##### READER B'S VERDICTS ON THE DIRECTOR'S THINGS #####
+file: book3/extract-B-on-director-things.json
+
+=== AS GIVEN ===
+things in use: 27   verdicts: 26 (20 keeps, 6 turns)
+separate groups: 5   independent loops: 4
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = B:flow_direction, B:resistance, past_future
+           mark B = binding
+  group 2: mark A = B:holding_position_vs_free_fall, held_short, no_shared_now, cost_next
+           mark B = acceleration, force, mass, energy, momentum, light_speed, observer, interval, time, space, speed, clock, length
+  group 3: mark A = B:incoming_causes, B:outgoing_effects
+           mark B = (none)
+  group 4: mark A = B:observer_frame, B:privileged_view_of_whole
+           mark B = (none)
+  group 5: mark A = far_action, local_outcome
+           mark B = (none)
+leave-one-out: 10 of 26 verdicts sit in a loop, so the others fix what they must be;
+               10 of those 10 come out as given.
+               16 verdicts sit in no loop, so this check cannot test them:
+      RB1 light_speed - observer [keeps]
+      RB10 interval - light_speed [keeps]
+      RB12 force - mass [keeps]
+      RB13 force - acceleration [keeps]
+      RB16 clock - speed [keeps]
+      RB18 length - speed [keeps]
+      RB20 B:incoming_causes - B:outgoing_effects [keeps]
+      RB21 B:flow_direction - B:resistance [keeps]
+      RB22 binding - B:resistance [turns]
+      RB23 past_future - binding [turns]
+      RB24 space - no_shared_now [turns]
+      RB26 mass - held_short [turns]
+      RB28 speed - cost_next [turns]
+      RB33 B:observer_frame - B:privileged_view_of_whole [keeps]
+      RB34 far_action - local_outcome [keeps]
+      RB35 acceleration - B:holding_position_vs_free_fall [turns]
+single-change test: reversing any one verdict breaks consistency in 10 of 26 cases.

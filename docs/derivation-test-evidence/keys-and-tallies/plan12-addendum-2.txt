@@ -1,0 +1,74 @@
+ROUND 12, ADDENDUM 2
+Written 2026-12-01, about 11:18 EST, before any answer of the author's exists.
+
+plan12.txt is not changed. Its sha256 is still
+5850236b583aa8ea9b3b42964fedd44896633c564ff7f30af5dd8c3b7bbae409
+plan12-addendum-1.txt is not changed. Its sha256 is
+0e1492dd2848f8e66507666fe4eb3cebcf140374c613911ddce461256e411516
+The fifteen sheets of the three arms are not changed (fingerprints as in plan12.txt, checked again
+after this addendum's sheets were built).
+
+WHY
+The author passed on a remark about the 30 statements: the set is heavy with the geometry of
+bodies, pipes, walls and acoustic angles, and under Book 3's ground rules close to half of it has
+no partner; that still tests whether strangers can spot the stops.
+
+As planned, it does not. In all three arms a reader must answer KEEPS or TURNS. A reader cannot
+say "no partner". The only trace is the first step of the three-parts arm, where a reader may
+write NONE.
+
+WHAT IS ADDED
+Two more arms on the same 30 statements, five Sonnet readers each, each reader's statements in the
+same order as in the other arms, the same briefing prompt.
+
+G (sheets/blind12g). The reader is given two pages of Book 3, whole and exact: the ground rules
+  (book/00-ground-rules.md, sha256 fc06507c11a5cde9bfc2fa60c19339e007a69eaec089fbae854ab8270e332546)
+  and the terms table (book/00-terms-at-a-glance.md, sha256
+  d70d0fecc715e5016946f8c1c46c0f98b1b0abefd865b155c7c2274cffd71cff).
+H (sheets/blind12h). The reader is told the book has ground rules and a table and is given neither.
+  This is the control.
+Both answer: NUMBER | CROSSES or NO PARTNER | SURE or UNSURE | a reason in under 20 words.
+
+Fingerprints (sha256 of reader1..5 joined):
+blind12g 4300378e28c3e57d3e41995f3102d96ebe50b3ea2b2c2851b312b6e5ce56221b
+blind12h bd9acafc8b25bfe956ec8ade9d12ae23c7ce275143f5d824e42e4fe2f2e53246
+Built by scratchpad r12/build_stop_sheets.py. Any change to a sheet voids these two arms.
+
+THE KEY
+From the author's same marks, nothing new asked of him:
+no partner -> NO PARTNER.  keeps or turns -> CROSSES.  skip -> dropped.
+
+RECORDED WITH HIS KEY, BEFORE THE READERS RUN
+How many he marks crosses, no partner, skip. If either crosses or no partner has fewer than five
+statements, the first line about these arms says the set is too one-sided to test this.
+
+WHAT IS COUNTED
+1. Each reader's matches with his key, and the mean for G and for H.
+2. Statements reproduced: at least 4 of the 5 readers of an arm give his answer.
+3. Four reference lines, each scored against his key the same way: everything crosses; everything
+   no partner; the checker's forgetting step version A; version B (both stored in the checker
+   before any answer: A says all 30 cross, B says stops for 1, 4, 5, 6, 7, 9, 11, 21, 22).
+4. G against H: gains (reproduced in G, not in H) and losses (the reverse). The difference is
+   called clear only if the chance of that many gains or more in gains-plus-losses fair tosses is
+   1 in 20 or less. Otherwise the report says the two pages did not clearly help.
+5. Counts 1 and 2 again, separately for the statements he marks no partner and for the statements
+   he marks keeps or turns, so that an arm that answers one way for everything is seen for what
+   it is.
+6. The three-parts arm's NONE answers, counted on his no partner statements and on the rest.
+
+WHAT COULD BE LOOKED UP RATHER THAN JUDGED
+A word search of the 30, done now: none contains Doppler, horizon (only "horizontal", statement
+17), escape, heat, temperature, viscosity, molar, circuit, light, hertz, cycles per second,
+frequency, charge, electric, magnetic or radiation. So no statement names anything the ground
+rules list as having no partner.
+Statements that contain a word for a physical term the table pairs (mass, density, volume, time,
+acceleration, force, momentum, gravity, energy): 1, 2, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 29, 30.
+Statements that contain none of those words: 3, 4, 7, 11, 25, 26, 27, 28.
+Counts 1 and 2 for arm G will also be given for these two groups apart.
+
+WHAT THESE ARMS CANNOT SHOW
+They say nothing about the keeps-or-turns rule and nothing about the category-theory model. Five
+readers of one model, one set of 30. A match shows that the two pages were enough for these
+readers to land where the author did on these statements, and no more than that.
+
+NO FORECAST IS RECORDED.

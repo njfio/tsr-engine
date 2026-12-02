@@ -1,0 +1,397 @@
+{
+ "source": "Reader A's Book 3 verdicts placed on the director's things",
+ "note": "32 lines after placing and removing repeats; 2 lines dropped because both of the reader's things are one thing in the director's list.",
+ "things": [
+  {
+   "id": "A:incoming_causal_flow",
+   "label": "A:incoming_causal_flow"
+  },
+  {
+   "id": "A:large_gravity_well",
+   "label": "A:large_gravity_well"
+  },
+  {
+   "id": "A:outgoing_causal_flow",
+   "label": "A:outgoing_causal_flow"
+  },
+  {
+   "id": "A:proper_time_along_light_ray",
+   "label": "A:proper_time_along_light_ray"
+  },
+  {
+   "id": "A:small_gravity_well",
+   "label": "A:small_gravity_well"
+  },
+  {
+   "id": "acceleration",
+   "label": "acceleration"
+  },
+  {
+   "id": "binding",
+   "label": "binding"
+  },
+  {
+   "id": "clock",
+   "label": "clock"
+  },
+  {
+   "id": "cost_next",
+   "label": "cost_next"
+  },
+  {
+   "id": "energy",
+   "label": "energy"
+  },
+  {
+   "id": "force",
+   "label": "force"
+  },
+  {
+   "id": "gamma",
+   "label": "gamma"
+  },
+  {
+   "id": "interval",
+   "label": "interval"
+  },
+  {
+   "id": "length",
+   "label": "length"
+  },
+  {
+   "id": "light_speed",
+   "label": "light_speed"
+  },
+  {
+   "id": "mass",
+   "label": "mass"
+  },
+  {
+   "id": "medium",
+   "label": "medium"
+  },
+  {
+   "id": "momentum",
+   "label": "momentum"
+  },
+  {
+   "id": "moving_energy",
+   "label": "moving_energy"
+  },
+  {
+   "id": "no_shared_now",
+   "label": "no_shared_now"
+  },
+  {
+   "id": "observer",
+   "label": "observer"
+  },
+  {
+   "id": "past_future",
+   "label": "past_future"
+  },
+  {
+   "id": "space",
+   "label": "space"
+  },
+  {
+   "id": "speed",
+   "label": "speed"
+  },
+  {
+   "id": "time",
+   "label": "time"
+  }
+ ],
+ "relations": [
+  {
+   "n": "A1",
+   "a": "light_speed",
+   "b": "observer",
+   "verdict": "keeps",
+   "page": "01-one-speed-every-observer.md line 90",
+   "quote": "One `c` for everybody keeps its shape: one constant met the same way by every Movement, untouched by any entity's resistance.",
+   "basis": "stated"
+  },
+  {
+   "n": "A3",
+   "a": "speed",
+   "b": "light_speed",
+   "verdict": "turns",
+   "page": "01-one-speed-every-observer.md line 91",
+   "quote": "Unreachable `c` for anything with mass really is a ceiling built by resistance, so that one flips upside down.",
+   "basis": "stated"
+  },
+  {
+   "n": "A5",
+   "a": "speed",
+   "b": "cost_next",
+   "verdict": "turns",
+   "page": "02-the-limit-that-isnt-a-wall.md line 71",
+   "quote": "What flips first is the rising energy cost of pushing mass closer to `c`",
+   "basis": "stated"
+  },
+  {
+   "n": "A9",
+   "a": "cost_next",
+   "b": "gamma",
+   "verdict": "turns",
+   "page": "02-the-limit-that-isnt-a-wall.md line 71",
+   "quote": "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`).",
+   "basis": "stated"
+  },
+  {
+   "n": "A10",
+   "a": "cost_next",
+   "b": "mass",
+   "verdict": "turns",
+   "page": "02-the-limit-that-isnt-a-wall.md line 71",
+   "quote": "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`).",
+   "basis": "stated"
+  },
+  {
+   "n": "A11",
+   "a": "cost_next",
+   "b": "light_speed",
+   "verdict": "turns",
+   "page": "02-the-limit-that-isnt-a-wall.md line 71",
+   "quote": "What flips first is the rising energy cost of pushing mass closer to `c` (`E = γ m c²`, rising as `γ → ∞`).",
+   "basis": "stated"
+  },
+  {
+   "n": "A12",
+   "a": "space",
+   "b": "no_shared_now",
+   "verdict": "turns",
+   "page": "01-one-speed-every-observer.md line 115",
+   "quote": "Beside it sits the companion flip on simultaneity:",
+   "basis": "stated"
+  },
+  {
+   "n": "A14",
+   "a": "energy",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 7",
+   "quote": "mass and energy are two forms of one conserved quantity",
+   "basis": "stated"
+  },
+  {
+   "n": "A16",
+   "a": "energy",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 61",
+   "quote": "Here, `E = mc²` is an identity: two names for one conserved energy.",
+   "basis": "stated"
+  },
+  {
+   "n": "A18",
+   "a": "energy",
+   "b": "momentum",
+   "verdict": "keeps",
+   "page": "02-the-limit-that-isnt-a-wall.md line 73",
+   "quote": "The master equation (`E² = (mc²)² + (pc)²`) is an identity, so it keeps its shape once `mass` flips to `Movement`.",
+   "basis": "stated"
+  },
+  {
+   "n": "A20",
+   "a": "energy",
+   "b": "moving_energy",
+   "verdict": "keeps",
+   "page": "02-the-limit-that-isnt-a-wall.md line 97",
+   "quote": "Conscious energy has those same two parts.",
+   "basis": "implied"
+  },
+  {
+   "n": "A21",
+   "a": "force",
+   "b": "moving_energy",
+   "verdict": "keeps",
+   "page": "02-the-limit-that-isnt-a-wall.md line 97",
+   "quote": "Frequency and Appreciation are what build or change that shifting part, never `C² × M`.",
+   "basis": "implied"
+  },
+  {
+   "n": "A22",
+   "a": "force",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "07-the-word-that-doesnt-cross.md line 98",
+   "quote": "Force is mass times acceleration, so reflecting that formula puts Movement times Appreciation right where force sits.",
+   "basis": "implied"
+  },
+  {
+   "n": "A23",
+   "a": "force",
+   "b": "acceleration",
+   "verdict": "keeps",
+   "page": "07-the-word-that-doesnt-cross.md line 98",
+   "quote": "Force is mass times acceleration, so reflecting that formula puts Movement times Appreciation right where force sits.",
+   "basis": "implied"
+  },
+  {
+   "n": "A24",
+   "a": "momentum",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 108",
+   "quote": "Everyday momentum through space (`p = m × v`) reflects as what a Movement carries through its own continuum:",
+   "basis": "implied"
+  },
+  {
+   "n": "A25",
+   "a": "momentum",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 108",
+   "quote": "Everyday momentum through space (`p = m × v`) reflects as what a Movement carries through its own continuum:",
+   "basis": "implied"
+  },
+  {
+   "n": "A27",
+   "a": "momentum",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 105",
+   "quote": "Once (`M × C`): the reflection of `mc` from above, a resting body's momentum along the time direction.",
+   "basis": "implied"
+  },
+  {
+   "n": "A28",
+   "a": "speed",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 84",
+   "quote": "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "implied"
+  },
+  {
+   "n": "A29",
+   "a": "speed",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 84",
+   "quote": "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "implied"
+  },
+  {
+   "n": "A30",
+   "a": "space",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "A32",
+   "a": "interval",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "A33",
+   "a": "interval",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "A34",
+   "a": "interval",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "A35",
+   "a": "interval",
+   "b": "A:proper_time_along_light_ray",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 93",
+   "quote": "The zero gap is the invariant",
+   "basis": "implied"
+  },
+  {
+   "n": "A36",
+   "a": "clock",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 74",
+   "quote": "closer to `C` (lower physical resistance), *less* lived time and narrowed felt separation stand between wanting and the next visible step",
+   "basis": "implied"
+  },
+  {
+   "n": "A38",
+   "a": "length",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 103",
+   "quote": "As alignment deepens and physical resistance eases, the felt separation between what is wanted and its showing up in your life narrows.",
+   "basis": "implied"
+  },
+  {
+   "n": "A39",
+   "a": "clock",
+   "b": "length",
+   "verdict": "keeps",
+   "page": "15-notes.md line 68",
+   "quote": "Expansion Dilation and Vibrational Contraction as two ends of one Vibration-Expansion continuum",
+   "basis": "implied"
+  },
+  {
+   "n": "A40",
+   "a": "gamma",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 84",
+   "quote": "`γ` by itself never flips.",
+   "basis": "stated"
+  },
+  {
+   "n": "A41",
+   "a": "A:incoming_causal_flow",
+   "b": "A:outgoing_causal_flow",
+   "verdict": "keeps",
+   "page": "05-the-cone-of-the-possible.md line 75",
+   "quote": "the crossing at `E` keeps the organization of incoming and outgoing flows while dropping every spatial wall, every unreachable elsewhere, and every step-by-step sequence.",
+   "basis": "stated"
+  },
+  {
+   "n": "A43",
+   "a": "binding",
+   "b": "past_future",
+   "verdict": "turns",
+   "page": "05-the-cone-of-the-possible.md line 62",
+   "quote": "Where strength sits flips too. Instead of the Past binding hardest, what binds hardest is the Future.",
+   "basis": "stated"
+  },
+  {
+   "n": "A45",
+   "a": "medium",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "06-slow-light-same-c.md line 59",
+   "quote": "Inside that glass pane, `c` itself never changes. Matter can't touch it.",
+   "basis": "implied"
+  },
+  {
+   "n": "A48",
+   "a": "A:small_gravity_well",
+   "b": "A:large_gravity_well",
+   "verdict": "keeps",
+   "page": "09-the-horizon.md line 95",
+   "quote": "Attraction holds both sides of the mirror together across nested scales.",
+   "basis": "implied"
+  }
+ ],
+ "formulas": []
+}

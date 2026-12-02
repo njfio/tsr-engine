@@ -1,0 +1,311 @@
+{
+ "things": [
+  {
+   "id": "mass",
+   "label": "mass, resistance to a change in motion [Nonphysical Movement]"
+  },
+  {
+   "id": "density",
+   "label": "density [Desire]"
+  },
+  {
+   "id": "volume",
+   "label": "volume [Vibrance]"
+  },
+  {
+   "id": "force",
+   "label": "force [Frequency]"
+  },
+  {
+   "id": "acceleration",
+   "label": "acceleration [Appreciation]"
+  },
+  {
+   "id": "energy",
+   "label": "energy [conscious energy]"
+  },
+  {
+   "id": "speed_of_light",
+   "label": "speed of light c [the Current of Consciousness]"
+  },
+  {
+   "id": "space",
+   "label": "space [Vibration]"
+  },
+  {
+   "id": "time",
+   "label": "time [Expansion]"
+  },
+  {
+   "id": "velocity",
+   "label": "velocity, space over time [Vibration over Expansion]"
+  },
+  {
+   "id": "speed_nearness_to_c",
+   "label": "how near a speed is to the speed of light, as it sets dilation and contraction [nearness to the Current]"
+  },
+  {
+   "id": "time_dilation",
+   "label": "time dilation [Expansion Dilation]"
+  },
+  {
+   "id": "length_contraction",
+   "label": "length contraction [Vibrational Contraction]"
+  },
+  {
+   "id": "speed_of_mass",
+   "label": "speed of a mass as it goes faster [closeness to the Current]"
+  },
+  {
+   "id": "pushing_cost",
+   "label": "energy cost of the next bit of speed for a mass [each next step of alignment gets easier]"
+  },
+  {
+   "id": "reachable_limit_for_mass",
+   "label": "light-speed limit that nothing with mass can reach [nothing a Movement expands into falls short of the Current]"
+  },
+  {
+   "id": "friction_loss",
+   "label": "motion lost when two bodies meet through friction [Movements meeting build each other up, resonance]"
+  },
+  {
+   "id": "two_body_motion",
+   "label": "motion of two bodies that meet [two Movements meeting]"
+  },
+  {
+   "id": "simultaneity",
+   "label": "whether two events happen at once for two observers [every Movement shares the Current]"
+  },
+  {
+   "id": "event_distance",
+   "label": "distance between two events [none on nonphysical side]"
+  },
+  {
+   "id": "dark_fringe_energy",
+   "label": "energy missing from the dark fringe in interference [nothing lost]"
+  },
+  {
+   "id": "bright_fringe_energy",
+   "label": "energy in the bright fringe beside it [nothing lost]"
+  },
+  {
+   "id": "action",
+   "label": "action in Newton's third law [Out Through]"
+  },
+  {
+   "id": "reaction",
+   "label": "equal and opposite reaction [In From]"
+  }
+ ],
+ "relations": [
+  {
+   "a": "mass",
+   "b": "density",
+   "verdict": "keeps",
+   "page": 20,
+   "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it",
+   "basis": "stated"
+  },
+  {
+   "a": "mass",
+   "b": "volume",
+   "verdict": "keeps",
+   "page": 20,
+   "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it",
+   "basis": "stated"
+  },
+  {
+   "a": "force",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": 20,
+   "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it",
+   "basis": "stated"
+  },
+  {
+   "a": "force",
+   "b": "acceleration",
+   "verdict": "keeps",
+   "page": 20,
+   "quote": "the way mass is density times volume and force is mass times acceleration, there's nothing to turn around, even with mass in it",
+   "basis": "stated"
+  },
+  {
+   "a": "mass",
+   "b": "energy",
+   "verdict": "keeps",
+   "page": 116,
+   "quote": "number seven, mass and energy as two forms of one thing, keeps its shape",
+   "basis": "stated"
+  },
+  {
+   "a": "energy",
+   "b": "speed_of_light",
+   "verdict": "keeps",
+   "page": 120,
+   "quote": "The Current squared times Movement equals energy.",
+   "basis": "implied"
+  },
+  {
+   "a": "space",
+   "b": "time",
+   "verdict": "keeps",
+   "page": 121,
+   "quote": "Space and time are one continuum. Reflected: Vibration and Expansion are one continuum.",
+   "basis": "implied"
+  },
+  {
+   "a": "velocity",
+   "b": "space",
+   "verdict": "keeps",
+   "page": 22,
+   "quote": "Velocity, space over time, reflects as Vibration over Expansion.",
+   "basis": "implied"
+  },
+  {
+   "a": "velocity",
+   "b": "time",
+   "verdict": "keeps",
+   "page": 22,
+   "quote": "Velocity, space over time, reflects as Vibration over Expansion.",
+   "basis": "implied"
+  },
+  {
+   "a": "time_dilation",
+   "b": "speed_nearness_to_c",
+   "verdict": "keeps",
+   "page": 115,
+   "quote": "dilation reads off the nearness, not off the mass, which is why the row doesn't flip",
+   "basis": "stated"
+  },
+  {
+   "a": "length_contraction",
+   "b": "speed_nearness_to_c",
+   "verdict": "keeps",
+   "page": 116,
+   "quote": "Time dilation and length contraction ... They're the same for every mass, so there's no resistance in them to flip, and they keep their shape",
+   "basis": "stated"
+  },
+  {
+   "a": "time_dilation",
+   "b": "length_contraction",
+   "verdict": "keeps",
+   "page": 115,
+   "quote": "Expansion Dilation and Vibrational Contraction are that one relationship, seen from its two ends ... They keep their shape across the mirror",
+   "basis": "stated"
+  },
+  {
+   "a": "speed_of_mass",
+   "b": "pushing_cost",
+   "verdict": "turns",
+   "page": 116,
+   "quote": "physically, each next bit of speed gets harder; nonphysically, each next bit of alignment gets easier",
+   "basis": "stated"
+  },
+  {
+   "a": "mass",
+   "b": "reachable_limit_for_mass",
+   "verdict": "turns",
+   "page": 120,
+   "quote": "Reflected, and inverted, because mass is in it",
+   "basis": "stated"
+  },
+  {
+   "a": "friction_loss",
+   "b": "two_body_motion",
+   "verdict": "turns",
+   "page": 117,
+   "quote": "It depends on resistance, so it turns around: two Movements meeting don't lose to each other, they build each other up.",
+   "basis": "stated"
+  },
+  {
+   "a": "simultaneity",
+   "b": "event_distance",
+   "verdict": "turns",
+   "page": 119,
+   "quote": "Distance is what resistance makes, and there is none on the nonphysical side, so the relationship turns over",
+   "basis": "stated"
+  },
+  {
+   "a": "dark_fringe_energy",
+   "b": "bright_fringe_energy",
+   "verdict": "keeps",
+   "page": 118,
+   "quote": "Conservation is an identity, so it keeps its shape",
+   "basis": "stated"
+  },
+  {
+   "a": "action",
+   "b": "reaction",
+   "verdict": "keeps",
+   "page": 119,
+   "quote": "An identity too, so it keeps its shape: every action has an equal and opposite reaction",
+   "basis": "stated"
+  }
+ ],
+ "formulas": [
+  {
+   "result": "mass",
+   "factors": [
+    "density",
+    "volume"
+   ],
+   "verdict": "keeps",
+   "page": 20
+  },
+  {
+   "result": "force",
+   "factors": [
+    "mass",
+    "acceleration"
+   ],
+   "verdict": "keeps",
+   "page": 20
+  },
+  {
+   "result": "energy",
+   "factors": [
+    "speed_of_light",
+    "mass"
+   ],
+   "verdict": "keeps",
+   "page": 120
+  },
+  {
+   "result": "velocity",
+   "factors": [
+    "space",
+    "time"
+   ],
+   "verdict": "keeps",
+   "page": 22
+  }
+ ],
+ "unsure": [
+  {
+   "page": 117,
+   "quote": "So if seven keeps its shape, gravity does too.",
+   "why": "Conditional; author calls gravity's verdict his own open call (some AI runs turned it over). Which two things it relates (gravity and energy?) is not set."
+  },
+  {
+   "page": 118,
+   "quote": "Pressure ... can only exist where the two sides touch",
+   "why": "Pressure and Boyle's law are mapped but no keeps/turns verdict is given."
+  },
+  {
+   "page": 118,
+   "quote": "What two vibrations do there isn't cancel, and it isn't add either. It's culminate",
+   "why": "Wave cancellation at a point depends on distance and flips to culminate, but no pair of things or verdict word is given."
+  },
+  {
+   "page": 121,
+   "quote": "Gravity reflects as Attraction, Vortexes and Convergence",
+   "why": "Gravity well and lensing reflections are stated without a keeps or turns verdict."
+  },
+  {
+   "page": 119,
+   "quote": "The speed of light is the same for everyone. Reflected: the Current is the common reference for every entity",
+   "why": "No verdict given for the constancy of light speed itself; only simultaneity is flagged as a flip."
+  }
+ ]
+}

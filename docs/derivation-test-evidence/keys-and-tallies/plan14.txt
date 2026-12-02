@@ -1,0 +1,144 @@
+BLIND ROUND 14: 34 FRESH STATEMENTS, THE MODEL SORTING RELATIONSHIPS, NO ANSWER KEY
+Written 2026-12-01, after the statements and the sheets exist and before any reader has seen a round 14 sheet.
+Nothing here is changed after the readers run.
+
+WHY THIS ROUND
+Round 13 found that the model's law "one side for each quantity" asks for more than the printed rule says.
+The owner said: "yes run one more round with the model corrected". The corrected model is in law14.txt
+(sha256 b182f4e281f3e173a514ee0448f27748037b9d60f2600a60971fbb49d1d957ed), frozen before any statement existed.
+It sorts relationships, as Book 1 p. 20 does, and has three laws: chains, triangles, and the printed rule read
+on one relationship. There is no author key and nothing is asked of the owner.
+
+THE STATEMENTS
+The 34 statements in the checker's file data/chain14/statements.json (tsr-engine, local commit 474d758,
+sha256 98a07f2980505863b8d67704e04af148fac3e97e610d180938d5b2675926bcf1), ids c14-01 to c14-34, written by a
+writer who had neither the book nor the rule. On the sheets they are numbered 1 to 34, number n being c14-n.
+Their physics-only marks (two quantities, mass or separation or other, direct or inverse, definition or law of
+nature, triangles, chains) are in data/chain14/blind.json (commit 11cca63, sha256 8b678a7e…), from a second
+reader who had neither the book nor the rule. The checker is at commit 09ea05a. Its printout with no answers
+given has sha256 f0734919e3b93be5dbc71556f6b6670b3f475924243fa4f23c29741387d3028b.
+
+ 9 triangles (three statements reading one three-quantity relation pair by pair):
+   from definitions:  1,2,3 force, mass, acceleration   4,5,6 energy of motion   7,8,9 density
+                      10,11,12 steady speed             13,14,15 work
+   from laws:         16,17,18 gravitation              19,20,21 orbit period    22,23,24 orbit speed
+                      25,26,27 field strength
+ 6 chains (two statements sharing a quantity, and the statement that follows from them):
+   19,22 -> 29    25,23 -> 30    17,19 -> 31    7,3 -> 33    1,13 -> 34    10,5 -> 32
+ The model's sort (Law 3), as the checker prints it:
+   KEEPS  1 to 15 (definitions), 29 to 34 (no mass or separation among the two quantities, or chain-derived)
+   TURNS  16, 17, 19, 20, 22, 23, 25, 26 (law of nature, one of the two quantities a mass or a separation)
+   KEEPS  18, 21, 24, 27 (law of nature, mass against separation). These four are the PULL statements:
+          the rule read on the statement alone says TURNS, the model says KEEPS.
+   NONE   28 (rest energy and mass). See KNOWN BEFORE THE RUN.
+
+THE READERS
+Three groups of five, 15 readers, each a fresh Sonnet run that reads one sheet and nothing else, with the same
+briefing as rounds 12 and 13.
+  N  no rule. The round 12 no-rule sheet, word for word, with only the statements block replaced.
+  R  the rule paragraph (Book 1 p. 20). The round 12 rule sheet, word for word, same replacement.
+  T  the rule paragraph plus the six passages on the three parts. The round 12 three-parts sheet, same replacement.
+Statement order is shuffled per reader with seed 20261201 + reader number, the same order across the three groups.
+Sheets built by program before this plan was closed. sha256 of the five sheets of each group joined:
+  blind14n c15731327fd52520feddca4d07c8419ffea6ee08b2bc3bce6b56ca85e2501dab
+  blind14r e29e6d8e72dfb6ceba2e9cccba9d6da10736322f8db5ca32fefc7450976dd849
+  blind14t 8184b9d53bb649f294d3c37224ced25f4ac6f8c2776d6fa789f490b2a69dfbe3
+N is the control for R and T. No count from R or T is reported without the count from N beside it.
+
+WHAT IS COUNTED
+A. Statement by statement
+ A1. Each group's split on each statement. "Settled" means at least 4 of 5 give the same answer.
+ A2. R against N, T against N, T against R: settled the same in both, settled opposite, settled in one and open
+     in the other (gains, losses), open in both. A gain or loss count is "clear" only when the chance of that
+     many or more out of gains plus losses by coin is 0.05 or less.
+ A3. Pairs of readers agreeing, per group, beside 1,000 shuffles of each reader's own answers (seed 20261201).
+ A4. Each group's settled answers against the five fixed patterns of the law file, counted as settled
+     statements that differ, with open statements shown beside:
+       keeps for everything; turns for everything; direct keeps and inverse turns;
+       the rule read on each statement alone; the model's own sort.
+     The last two differ from each other only on the four pull statements and on 28.
+ A5. Group T: the first-step answer (RESISTANCE, IDENTITY, ENERGY, NONE) beside the verdict.
+ A6. Each triangle, each reader: how many of its three sides the reader turned (none, one, two, three), and which.
+ A7. Statement 28: each group's split, beside what Book 1 prints (keeps, pp. 117 and 169). No model sort.
+
+B. Through the checker (tsr-canon chain --answers), one answer file per reader, one per group's settled
+   answers (open statements marked none), all 18 files in one run:
+ B1. Law 1: chains that hold, of 6. Chains whose two premises the file turned, and how many of those hold.
+     For each such chain, whether the reader kept the conclusion (two turns cancel) or turned it (a turn sticks).
+ B2. Law 2: triangles with none or two sides turned, of 9. Worked out again by my own program and split into
+     the 5 definition triangles and the 4 law triangles, and into "none turned" and "two turned".
+ B3. Law 3: answers that match the model's sort, of the 33 it sorts; and of the 4 pull statements.
+ B4. Each of B1 to B3 beside the checker's 1,000 shuffles of that file's own answers, its five fixed patterns,
+     and its exact shares.
+ B5. Group means of the five readers, R against N, T against N, T against R, on four figures only:
+     triangles passing of 9; law triangles with exactly two sides turned, of 4; Law 3 matches of 33;
+     pull statements kept, of 4. A difference is "clear" only if, among all 252 ways of dealing the ten readers
+     into two fives, 12 or fewer give a difference at least as large either way.
+ B6. The checker's "one side for each quantity" lines are copied into the tally labelled as not a law of this
+     model. They enter no outcome below.
+ The tally is made by program and worked out a second way against the checker's own printout.
+
+KNOWN BEFORE THE RUN, SO IT CANNOT BE CLAIMED AFTERWARDS
+ - The fixed patterns through the three laws, from the checker's printout with no answers:
+     keeps for everything            chains 6 of 6 (0 with both premises turned)   triangles 9 of 9   sort 25   pulls 4 of 4
+     turns for everything            chains 0 of 6                                 triangles 0 of 9   sort 8    pulls 0 of 4
+     direct keeps, inverse turns     chains 6 of 6 (0 with both premises turned)   triangles 0 of 9   sort 22   pulls 4 of 4
+     the rule read alone             chains 6 of 6 (3 of 3 both turned)            triangles 5 of 9   sort 29   pulls 0 of 4
+     the model's own sort            chains 6 of 6 (3 of 3 both turned)            triangles 9 of 9   sort 33   pulls 4 of 4
+ - Keeps for everything passes Laws 1 and 2 by construction. A triangle a reader keeps on all three sides passes
+   Law 2 and says nothing. Only a triangle with at least one side turned can show anything.
+ - Law 1 cannot tell the model from the rule read alone on this set. The three chains whose premises both turn
+   end in statements 29, 30, 31, which name no mass and no separation, so the rule read alone keeps them too.
+   A reader who keeps them shows only that a turn did not stick through the chain.
+ - What can tell the model from the rule read alone is the four pull statements and nothing else. In each law
+   triangle the rule read alone turns all three sides. Three turned sides of one relation cannot all hold
+   together: the three pairwise readings of one three-quantity relation always multiply to the same sign, each
+   turn flips it, so the number of turns has to be none or two. That is Law 2.
+ - Clause (iii) of Law 3, which keeps a law statement between a mass and a separation, is mine, drawn from
+   Law 2. Book 1 p. 20 does not print it. A reader who keeps a pull statement has not been shown to be right.
+ - Statement 28 (more mass, more rest energy): the law file keeps it by the clause that follows Book 1
+   (pp. 117, 169) and turns it by the clause for a law of nature with a mass in it, because the blind marker
+   called it a law of nature. The law file gave neither clause priority. So the model claims no sort on 28,
+   it is not a pull, and it cannot count as a match. Its answers are reported under A7 only.
+ - Force, mass, acceleration: the writer called it a definition, the marker a law. The model treats it as a
+   definition because Book 1 p. 20 names it. Statement 2 is the same relationship, in new words, as round 13's
+   statement 22, where the rule group split 3 to 2 and the three-parts group turned it 5 to 0. A reader who
+   turns statement 2 and keeps 1 and 3 fails Law 2 at that triangle.
+ - The older "fewest answers to change" figure is not computed for this set (24 quantities).
+ - The definition-or-law marks are one blind reader's judgement. The writer disagreed on five statements.
+
+WHAT EACH OUTCOME WILL BE TAKEN TO MEAN (fixed now)
+ 1. R's settled answers and N's are the same on all but three or fewer statements:
+    "On this set a stranger answers the same with or without the rule. The set did not show the rule doing work."
+ 2. A rule group's settled answers differ from keeps for everything, from turns for everything, or from direct
+    keeps and inverse turns on three or fewer settled statements:
+    the report's first line says the round cannot tell the rule from that pattern.
+ 3. The pull statements, group by group, each law triangle taken on the group's settled answers:
+    a. pull KEEPS and both other sides TURN, in at least three of the four law triangles:
+       "With the printed rule, strangers turn two sides of each gravitation relation and keep the third. Their
+       reflected side agrees with itself there, and it matches the corrected model where reading the statement
+       alone would say turns." Reported beside the same count for N.
+    b. all three sides TURN, in at least three of the four:
+       "Read one statement at a time, the rule paragraph leads strangers to three turned readings of one
+       relation, which cannot all hold together. The count cannot tell whether the readers misapplied the
+       paragraph or the paragraph is silent on a statement that sets mass against separation."
+    c. anything else (open, mixed, one side turned, or all three kept): "The pull statements did not settle
+       either way", with the patterns as found and the readers' reasons.
+ 4. Chains whose two premises a reader turned: conclusion kept in all of them, across a group's five readers:
+    "Two turns cancelled for these readers, as Law 1 says"; subject to the third line of KNOWN BEFORE THE RUN.
+    Conclusion turned: "at that chain the reader's reflected side contradicts itself", listed with the reason.
+ 5. Definition triangles with exactly one side turned by at least four of a group's five readers:
+    "With the rule as printed, strangers turn one reading of a definition and keep the other two, which cannot
+    hold together." Listed with the readers' reasons. The count cannot tell whether the rule's words pull two
+    ways there or the readers misapplied them.
+ 6. T against R is read the same way, as whether the three parts add anything to the rule paragraph.
+ Outcomes can mix; each is reported for the statements, triangles or files it applies to.
+
+WHAT THIS ROUND CANNOT SHOW
+ - That any answer is right. There is no key.
+ - Five readers in a group are five runs of one model and are close to copies of each other.
+ - Anything beyond 34 statements of school mechanics and Newtonian gravitation. Nothing here reaches quantum
+   mechanics, gravity as curved space-time, or the middle column beyond the first-step word.
+ - Whether the reflected side is one relation among three reflected quantities, which Law 2 takes for granted.
+
+NO FORECAST IS RECORDED.

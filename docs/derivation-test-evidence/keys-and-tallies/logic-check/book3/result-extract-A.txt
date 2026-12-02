@@ -1,0 +1,143 @@
+##### READER A, AS WRITTEN #####
+file: book3/extract-A.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 49 (36 keeps, 13 turns)
+separate groups: 5   independent loops: 25
+RESULT: CONTRADICTION (8 loop(s) with an odd number of turns)
+  odd loop closed by: massive_body_speed - energy_cost_of_speed [turns]
+      with: massive_body_speed - light_speed_c [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: massive_body_speed - energy_cost_of_speed [turns]
+      with: massive_body_speed - light_speed_c [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: massive_body_speed - energy_cost_of_speed [turns]
+      with: massive_body_speed - light_speed_c [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: massive_body_speed - energy_cost_of_speed [turns]
+      with: massive_body_speed - light_speed_c [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: energy_cost_of_speed - lorentz_factor_gamma [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+      with: lorentz_factor_gamma - massive_body_speed [keeps]
+      with: massive_body_speed - light_speed_c [turns]
+  odd loop closed by: momentum_through_space - rest_mass [keeps]
+      with: momentum_through_space - massive_body_speed [keeps]
+      with: massive_body_speed - light_speed_c [turns]
+      with: energy_cost_of_speed - rest_mass [turns]
+      with: energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: spacetime_interval - space_distance [keeps]
+      with: spacetime_interval - light_speed_c [keeps]
+      with: massive_body_speed - space_distance [keeps]
+      with: massive_body_speed - light_speed_c [turns]
+  odd loop closed by: spacetime_interval - time_elapsed [keeps]
+      with: spacetime_interval - light_speed_c [keeps]
+      with: massive_body_speed - time_elapsed [keeps]
+      with: massive_body_speed - light_speed_c [turns]
+leave-one-out: 46 of 49 verdicts sit in a loop, so the others fix what they must be;
+               46 of those 46 come out as given.
+               3 verdicts sit in no loop, so this check cannot test them:
+      total_energy - momentum_term_pc [keeps]
+      force - acceleration [keeps]
+      spacetime_interval - proper_time_along_light_ray [keeps]
+
+##### READER A, ONE LINE PER PAIR #####
+file: book3/extract-A-onepair.json
+
+=== AS GIVEN ===
+things in use: 29   verdicts: 34 (27 keeps, 7 turns)
+separate groups: 5   independent loops: 10
+RESULT: CONTRADICTION (5 loop(s) with an odd number of turns)
+  odd loop closed by: RA5 massive_body_speed - energy_cost_of_speed [turns]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: RA11 energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: RA9 energy_cost_of_speed - lorentz_factor_gamma [turns]
+      with: RA11 energy_cost_of_speed - light_speed_c [turns]
+      with: RA40 lorentz_factor_gamma - massive_body_speed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+  odd loop closed by: RA24 momentum_through_space - rest_mass [keeps]
+      with: RA25 momentum_through_space - massive_body_speed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: RA10 energy_cost_of_speed - rest_mass [turns]
+      with: RA11 energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: RA32 spacetime_interval - space_distance [keeps]
+      with: RA34 spacetime_interval - light_speed_c [keeps]
+      with: RA28 massive_body_speed - space_distance [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+  odd loop closed by: RA33 spacetime_interval - time_elapsed [keeps]
+      with: RA34 spacetime_interval - light_speed_c [keeps]
+      with: RA29 massive_body_speed - time_elapsed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+leave-one-out: 25 of 34 verdicts sit in a loop, so the others fix what they must be;
+               24 of those 25 come out as given.
+  the others require keeps for: RA3 massive_body_speed - light_speed_c [turns]
+               9 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA18 total_energy - momentum_term_pc [keeps]
+      RA23 force - acceleration [keeps]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (7 verdicts added) ===
+things in use: 29   verdicts: 41 (34 keeps, 7 turns)
+separate groups: 5   independent loops: 17
+RESULT: CONTRADICTION (6 loop(s) with an odd number of turns)
+  odd loop closed by: RA5 massive_body_speed - energy_cost_of_speed [turns]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: RA11 energy_cost_of_speed - light_speed_c [turns]
+  odd loop closed by: RA9 energy_cost_of_speed - lorentz_factor_gamma [turns]
+      with: RA11 energy_cost_of_speed - light_speed_c [turns]
+      with: RA40 lorentz_factor_gamma - massive_body_speed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+  odd loop closed by: RA24 momentum_through_space - rest_mass [keeps]
+      with: RA25 momentum_through_space - massive_body_speed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: rest_mass - light_speed_c [keeps]
+  odd loop closed by: RA28 massive_body_speed - space_distance [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: space_distance - light_speed_c [keeps]
+  odd loop closed by: RA29 massive_body_speed - time_elapsed [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+      with: time_elapsed - light_speed_c [keeps]
+  odd loop closed by: rest_mass - massive_body_speed [keeps]
+      with: rest_mass - light_speed_c [keeps]
+      with: RA3 massive_body_speed - light_speed_c [turns]
+leave-one-out: 34 of 41 verdicts sit in a loop, so the others fix what they must be;
+               33 of those 34 come out as given.
+  the others require keeps for: RA3 massive_body_speed - light_speed_c [turns]
+               7 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed_c - observer_motion [keeps]
+      RA12 spatial_distance_dx - simultaneity_disagreement [turns]
+      RA35 spacetime_interval - proper_time_along_light_ray [keeps]
+      RA41 incoming_causal_flow - outgoing_causal_flow [keeps]
+      RA43 binding_strength - hardened_past [turns]
+      RA45 matter_resistance_in_medium - light_speed_c [keeps]
+      RA48 small_gravity_well - large_gravity_well [keeps]
+
+##### READER A'S VERDICTS ON THE DIRECTOR'S THINGS #####
+file: book3/extract-A-on-director-things.json
+
+=== AS GIVEN ===
+things in use: 25   verdicts: 32 (25 keeps, 7 turns)
+separate groups: 4   independent loops: 11
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: RA3 speed - light_speed [turns]
+      with: RA28 speed - space [keeps]
+      with: RA32 interval - space [keeps]
+      with: RA34 interval - light_speed [keeps]
+leave-one-out: 24 of 32 verdicts sit in a loop, so the others fix what they must be;
+               23 of those 24 come out as given.
+  the others require keeps for: RA3 speed - light_speed [turns]
+               8 verdicts sit in no loop, so this check cannot test them:
+      RA1 light_speed - observer [keeps]
+      RA12 space - no_shared_now [turns]
+      RA23 force - acceleration [keeps]
+      RA35 interval - A:proper_time_along_light_ray [keeps]
+      RA41 A:incoming_causal_flow - A:outgoing_causal_flow [keeps]
+      RA43 binding - past_future [turns]
+      RA45 medium - light_speed [keeps]
+      RA48 A:small_gravity_well - A:large_gravity_well [keeps]

@@ -205,7 +205,7 @@ I expected the energy wording to carry gravity on 10B and it carried it for no o
 
 ## Raw answers and evidence
 
-All in `/Users/njf/Library/Application Support/orca/chat-scratch/9dc102e44ca08be988f198a34a2bae58/blind-evidence/`:
+All in `docs/derivation-test-evidence/`:
 
 - `keys-and-tallies/key10.txt`: the key, predictions and limits as written before the run
 - `keys-and-tallies/raw-10.md`: all 270 answer lines, by sheet and reader

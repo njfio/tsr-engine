@@ -1,0 +1,104 @@
+file: book3/merged-book1-book3-director.json
+
+=== AS GIVEN ===
+things in use: 39   verdicts: 54 (46 keeps, 8 turns)
+separate groups: 6   independent loops: 21
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, energy_after, gamma, clock, length, acceleration, force, density, volume, lensing, pressure
+           mark B = no_shared_now, dispersal, cancellation, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+  group 5: mark A = contact
+           mark B = loss
+  group 6: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 41 of 54 verdicts sit in a loop, so the others fix what they must be;
+               41 of those 41 come out as given.
+               13 verdicts sit in no loop, so this check cannot test them:
+      R3.3 no_shared_now - space [turns]
+      R3.34 light_speed - em_field [keeps]
+      R3.35 light_speed - medium [keeps]
+      R3.36 flows - present_point [keeps]
+      R3.37 binding - past_future [turns]
+      R3.38 dispersal - space [turns]
+      R3.39 one_way - time [keeps]
+      R3.40 far_action - local_outcome [keeps]
+      R1.25 loss - contact [turns]
+      R1.26 cancellation - space [turns]
+      R1.27 energy - energy_after [keeps]
+      R1.28 action - reaction [keeps]
+      R1.29 pressure - volume [keeps]
+single-change test: reversing any one verdict breaks consistency in 41 of 54 cases.
+file: book3/merged-book1-book3-director.json
+
+=== AS GIVEN ===
+things in use: 39   verdicts: 54 (46 keeps, 8 turns)
+separate groups: 6   independent loops: 21
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, energy_after, gamma, clock, length, acceleration, force, density, volume, lensing, pressure
+           mark B = no_shared_now, dispersal, cancellation, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+  group 5: mark A = contact
+           mark B = loss
+  group 6: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 41 of 54 verdicts sit in a loop, so the others fix what they must be;
+               41 of those 41 come out as given.
+               13 verdicts sit in no loop, so this check cannot test them:
+      R3.3 no_shared_now - space [turns]
+      R3.34 light_speed - em_field [keeps]
+      R3.35 light_speed - medium [keeps]
+      R3.36 flows - present_point [keeps]
+      R3.37 binding - past_future [turns]
+      R3.38 dispersal - space [turns]
+      R3.39 one_way - time [keeps]
+      R3.40 far_action - local_outcome [keeps]
+      R1.25 loss - contact [turns]
+      R1.26 cancellation - space [turns]
+      R1.27 energy - energy_after [keeps]
+      R1.28 action - reaction [keeps]
+      R1.29 pressure - volume [keeps]
+single-change test: reversing any one verdict breaks consistency in 41 of 54 cases.
+
+=== LEAVING OUT basis = ["Book 1: reader's inference", "Book 3: reader's inference"] ===
+things in use: 38   verdicts: 52 (45 keeps, 7 turns)
+separate groups: 6   independent loops: 20
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = light_speed, observer, space, time, energy, momentum, interval, em_field, medium, speed, one_way, mass, moving_energy, gravity, energy_after, gamma, clock, length, acceleration, force, density, volume, lensing, pressure
+           mark B = no_shared_now, dispersal, cost_next, held_short
+  group 2: mark A = flows, present_point
+           mark B = (none)
+  group 3: mark A = binding
+           mark B = past_future
+  group 4: mark A = far_action, local_outcome
+           mark B = (none)
+  group 5: mark A = contact
+           mark B = loss
+  group 7: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 39 of 52 verdicts sit in a loop, so the others fix what they must be;
+               39 of those 39 come out as given.
+               13 verdicts sit in no loop, so this check cannot test them:
+      R3.2 held_short - mass [turns]
+      R3.3 no_shared_now - space [turns]
+      R3.34 light_speed - em_field [keeps]
+      R3.35 light_speed - medium [keeps]
+      R3.36 flows - present_point [keeps]
+      R3.37 binding - past_future [turns]
+      R3.38 dispersal - space [turns]
+      R3.39 one_way - time [keeps]
+      R3.40 far_action - local_outcome [keeps]
+      R1.25 loss - contact [turns]
+      R1.27 energy - energy_after [keeps]
+      R1.28 action - reaction [keeps]
+      R1.29 pressure - volume [keeps]
+single-change test: reversing any one verdict breaks consistency in 39 of 52 cases.

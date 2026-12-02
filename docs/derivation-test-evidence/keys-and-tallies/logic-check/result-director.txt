@@ -1,0 +1,140 @@
+file: docs/derivation-test-evidence/keys-and-tallies/logic-check/printed-verdicts-director.json
+
+=== AS GIVEN ===
+things in use: 25   verdicts: 31 (25 keeps, 6 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, acceleration, energy, gravity, lensing, momentum, pressure, speed, light_speed, energy_after, space, time, clock, length
+           mark B = cost_next, held_short, no_shared_now, cancellation
+  group 2: mark A = contact
+           mark B = loss
+  group 3: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 25 of 31 verdicts sit in a loop, so the others fix what they must be;
+               25 of those 25 come out as given.
+               6 verdicts sit in no loop, so this check cannot test them:
+      R24 no_shared_now - space [turns]
+      R25 loss - contact [turns]
+      R26 cancellation - space [turns]
+      R27 energy - energy_after [keeps]
+      R28 action - reaction [keeps]
+      R29 pressure - volume [keeps]
+single-change test: reversing any one verdict breaks consistency in 25 of 31 cases.
+
+=== LEAVING OUT basis = ["reader's inference"] ===
+things in use: 24   verdicts: 29 (24 keeps, 5 turns)
+separate groups: 3   independent loops: 8
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, acceleration, energy, gravity, lensing, momentum, pressure, speed, light_speed, energy_after, space, time, clock, length
+           mark B = cost_next, held_short, no_shared_now
+  group 2: mark A = contact
+           mark B = loss
+  group 4: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 23 of 29 verdicts sit in a loop, so the others fix what they must be;
+               23 of those 23 come out as given.
+               6 verdicts sit in no loop, so this check cannot test them:
+      R18 held_short - mass [turns]
+      R24 no_shared_now - space [turns]
+      R25 loss - contact [turns]
+      R27 energy - energy_after [keeps]
+      R28 action - reaction [keeps]
+      R29 pressure - volume [keeps]
+single-change test: reversing any one verdict breaks consistency in 23 of 29 cases.
+
+
+########## WHAT-IF VARIANTS (each changes the printed reading in one named way) ##########
+
+=== A  the cost in row eight counted as energy itself (not 'each next bit') ===
+things in use: 24   verdicts: 31 (25 keeps, 6 turns)
+separate groups: 3   independent loops: 10
+RESULT: CONTRADICTION (3 loop(s) with an odd number of turns)
+  odd loop closed by: R16 energy - speed [turns]
+      with: R14 energy - mass [keeps]
+      with: R10 acceleration - speed [keeps]
+      with: R6 mass - acceleration [keeps]
+  odd loop closed by: R17 energy - mass [turns]
+      with: R14 energy - mass [keeps]
+  odd loop closed by: R19 held_short - energy [keeps]
+      with: R18 held_short - mass [turns]
+      with: R14 energy - mass [keeps]
+
+=== B1 gravity turned against mass, everything else as printed ===
+things in use: 25   verdicts: 31 (24 keeps, 7 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
+  odd loop closed by: R20 gravity - energy [keeps]
+      with: R21 gravity - mass [turns]
+      with: R14 energy - mass [keeps]
+  odd loop closed by: R22 lensing - gravity [keeps]
+      with: R23 lensing - mass [keeps]
+      with: R21 gravity - mass [turns]
+
+=== B2 two-sided reading: gravity turned against mass and against energy, lensing turned against mass ===
+things in use: 25   verdicts: 31 (22 keeps, 9 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONSISTENT (every loop has an even number of turns)
+
+=== C  round 14 readers' pattern: all three readings of one gravitation law turned ===
+things in use: 27   verdicts: 34 (25 keeps, 9 turns)
+separate groups: 3   independent loops: 10
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: pull - separation [turns]
+      with: pull - mass [turns]
+      with: mass - separation [turns]
+
+=== D  row nine read as a plain turn between mass and speed (no separate 'held short') ===
+things in use: 24   verdicts: 30 (24 keeps, 6 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
+  odd loop closed by: R10 acceleration - speed [keeps]
+      with: R6 mass - acceleration [keeps]
+      with: speed - mass [turns]
+  odd loop closed by: R16 cost_next - speed [turns]
+      with: R17 cost_next - mass [turns]
+      with: speed - mass [turns]
+
+=== E  force treated as a cost: force turned against mass and against acceleration ===
+things in use: 25   verdicts: 31 (23 keeps, 8 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONSISTENT (every loop has an even number of turns)
+
+=== E2 force turned against mass only ===
+things in use: 25   verdicts: 31 (24 keeps, 7 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: R5 force - acceleration [keeps]
+      with: R4 force - mass [turns]
+      with: R6 mass - acceleration [keeps]
+
+=== F  number seven turned (mass and energy), everything else as printed ===
+things in use: 25   verdicts: 31 (24 keeps, 7 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONTRADICTION (2 loop(s) with an odd number of turns)
+  odd loop closed by: R20 gravity - energy [keeps]
+      with: R21 gravity - mass [keeps]
+      with: R14 energy - mass [turns]
+  odd loop closed by: R31 momentum - light_speed [keeps]
+      with: R30 momentum - mass [keeps]
+      with: R15 energy - light_speed [keeps]
+      with: R14 energy - mass [turns]
+   to make a table with seven turned hold together, at least 2 other verdict(s) must reverse too. Every smallest way:
+     - R15 energy - light_speed [keeps]; R20 gravity - energy [keeps]
+     - R20 gravity - energy [keeps]; R30 momentum - mass [keeps]
+     - R20 gravity - energy [keeps]; R31 momentum - light_speed [keeps]
+   same, but keeping 'what curves space and time is energy' (gravity - energy) as printed: at least 3 other verdict(s). Every smallest way:
+     - R15 energy - light_speed [keeps]; R21 gravity - mass [keeps]; R22 lensing - gravity [keeps]
+     - R15 energy - light_speed [keeps]; R21 gravity - mass [keeps]; R23 lensing - mass [keeps]
+     - R21 gravity - mass [keeps]; R22 lensing - gravity [keeps]; R30 momentum - mass [keeps]
+     - R21 gravity - mass [keeps]; R22 lensing - gravity [keeps]; R31 momentum - light_speed [keeps]
+     - R21 gravity - mass [keeps]; R23 lensing - mass [keeps]; R30 momentum - mass [keeps]
+     - R21 gravity - mass [keeps]; R23 lensing - mass [keeps]; R31 momentum - light_speed [keeps]
+
+=== G  'anything with mass in it turns' (every verdict touching mass set to turns) ===
+things in use: 25   verdicts: 31 (17 keeps, 14 turns)
+separate groups: 3   independent loops: 9
+RESULT: CONTRADICTION (1 loop(s) with an odd number of turns)
+  odd loop closed by: R16 cost_next - speed [turns]
+      with: R17 cost_next - mass [turns]
+      with: R10 acceleration - speed [keeps]
+      with: R6 mass - acceleration [turns]

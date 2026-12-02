@@ -1,0 +1,69 @@
+file: docs/derivation-test-evidence/keys-and-tallies/logic-check/extract-B.json
+
+=== AS GIVEN ===
+things in use: 24   verdicts: 18 (14 keeps, 4 turns)
+separate groups: 8   independent loops: 2
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, energy, acceleration, speed_of_light
+           mark B = reachable_limit_for_mass
+  group 2: mark A = space, time, velocity
+           mark B = (none)
+  group 3: mark A = speed_nearness_to_c, time_dilation, length_contraction
+           mark B = (none)
+  group 4: mark A = speed_of_mass
+           mark B = pushing_cost
+  group 5: mark A = friction_loss
+           mark B = two_body_motion
+  group 6: mark A = simultaneity
+           mark B = event_distance
+  group 7: mark A = dark_fringe_energy, bright_fringe_energy
+           mark B = (none)
+  group 8: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 6 of 18 verdicts sit in a loop, so the others fix what they must be;
+               6 of those 6 come out as given.
+               12 verdicts sit in no loop, so this check cannot test them:
+      mass - density [keeps]
+      mass - volume [keeps]
+      force - mass [keeps]
+      force - acceleration [keeps]
+      mass - energy [keeps]
+      energy - speed_of_light [keeps]
+      speed_of_mass - pushing_cost [turns]
+      mass - reachable_limit_for_mass [turns]
+      friction_loss - two_body_motion [turns]
+      simultaneity - event_distance [turns]
+      dark_fringe_energy - bright_fringe_energy [keeps]
+      action - reaction [keeps]
+single-change test: reversing any one verdict breaks consistency in 6 of 18 cases.
+
+=== WITH ARITHMETIC OF KEPT FORMULAS ADDED (3 verdicts added) ===
+things in use: 24   verdicts: 21 (17 keeps, 4 turns)
+separate groups: 8   independent loops: 5
+RESULT: CONSISTENT (every loop has an even number of turns)
+  group 1: mark A = mass, density, volume, force, energy, acceleration, speed_of_light
+           mark B = reachable_limit_for_mass
+  group 2: mark A = space, time, velocity
+           mark B = (none)
+  group 3: mark A = speed_nearness_to_c, time_dilation, length_contraction
+           mark B = (none)
+  group 4: mark A = speed_of_mass
+           mark B = pushing_cost
+  group 5: mark A = friction_loss
+           mark B = two_body_motion
+  group 6: mark A = simultaneity
+           mark B = event_distance
+  group 7: mark A = dark_fringe_energy, bright_fringe_energy
+           mark B = (none)
+  group 8: mark A = action, reaction
+           mark B = (none)
+leave-one-out: 15 of 21 verdicts sit in a loop, so the others fix what they must be;
+               15 of those 15 come out as given.
+               6 verdicts sit in no loop, so this check cannot test them:
+      speed_of_mass - pushing_cost [turns]
+      mass - reachable_limit_for_mass [turns]
+      friction_loss - two_body_motion [turns]
+      simultaneity - event_distance [turns]
+      dark_fringe_energy - bright_fringe_energy [keeps]
+      action - reaction [keeps]
+single-change test: reversing any one verdict breaks consistency in 15 of 21 cases.

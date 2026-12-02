@@ -1,0 +1,107 @@
+BLIND ROUND 12: ADDENDUM 3. THE AUTHOR'S ANSWER KEY IS WITHDRAWN. WRITTEN BEFORE ANY READER RUNS
+Written: 2026-12-01 11:43:35 EST
+
+WHAT HAPPENED
+The plan (plan12.txt) had the author mark all 30 statements first, as the answer key. Asked to, he
+said in chat today, word for word:
+  "I literally have no idea on those, I did the initially equation and the rule, I'm not an expert
+  in any of these."
+So there is no author key and there will not be one. Asking him for one was my design error: his
+part is the equation and the rule, and the claim under test is that the rule gives the answers.
+No answer key of any kind exists for these 30: not his, not the Physics Researcher's, not mine.
+No reader has run at the time of writing.
+
+UNCHANGED
+  plan12.txt             sha256 5850236b583aa8ea9b3b42964fedd44896633c564ff7f30af5dd8c3b7bbae409
+  plan12-addendum-1.txt  sha256 0e1492dd2848f8e66507666fe4eb3cebcf140374c613911ddce461256e411516
+  plan12-addendum-2.txt  sha256 46047a28333cba5046bc04f9c8838353dde4002c7f44ad257c064f8b941f8813
+  The 25 reader sheets, re-fingerprinted now and equal to the recorded values:
+    blind12n  cc13da234ef1df40f27df3d33801beb2f9bac5b00cfdf9365d8aac228a8c6c78
+    blind12r  00c01eb111d2a2c08783e4c58a3dfb9150e7d81a02bb0874e337c8c17a0beede
+    blind12t  7b24ce87f85bbafd471c55b9b712e10ba0274795e4f25efac305dac8ba0f6882
+    blind12g  4300378e28c3e57d3e41995f3102d96ebe50b3ea2b2c2851b312b6e5ce56221b
+    blind12h  bd9acafc8b25bfe956ec8ade9d12ae23c7ce275143f5d824e42e4fe2f2e53246
+  The reader briefing, the five readers an arm, the reply rules (plan12 item 9) and the two sets of
+  statements left out in a second count (plan12 item 8) all stand.
+
+WHAT NO LONGER APPLIES
+  plan12: step 2 of the order, "THE AUTHOR'S ANSWERS", "RECORDED WITH HIS KEY", counts 1 to 6, and
+  "WHAT EACH OUTCOME WILL BE SAID TO MEAN". Addendum 1: both uses of his answers. Addendum 2: the
+  key built from his marks, what is recorded with it, and counts 1, 2, 4, 5 and 6.
+  Nothing in those sections is edited. This file replaces them.
+
+WHAT THE ROUND NOW MEASURES
+With no key, nothing here can say an answer is right. The round measures two things about the
+printed words: whether they give strangers ONE answer, and whether that answer DIFFERS from what
+a reader of physics says with no rule at all.
+
+Words used below, for one arm and one statement:
+  split     how many of the five readers give each answer.
+  settled   at least 4 of the 5 give the same answer. That answer is the arm's answer.
+  open      not settled.
+
+ARMS N (no rule), R (the rule paragraph), T (the three parts): KEEPS or TURNS
+  A1. For each arm: the split on every statement; how many of the 30 are settled; how many settle
+      on KEEPS and how many on TURNS.
+  A2. Does the rule give one answer. R against N, T against N, T against R, statement by statement:
+      a gain is a statement settled in the first arm and open in the second; a loss is the reverse.
+      Listed by number with the readers' reasons. The difference is called clear only by the rule
+      of plan12 item 5 (the chance of g or more heads in g + l tosses of a fair coin is 1 in 20 or
+      less).
+  A3. Does the rule change the answer. For the same three pairs of arms, the 30 statements sorted
+      into: both settled on the same answer; both settled on opposite answers; settled in one arm
+      and open in the other; open in both. Each group listed by number.
+  A4. Beside A1, for each arm: of its settled answers, how many match "KEEPS to everything",
+      "TURNS to everything", "a direction turns, a symmetry keeps" and "mass turns, no mass keeps"
+      (the two sorts are in plan12 and were made from physics only). If a rule arm's settled
+      answers match one of these four on all but three or fewer, the report's first line says that
+      this round cannot tell the rule from that plain pattern.
+  A5. Pair agreement, a second number for the same question as A2: of the 10 pairs of readers in an
+      arm, over the 30 statements, the share of pairs giving the same answer. Beside it, the same
+      share after each reader's own answers are shuffled across the statements, 1,000 times (seed
+      20261201). The shuffles show how much agreement comes only from readers saying KEEPS, or
+      TURNS, most of the time.
+  A6. The four statements the checker's physics-only file classed as an identity or a definition
+      before any reader ran (1, 9, 18, 25). The printed rule says such a relationship keeps its
+      shape. For each arm: how many of its five readers answer KEEPS on each.
+  A7. Arm T's first-step answers (RESISTANCE, IDENTITY, ENERGY, NONE) set beside its verdicts. A
+      table, no conclusion.
+
+ARMS G (the ground rules page and the terms table) and H (nothing given): CROSSES or NO PARTNER
+  B1 to B3. The same as A1 to A3, with G in the place of the rule arm and H in the place of N.
+  B4. Beside B1, for each arm: of its settled answers, how many match "everything crosses",
+      "everything no partner", the checker's version A (all 30 cross) and the checker's version B
+      (no partner for 1, 4, 5, 6, 7, 9, 11, 21, 22; the rest cross).
+  B5. Pair agreement beside shuffles, as A5.
+  B6. Arm G's NO PARTNER answers counted apart for the 22 statements that contain a word the table
+      pairs and the 8 that contain none (the two lists are in addendum 2), beside arm H's.
+  B7. Arm T's NONE first-step answers set beside arm G's answers. A table, no conclusion.
+
+WHAT EACH OUTCOME WILL BE SAID TO MEAN, FIXED NOW
+  The rule arm and the no-rule arm settle on the same answers nearly everywhere (few or no
+    statements in the "opposite" or "one arm only" groups of A3): on these statements a reader of
+    physics says the same thing with or without the rule. The set did not show the rule doing
+    work, whichever way that came about.
+  The rule arm settles on answers the no-rule arm does not give, and stays settled: on those
+    statements the printed rule changes what a stranger answers and strangers apply it alike.
+    That is the one-rule-one-answer result, for the statements listed and no others.
+  The rule arm is open where the no-rule arm is settled (clear losses in A2): on those statements
+    the printed rule moves some readers and not others, so the printed words do not fix one
+    answer there. Listed with reasons.
+  The rule arm settles clearly more statements than the no-rule arm (clear gains in A2): the
+    printed rule makes strangers agree where their own guesses split.
+  A6: identity statements answered KEEPS by rule-arm readers and not by no-rule readers show the
+    printed identity clause being applied. The same count in both arms shows nothing.
+  G against H is read the same way, as whether the two pages make strangers agree on where the
+    table stops, and whether that differs from a guess. T against R is read as whether the three
+    parts add to the rule paragraph.
+No count from arm R, T or G is reported without the count from its control (N or H) beside it.
+
+WHAT THIS CANNOT SHOW
+It cannot show that any answer is right, or that the theory is true or false. Five readers an arm
+are five runs of one model family reading one text, and are close to copies of each other, so
+agreement inside an arm is weak evidence that people would agree. That is why every count sits
+beside the control arm, which has the same weakness, and why differences are tested across
+statements. The sheets are plain text, so people who know physics can take them too.
+
+NO FORECAST IS RECORDED.

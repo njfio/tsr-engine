@@ -1,0 +1,165 @@
+BLIND ROUND 12: PLAN, WRITTEN BEFORE ANY ANSWER KEY EXISTS AND BEFORE ANY READER RUNS
+Written: 2026-12-01 10:51:10 EST
+
+WHY
+Rounds 1 to 11 used 16 statements whose answers are printed in the books. Round 11 showed that
+readers with no rule reach 12 of those 16 anyway, so most of that count was a guess the readers
+already had. Round 11 named what a fair version needs: new statements that are in none of the
+three books, the author's answers written first, a no-rule sheet beside every rule sheet, one
+frozen sheet, and statements where a plain guess and the rule can part ways. This round is that
+version.
+
+ORDER, AND WHY IT IS THIS ORDER
+1. This plan and the fifteen reader sheets are written and fingerprinted now. No answer key exists
+   anywhere: not the author's, not the Physics Researcher's, not mine.
+2. The author marks all 30 statements. His answers are saved word for word with a time and a
+   fingerprint, in this folder and on the trial's item.
+3. Only then do the readers run. The sheets cannot change after this file. Any change to a sheet
+   voids the round and needs a new plan file.
+No reader has run at the time of writing.
+
+THE STATEMENTS
+30 physics statements written by the TSR Physics Researcher, with no verdicts, at
+tsr_01/research/blind-test-candidate-statements-2026-12-01.md (book repository, not public)
+(sha256 91d251897a619f77c7c6a3c883d8c87c145b692fd1f90eecd352cd9240d4d741).
+The Researcher reports that none is ruled on in Book 1, Book 2 or Book 3. The statement text on
+the sheets is taken from that file by program, unchanged. They are numbered 1 to 30 in
+alphabetical order, so a number carries no information.
+The Researcher sorted them two ways, from physics only:
+  names mass: [1, 2, 6, 8, 9, 10, 13, 15, 16, 19, 20, 21, 22, 23, 24]
+  states a direction (more of one thing gives more or less of another): [2, 4, 5, 6, 8, 11, 12, 13, 14, 15, 21, 23, 24, 26, 28]
+  the other 15 state a symmetry, an identity or a conservation.
+The two sorts cross evenly (8, 7, 7, 8), so the plain guess "a direction turns, a symmetry keeps"
+and the plain guess "mass turns, no mass keeps" disagree on 14 of the 30 and agree on 16.
+
+THE THREE ARMS (five fresh readers each, Sonnet, each reads one file once)
+  N  no rule          sheets/blind12n   text before the statements is round 11's sheet, byte for byte
+  R  the rule         sheets/blind12r   text before the statements is round 4's sheet, byte for byte
+                                        (Book 1 v58 p. 20, the rule paragraph)
+  T  the three parts  sheets/blind12t   text before the statements is round 10A's sheet, byte for byte
+                                        (the rule, six more printed passages from pp. 55, 56, 116,
+                                        117, 169, 170 with the reference table in full, and the
+                                        author's one question as a first step)
+Only two things differ from those earlier sheets: the statements block, and the word LETTER in the
+answer format, which is now NUMBER. Readers must choose KEEPS or TURNS for every statement, as in
+every earlier round.
+Order of statements: shuffled per reader with random.Random(20261201 + k) for reader k.
+Reader k sees the same order in all three arms.
+  reader 1: [21, 29, 19, 4, 13, 7, 15, 25, 30, 12, 9, 26, 14, 3, 22, 11, 2, 16, 28, 27, 23, 18, 8, 17, 5, 24, 1, 10, 20, 6]
+  reader 2: [1, 27, 25, 28, 13, 4, 8, 24, 17, 20, 7, 19, 11, 16, 21, 15, 14, 22, 23, 30, 12, 18, 3, 26, 9, 10, 6, 2, 5, 29]
+  reader 3: [13, 19, 8, 9, 14, 5, 23, 29, 20, 26, 15, 10, 2, 22, 21, 28, 11, 30, 27, 25, 18, 17, 4, 6, 7, 3, 12, 1, 16, 24]
+  reader 4: [8, 5, 29, 23, 22, 2, 28, 27, 10, 11, 12, 7, 25, 16, 18, 9, 3, 17, 4, 6, 19, 15, 13, 21, 26, 30, 20, 14, 24, 1]
+  reader 5: [17, 26, 19, 14, 22, 16, 4, 5, 7, 28, 29, 6, 24, 23, 30, 2, 10, 15, 1, 8, 13, 12, 18, 11, 21, 9, 25, 3, 27, 20]
+
+SHEET FINGERPRINTS (sha256 of reader1..reader5 joined in order)
+  blind12n  cc13da234ef1df40f27df3d33801beb2f9bac5b00cfdf9365d8aac228a8c6c78
+  blind12r  00c01eb111d2a2c08783e4c58a3dfb9150e7d81a02bb0874e337c8c17a0beede
+  blind12t  7b24ce87f85bbafd471c55b9b712e10ba0274795e4f25efac305dac8ba0f6882
+
+THE READER BRIEFING (the same words as every earlier round)
+"You are one reader in a small blind reading test. Read exactly one file with the Read tool:
+<absolute path to readerN.txt> Then do what it asks and reply with only the answer lines it
+specifies. Working rules: open no other file and list no directory. No web search. Use no tool
+other than that single Read. Never poll, never sleep, never wait on anything. Do not start
+sub-agents. If anything would take more than about ten minutes, stop and report what you have.
+Answer once and stop."
+
+THE AUTHOR'S ANSWERS
+For each statement he marks one of: keeps, turns, no partner, skip.
+  keeps or turns   scored.
+  no partner       not scored. Reported apart: how the readers split on it. Readers are made to
+                   choose, so they cannot say "no partner".
+  skip             dropped.
+He marks from a form that shows the exact statement and, above it, one line in plain words. The
+plain lines are mine, written before any answer existed, and are listed at the end of this file.
+Readers never see them. Where a plain line and the exact statement differ, the exact statement
+rules. The form does not show the Researcher's two sorts.
+
+RECORDED WITH HIS KEY, BEFORE READERS RUN
+  how many he marks keeps, turns, no partner, skip;
+  how many of his keeps-or-turns answers differ from "a direction turns, a symmetry keeps";
+  how many differ from "mass turns, no mass keeps".
+If his answers match one plain guess on all but three or fewer statements, this round cannot tell
+his rule from that guess, and the report will say so in its first line.
+
+WHAT IS COUNTED (S is the set he marks keeps or turns)
+  1. For each reader: how many of S they answer as he did. For each arm: the five counts and their
+     mean.
+  2. For each arm: how many statements in S are reproduced, meaning at least 4 of its 5 readers
+     answer as he did.
+  3. Beside every count: the same count for "answer KEEPS to everything", "answer TURNS to
+     everything", and the two plain guesses above.
+  4. Gains and losses, statement by statement, for R against N, T against N, and T against R:
+     a gain is a statement the second arm did not reproduce and the first did; a loss is the
+     reverse. Each is listed by number with the readers' reasons.
+  5. The test of a difference is made across statements, because the five readers of one arm read
+     one text with one model and are close to copies of each other. With g gains and l losses, the
+     difference is called clear only if the chance of g or more heads in g + l tosses of a fair
+     coin is 1 in 20 or less (5 gains and 0 losses is clear; 4 and 0 is not; 7 and 1 is clear).
+  6. Also reported, with that caveat stated: of the 252 ways to split the ten readers of two arms
+     into two fives, how many give a gap in mean at least as large as the real one.
+  7. Arm T's first-step answers (RESISTANCE, IDENTITY, ENERGY, NONE) set beside its verdicts and
+     beside his answers. A table, no conclusion.
+  8. The same counts again leaving out statements 5 and 26 (near topics of Book 3 chapters 8 and 6)
+     and again leaving out 15, 16, 19 and 26 (laws named in older repo files with no ruling).
+  9. A reply with a missing line counts that line as not matching. A reply with fewer than 25
+     readable lines is replaced once by a fresh reader; the first reply is kept and reported.
+
+WHAT EACH OUTCOME WILL BE SAID TO MEAN, FIXED NOW
+  A rule arm is clearly above the no-rule arm (item 5): on statements that are in none of the
+    books, his printed words move readers toward his answers beyond what they guess without them.
+  No clear difference: on these statements his printed rule gave readers no measurable help beyond
+    their own guess. That is a finding about the printed rule on these statements.
+  A rule arm is clearly below the no-rule arm: his printed rule moved readers away from his answers
+    here; the statements are listed.
+  Every arm reproduces most of S, the no-rule arm included: his answers here are what a reader of
+    physics guesses anyway, and the set did not test the rule.
+  Every arm reproduces fewer than half of S: readers do not reach his answers on new statements
+    from the printed words given; what decides them is not on the sheets.
+  T against R is read the same way, as whether the three parts add to the rule paragraph.
+No count from a rule arm is reported without the no-rule count beside it.
+
+WHAT THIS CANNOT SHOW
+It cannot show that the theory is true or false. It measures one thing: whether a stranger with
+his printed words reaches the answers he gives, and whether the words help beyond a guess.
+Five readers an arm, one model family. The sheets are plain text, so a person can take them too.
+
+A SECOND USE OF HIS ANSWERS, PLANNED APART
+His 30 answers will also be given to the category-theory model in the tsr-engine checker (do the
+answers chain, do identities keep, does one sign per term fit). The links between the 30
+statements are to be written from physics alone and committed there before his answers exist, so
+that no link can be chosen to fit them. That check has its own plan in that repository.
+
+NO FORECAST IS RECORDED.
+
+THE PLAIN LINES SHOWN TO THE AUTHOR ONLY
+  1. How hard a body is to spin about some line equals how hard it is to spin about a parallel line through its balance point, plus its mass times the square of the gap between the two lines.
+  2. On a string held at the same tension, a string with more mass in each length carries a wave more slowly.
+  3. Any way you re-orient a body that has one point pinned can be done with a single turn about one line through that point.
+  4. Sound from a steady source in open air gets weaker with distance: at twice the distance it is a quarter as strong.
+  5. Of all the ways a clock can travel between two events, the clock that goes straight, without speeding up or turning, counts the most time.
+  6. For two masses a fixed distance apart, making one heavier moves their balance point toward it.
+  7. Swap the places of a sound source and a listener, with any fixed obstacles between them, and the listener hears the same thing.
+  8. In a head-on bounce off a target at rest, the incoming body bounces backward whenever it is the lighter of the two.
+  9. Two bodies moving under each other's pull can be treated as one body, with a combined reduced mass, moving around a fixed centre.
+  10. Outside a round star, space-time is the same whether the star holds still or pulses in and out, as long as its total mass is the same.
+  11. Liquid flowing steadily through a pipe speeds up where the pipe gets narrower.
+  12. Moving in a circle at a steady speed, the tighter the circle, the stronger the inward acceleration.
+  13. A rocket in empty space gains more speed the larger the share of its mass it throws out the back.
+  14. Long waves on shallow water travel more slowly where the water is shallower.
+  15. With the same twisting push, a body whose mass sits farther from the axis spins up more slowly.
+  16. With no outside twist on it, a system of masses keeps the same total angular momentum.
+  17. On level ground at the same launch speed, two launch angles that add to ninety degrees, such as 30 and 60, land at the same distance.
+  18. Under steady acceleration, the distance covered is the same as if you had moved the whole time at the average of your starting and ending speeds.
+  19. With no outside push on it, a system of masses keeps the same total momentum.
+  20. With no outside push on it, a system's balance point moves in a straight line at a steady speed.
+  21. Two bodies orbiting each other at a fixed size of orbit go around faster when their combined mass is larger.
+  22. Inside a hollow, evenly made shell of mass, the shell's gravity cancels out everywhere: no net pull.
+  23. Pulling a ball of matter of fixed size completely apart against its own gravity takes more work when the ball has more mass.
+  24. A heavier block on the same spring bounces back and forth more slowly.
+  25. A wheel rolling without slipping moves forward exactly as far as the length of rim that has touched the ground.
+  26. Sound crossing at a slant into a medium where it travels more slowly bends toward the line that crosses the boundary straight on.
+  27. Sound bounces off a flat hard wall at the same angle it came in.
+  28. The cone of sound trailing a faster-than-sound source gets narrower the faster the source goes.
+  29. A body pulled always toward one fixed centre sweeps out equal areas in equal times.
+  30. If the push on a body depends only on where it is, then reversing its velocity makes it retrace the same path backward.

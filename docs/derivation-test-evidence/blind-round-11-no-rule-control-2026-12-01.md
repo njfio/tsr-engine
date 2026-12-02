@@ -91,7 +91,7 @@ Five readers, one AI model family. The no-rule readers still saw the words mirro
 
 ## Files
 
-In `/Users/njf/Library/Application Support/orca/chat-scratch/9dc102e44ca08be988f198a34a2bae58/blind-evidence/`:
+In `docs/derivation-test-evidence/`:
 
 - `keys-and-tallies/key11.txt`: the key and decision rule, written first
 - `keys-and-tallies/raw-11.md`: all 90 answer lines with the readers' reasons

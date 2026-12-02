@@ -1,0 +1,351 @@
+{
+ "source": "Reader B's Book 3 verdicts placed on the director's things",
+ "note": "26 lines after placing and removing repeats; 0 lines dropped because both of the reader's things are one thing in the director's list.",
+ "things": [
+  {
+   "id": "B:flow_direction",
+   "label": "B:flow_direction"
+  },
+  {
+   "id": "B:holding_position_vs_free_fall",
+   "label": "B:holding_position_vs_free_fall"
+  },
+  {
+   "id": "B:incoming_causes",
+   "label": "B:incoming_causes"
+  },
+  {
+   "id": "B:observer_frame",
+   "label": "B:observer_frame"
+  },
+  {
+   "id": "B:outgoing_effects",
+   "label": "B:outgoing_effects"
+  },
+  {
+   "id": "B:privileged_view_of_whole",
+   "label": "B:privileged_view_of_whole"
+  },
+  {
+   "id": "B:resistance",
+   "label": "B:resistance"
+  },
+  {
+   "id": "acceleration",
+   "label": "acceleration"
+  },
+  {
+   "id": "binding",
+   "label": "binding"
+  },
+  {
+   "id": "clock",
+   "label": "clock"
+  },
+  {
+   "id": "cost_next",
+   "label": "cost_next"
+  },
+  {
+   "id": "energy",
+   "label": "energy"
+  },
+  {
+   "id": "far_action",
+   "label": "far_action"
+  },
+  {
+   "id": "force",
+   "label": "force"
+  },
+  {
+   "id": "held_short",
+   "label": "held_short"
+  },
+  {
+   "id": "interval",
+   "label": "interval"
+  },
+  {
+   "id": "length",
+   "label": "length"
+  },
+  {
+   "id": "light_speed",
+   "label": "light_speed"
+  },
+  {
+   "id": "local_outcome",
+   "label": "local_outcome"
+  },
+  {
+   "id": "mass",
+   "label": "mass"
+  },
+  {
+   "id": "momentum",
+   "label": "momentum"
+  },
+  {
+   "id": "no_shared_now",
+   "label": "no_shared_now"
+  },
+  {
+   "id": "observer",
+   "label": "observer"
+  },
+  {
+   "id": "past_future",
+   "label": "past_future"
+  },
+  {
+   "id": "space",
+   "label": "space"
+  },
+  {
+   "id": "speed",
+   "label": "speed"
+  },
+  {
+   "id": "time",
+   "label": "time"
+  }
+ ],
+ "relations": [
+  {
+   "n": "B1",
+   "a": "light_speed",
+   "b": "observer",
+   "verdict": "keeps",
+   "page": "01-one-speed-every-observer.md line 90",
+   "quote": "One `c` for everybody keeps its shape",
+   "basis": "stated"
+  },
+  {
+   "n": "B3",
+   "a": "energy",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 61",
+   "quote": "Here, `E = mc²` is an identity: two names for one conserved energy.",
+   "basis": "stated"
+  },
+  {
+   "n": "B4",
+   "a": "energy",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 61",
+   "quote": "Here, `E = mc²` is an identity: two names for one conserved energy.",
+   "basis": "stated"
+  },
+  {
+   "n": "B5",
+   "a": "energy",
+   "b": "momentum",
+   "verdict": "keeps",
+   "page": "02-the-limit-that-isnt-a-wall.md line 73",
+   "quote": "is an identity, so it keeps its shape once `mass` flips to `Movement`",
+   "basis": "stated"
+  },
+  {
+   "n": "B8",
+   "a": "interval",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "B9",
+   "a": "interval",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "B10",
+   "a": "interval",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 81",
+   "quote": "The null interval keeps its shape across the glass.",
+   "basis": "stated"
+  },
+  {
+   "n": "B11",
+   "a": "space",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "04-light-takes-no-time.md line 93",
+   "quote": "at the Current's front edge every Expansion becomes Vibration with nothing in the way",
+   "basis": "implied"
+  },
+  {
+   "n": "B12",
+   "a": "force",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "14-every-equation-for-the-record.md line 16",
+   "quote": "Crosses. `Frequency = Movement × Appreciation`",
+   "basis": "implied"
+  },
+  {
+   "n": "B13",
+   "a": "force",
+   "b": "acceleration",
+   "verdict": "keeps",
+   "page": "14-every-equation-for-the-record.md line 16",
+   "quote": "Crosses. `Frequency = Movement × Appreciation`",
+   "basis": "implied"
+  },
+  {
+   "n": "B14",
+   "a": "speed",
+   "b": "space",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 84",
+   "quote": "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "stated"
+  },
+  {
+   "n": "B15",
+   "a": "speed",
+   "b": "time",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 84",
+   "quote": "That isn't swapping one relationship for another. Speed is space over time, and its reflection is Vibration over Expansion",
+   "basis": "stated"
+  },
+  {
+   "n": "B16",
+   "a": "clock",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 74",
+   "quote": "closer to `C` (lower physical resistance), *less* lived time and narrowed felt separation stand between wanting and the next visible step",
+   "basis": "implied"
+  },
+  {
+   "n": "B18",
+   "a": "length",
+   "b": "speed",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 103",
+   "quote": "As alignment deepens and physical resistance eases, the felt separation between what is wanted and its showing up in your life narrows.",
+   "basis": "implied"
+  },
+  {
+   "n": "B20",
+   "a": "B:incoming_causes",
+   "b": "B:outgoing_effects",
+   "verdict": "keeps",
+   "page": "05-the-cone-of-the-possible.md line 75",
+   "quote": "keeps the organization of incoming and outgoing flows while dropping every spatial wall",
+   "basis": "stated"
+  },
+  {
+   "n": "B21",
+   "a": "B:flow_direction",
+   "b": "B:resistance",
+   "verdict": "keeps",
+   "page": "05-the-cone-of-the-possible.md line 95",
+   "quote": "Direction reflects across because *out* and *in* don't depend on resistance",
+   "basis": "stated"
+  },
+  {
+   "n": "B22",
+   "a": "binding",
+   "b": "B:resistance",
+   "verdict": "turns",
+   "page": "05-the-cone-of-the-possible.md line 99",
+   "quote": "Flip resistance to receptivity across the mirror, and strength lands on the opposite corner.",
+   "basis": "stated"
+  },
+  {
+   "n": "B23",
+   "a": "past_future",
+   "b": "binding",
+   "verdict": "turns",
+   "page": "05-the-cone-of-the-possible.md line 62",
+   "quote": "Where strength sits flips too. Instead of the Past binding hardest, what binds hardest is the Future.",
+   "basis": "stated"
+  },
+  {
+   "n": "B24",
+   "a": "space",
+   "b": "no_shared_now",
+   "verdict": "turns",
+   "page": "14-every-equation-for-the-record.md line 8",
+   "quote": "Crosses as the inverse. With no spatial distance, every Movement shares the Current's present",
+   "basis": "stated"
+  },
+  {
+   "n": "B26",
+   "a": "mass",
+   "b": "held_short",
+   "verdict": "turns",
+   "page": "01-one-speed-every-observer.md line 91",
+   "quote": "so that one flips upside down",
+   "basis": "stated"
+  },
+  {
+   "n": "B28",
+   "a": "speed",
+   "b": "cost_next",
+   "verdict": "turns",
+   "page": "02-the-limit-that-isnt-a-wall.md line 83",
+   "quote": "Flipped across the mirror, the closer you align with the Current, the more receptive you become",
+   "basis": "stated"
+  },
+  {
+   "n": "B31",
+   "a": "momentum",
+   "b": "mass",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 105",
+   "quote": "the reflection of `mc` from above, a resting body's momentum along the time direction",
+   "basis": "implied"
+  },
+  {
+   "n": "B32",
+   "a": "momentum",
+   "b": "light_speed",
+   "verdict": "keeps",
+   "page": "03-the-exchange-rate.md line 105",
+   "quote": "the reflection of `mc` from above, a resting body's momentum along the time direction",
+   "basis": "implied"
+  },
+  {
+   "n": "B33",
+   "a": "B:observer_frame",
+   "b": "B:privileged_view_of_whole",
+   "verdict": "keeps",
+   "page": "08-expansion-dilation-vibrational-contraction.md line 109",
+   "quote": "across the mirror, no single entity's perspective is the view of the whole",
+   "basis": "implied"
+  },
+  {
+   "n": "B34",
+   "a": "far_action",
+   "b": "local_outcome",
+   "verdict": "keeps",
+   "page": "11-entanglement-sends-no-signal.md line 72",
+   "quote": "Both sides refuse remote control on their own grounds.",
+   "basis": "implied"
+  },
+  {
+   "n": "B35",
+   "a": "acceleration",
+   "b": "B:holding_position_vs_free_fall",
+   "verdict": "turns",
+   "page": "09-the-horizon.md line 91",
+   "quote": "across the mirror, Appreciation runs low while you hold on and full in free fall",
+   "basis": "implied"
+  }
+ ],
+ "formulas": []
+}
